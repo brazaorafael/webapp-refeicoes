@@ -1,47 +1,5 @@
 [
   {
-    "id": "salada-de-frutas-refrescante-com-hortel-fc5f17",
-    "titulo": "Salada de Frutas Refrescante com Hortelã",
-    "tags": [
-      "sobremesa",
-      "rapido",
-      "low_carb"
-    ],
-    "data": "20/08/2026"
-  },
-  {
-    "id": "maminha-na-airfryer-com-batatas-r-sticas-0bf324",
-    "titulo": "Maminha na Airfryer com Batatas Rústicas",
-    "tags": [
-      "carne_vermelha",
-      "airfryer",
-      "rapido",
-      "equilibrado"
-    ],
-    "data": "21/08/2026"
-  },
-  {
-    "id": "contrafil-grelhado-com-legumes-salteados-46f326",
-    "titulo": "Contrafilé Grelhado com Legumes Salteados",
-    "tags": [
-      "carne_vermelha",
-      "grelhado",
-      "rapido",
-      "equilibrado"
-    ],
-    "data": "21/08/2026"
-  },
-  {
-    "id": "bruschetta-de-abobrinha-assada-2b6d86",
-    "titulo": "Bruschetta de Abobrinha Assada",
-    "tags": [
-      "vegetariano",
-      "rapido",
-      "low_carb"
-    ],
-    "data": "21/08/2026"
-  },
-  {
     "id": "lagarto-na-panela-de-press-o-com-viradin-03d5b8",
     "titulo": "Lagarto na Panela de Pressão com Viradinho de Couve e Purê de Mandioquinha",
     "tags": [
@@ -5087,5 +5045,43 @@
       "fruta"
     ],
     "data": "05/11/2026"
+  },
+  {
+    "id": "carne-mo-da-acebolada-com-pimenta-s-ria-ac712a",
+    "titulo": "Carne Moída Acebolada com Pimenta Síria",
+    "tags": [
+      "carne_vermelha",
+      "rapido",
+      "grelhado"
+    ],
+    "data": "02/12/2026"
+  },
+  {
+    "id": "sobrecoxas-de-frango-assadas-com-manteig-735d6b",
+    "titulo": "Sobrecoxas de Frango Assadas com Manteiga de Laranja",
+    "tags": [
+      "frango",
+      "forno",
+      "rapido"
+    ],
+    "data": "02/12/2026"
+  },
+  {
+    "id": "abobrinha-assada-com-parmes-o-519f1b",
+    "titulo": "Abobrinha Assada com Parmesão",
+    "tags": [
+      "vegetariano",
+      "forno",
+      "rapido"
+    ],
+    "data": "02/12/2026"
+  },
+  {
+    "id": "musse-de-chocolate-de-liquidificador-2258ea",
+    "titulo": "Musse de Chocolate de Liquidificador",
+    "tags": [
+      "rapido"
+    ],
+    "data": "02/12/2026"
   }
 ]

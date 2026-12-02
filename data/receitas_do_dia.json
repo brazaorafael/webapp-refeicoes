@@ -1,127 +1,117 @@
 {
-  "gerado_em": "05/11/2026",
+  "gerado_em": "02/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "05/11/2026",
-    "dia_semana": "quinta",
+    "data": "02/12/2026",
+    "dia_semana": "quarta",
     "pratos": [
       {
-        "nome": "Lombo de Porco na Air Fryer com Batatas e Pimentões",
+        "nome": "Carne Moída Acebolada com Pimenta Síria",
         "curso": "principal",
-        "tempo": "40 min",
-        "url": "https://www.tudoreceitas.com/receita-de-lombo-de-porco-na-airfryer-11721.html",
-        "porque": "Usa a Air Fryer, preferida do casal, e é uma carne suína (considerada vermelha) prática e saborosa, com acompanhamentos no mesmo preparo.",
+        "tempo": "25 min",
+        "url": "https://panelinha.com.br",
+        "porque": "Preparo super rápido de frigideira, rico em proteína de carne vermelha e excelente para sobras.",
         "tags": [
           "carne_vermelha",
-          "airfryer",
+          "rapido",
+          "grelhado"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "500g de patinho moído",
+          "2 cebolas grandes em meias-luas",
+          "2 colheres de sopa de azeite",
+          "1 colher de chá de pimenta síria",
+          "Sal a gosto"
+        ],
+        "preparo": [
+          "Aqueça metade do azeite em uma frigideira grande em fogo alto.",
+          "Adicione a carne moída, tempere com sal e pimenta síria, e deixe dourar sem mexer muito para criar crostinha.",
+          "Retire a carne da frigideira e reserve em um prato.",
+          "Na mesma frigideira, coloque o restante do azeite e refogue as cebolas até dourarem bem.",
+          "Volte a carne para a frigideira, misture com a cebola, ajuste os temperos e sirva quente."
+        ],
+        "id": "carne-mo-da-acebolada-com-pimenta-s-ria-ac712a"
+      },
+      {
+        "nome": "Sobrecoxas de Frango Assadas com Manteiga de Laranja",
+        "curso": "principal",
+        "tempo": "45 min",
+        "url": "https://panelinha.com.br",
+        "porque": "Vai direto ao forno sem sujeira, entregando alta proteína e sobras fáceis para o dia seguinte.",
+        "tags": [
+          "frango",
+          "forno",
           "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "1 peça de lombo de porco (~800g)",
-          "2 batatas médias, cortadas em cubos ou rodelas",
-          "1 cebola média, cortada em pétalas",
-          "1 pimentão verde médio, cortado em tiras",
-          "3 dentes de alho picados",
-          "1/2 xícara de vinho branco seco (opcional)",
-          "1 colher de chá de páprica doce",
-          "Sal e pimenta-do-reino a gosto",
-          "Azeite para regar"
+          "4 sobrecoxas de frango com pele",
+          "2 colheres de sopa de manteiga amolecida",
+          "Suco e raspas de 1 laranja",
+          "2 dentes de alho picados",
+          "Sal e alecrim a gosto"
         ],
         "preparo": [
-          "Tempere o lombo de porco com o alho picado, sal, pimenta-do-reino, páprica e, se usar, o vinho branco. Deixe marinar por 15 minutos.",
-          "Pré-aqueça a Air Fryer a 180°C por 5 minutos.",
-          "Disponha o lombo na cesta da Air Fryer e adicione as batatas, cebola e pimentão ao redor. Regue com um fio de azeite.",
-          "Asse por cerca de 20-25 minutos, virando o lombo na metade do tempo e mexendo os vegetais para dourarem por igual. Verifique o cozimento da carne.",
-          "Sirva o lombo fatiado com os vegetais assados, acompanhado de uma salada verde, se desejar."
+          "Pré-aqueça o forno a 200°C.",
+          "Em uma tigela pequena, misture a manteiga, o alho, as raspas e o suco de laranja, o sal e o alecrim.",
+          "Disponha as sobrecoxas em uma assadeira e espalhe a mistura de manteiga de laranja sobre elas.",
+          "Leve ao forno por cerca de 35 a 40 minutos, até que o frango esteja cozido e a pele dourada.",
+          "Retire do forno e sirva em seguida com o caldo que se formou na assadeira."
         ],
-        "id": "lombo-de-porco-na-air-fryer-com-batatas--3c9738"
+        "id": "sobrecoxas-de-frango-assadas-com-manteig-735d6b"
       },
       {
-        "nome": "Carne Moída com Canela",
-        "curso": "principal",
-        "tempo": "25 min",
-        "url": "https://www.panelinha.com.br/receita/Carne-moida-com-canela",
-        "porque": "Prato de carne vermelha rápido de preparar, refogado e com um toque de especiarias que agrada o paladar.",
-        "tags": [
-          "carne_vermelha",
-          "rapido",
-          "refogado"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "500g de carne moída (patinho)",
-          "1 cebola média picada",
-          "3 dentes de alho picados",
-          "1 colher de chá de canela em pó",
-          "1/2 xícara de salsinha picada",
-          "Azeite a gosto",
-          "Sal e pimenta-do-reino a gosto"
-        ],
-        "preparo": [
-          "Aqueça um fio de azeite em uma panela em fogo médio. Refogue a cebola picada até ficar transparente.",
-          "Adicione o alho picado e refogue por mais 1 minuto, sem deixar dourar.",
-          "Acrescente a carne moída e refogue, desfazendo os grumos, até dourar e secar a água.",
-          "Tempere com sal, pimenta-do-reino e a canela em pó. Misture bem.",
-          "Finalize com a salsinha picada e sirva imediatamente, acompanhado de arroz branco e uma salada de folhas verdes."
-        ],
-        "id": "carne-mo-da-com-canela-2d1580"
-      },
-      {
-        "nome": "Salada de Rabanete e Grão-de-Bico Assados na Air Fryer",
+        "nome": "Abobrinha Assada com Parmesão",
         "curso": "entrada",
-        "tempo": "25 min",
-        "url": "https://www.panelinha.com.br/receita/Salada-de-rabanete-e-grao-de-bico-assados-na-airfryer",
-        "porque": "Uma entrada leve e saudável que utiliza a Air Fryer, adicionando textura e sabor aos vegetais sem fritura.",
+        "tempo": "20 min",
+        "url": "https://receitas.globo.com/ana-maria-braga/",
+        "porque": "Entrada leve de forno com crosta de queijo, equilibrando os macros da refeição.",
         "tags": [
           "vegetariano",
-          "airfryer",
-          "salada"
+          "forno",
+          "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 xícara de grão-de-bico cozido",
-          "1 maço de rabanetes, cortados em rodelas finas",
-          "Mix de folhas verdes (alface, rúcula, agrião) a gosto",
-          "2 colheres de sopa de azeite",
-          "1 colher de sopa de vinagre de vinho tinto",
-          "1 colher de chá de mostarda Dijon",
-          "Sal e pimenta-do-reino a gosto"
+          "2 abobrinhas italianas médias em rodelas",
+          "3 colheres de sopa de queijo parmesão ralado",
+          "1 colher de sopa de azeite",
+          "Orégano e sal a gosto"
         ],
         "preparo": [
-          "Pré-aqueça a Air Fryer a 200°C por 5 minutos.",
-          "Em uma tigela, misture o grão-de-bico com 1 colher de sopa de azeite, sal e pimenta-do-reino.",
-          "Disponha o grão-de-bico na cesta da Air Fryer e asse por 15-20 minutos, sacudindo a cesta ocasionalmente, até ficar crocante.",
-          "Enquanto o grão-de-bico assa, prepare o molho misturando o azeite restante, vinagre, mostarda, sal e pimenta-do-reino.",
-          "Em uma saladeira, junte as folhas verdes, o rabanete fatiado e o grão-de-bico crocante. Regue com o molho e sirva imediatamente."
+          "Pré-aqueça o forno a 200°C eforre uma assadeira com papel-manteiga.",
+          "Distribua as rodelas de abobrinha na assadeira sem sobrepor muito.",
+          "Pincele um fio de azeite sobre as rodelas e tempere com sal e orégano.",
+          "Polvilhe o queijo parmesão ralado por cima de cada rodela de abobrinha.",
+          "Asse por 15 minutos ou até que o queijo esteja derretido e levemente dourado."
         ],
-        "id": "salada-de-rabanete-e-gr-o-de-bico-assado-a8f926"
+        "id": "abobrinha-assada-com-parmes-o-519f1b"
       },
       {
-        "nome": "Pudim de Maçã com 3 Ingredientes e Sem Forno",
+        "nome": "Musse de Chocolate de Liquidificador",
         "curso": "sobremesa",
         "tempo": "15 min",
-        "url": "https://www.minhavida.com.br/receitas/18579-pudim-de-maca-com-3-ingredientes-e-sem-forno",
-        "porque": "Sobremesa prática, leve e rápida de preparar, utilizando apenas três ingredientes e sem a necessidade de forno.",
+        "url": "https://panelinha.com.br",
+        "porque": "Sobremesa curinga a jato, feita em poucos minutos para um docinho rápido a dois.",
         "tags": [
-          "rapido",
-          "sobremesa",
-          "fruta"
+          "rapido"
         ],
-        "rende_sobra": true,
+        "rende_sobra": false,
         "ingredientes": [
-          "2 maçãs grandes, descascadas e picadas",
-          "1 lata de leite condensado",
-          "1 caixa de creme de leite",
-          "Opcional: canela em pó para polvilhar"
+          "200g de chocolate meio amargo picado",
+          "1 caixinha de creme de leite",
+          "3 claras de ovos",
+          "3 colheres de sopa de açúcar"
         ],
         "preparo": [
-          "No liquidificador, bata as maçãs picadas com o leite condensado até obter um creme homogêneo.",
-          "Adicione o creme de leite e bata novamente por cerca de 1 minuto, até incorporar bem.",
-          "Despeje a mistura em um refratário pequeno ou em taças individuais.",
-          "Leve à geladeira por pelo menos 4 horas, ou até firmar. Sirva gelado, opcionalmente polvilhado com canela em pó."
+          "Derreta o chocolate meio amargo em banho-maria ou no micro-ondas em potências de 30 segundos.",
+          "No liquidificador, bata o chocolate derretido com o creme de leite até obter um creme homogêneo.",
+          "Em uma tigela separada, bata as claras em neve firme, adicionando o açúcar aos poucos.",
+          "Incorpore delicadamente as claras em neve ao creme de chocolate com movimentos de baixo para cima.",
+          "Distribua em taças individuais e leve à geladeira por pelo menos 2 horas antes de servir."
         ],
-        "id": "pudim-de-ma-com-3-ingredientes-e-sem-for-ef8848"
+        "id": "musse-de-chocolate-de-liquidificador-2258ea"
       }
     ]
   },
