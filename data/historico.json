@@ -1,45 +1,5 @@
 [
   {
-    "id": "lagarto-na-panela-de-press-o-com-viradin-03d5b8",
-    "titulo": "Lagarto na Panela de Pressão com Viradinho de Couve e Purê de Mandioquinha",
-    "tags": [
-      "carne_vermelha",
-      "panela_pressao",
-      "equilibrado"
-    ],
-    "data": "22/08/2026"
-  },
-  {
-    "id": "rosbife-de-lagarto-na-air-fryer-com-pur--976550",
-    "titulo": "Rosbife de Lagarto na Air Fryer com Purê de Abóbora e Vagem Chamuscada",
-    "tags": [
-      "carne_vermelha",
-      "airfryer",
-      "equilibrado"
-    ],
-    "data": "22/08/2026"
-  },
-  {
-    "id": "salada-de-batata-com-ovo-ac7446",
-    "titulo": "Salada de Batata com Ovo",
-    "tags": [
-      "vegetariano",
-      "rapido",
-      "salada"
-    ],
-    "data": "22/08/2026"
-  },
-  {
-    "id": "mo-a-gelada-12bb9b",
-    "titulo": "Moça Gelada",
-    "tags": [
-      "rapido",
-      "doce",
-      "sem_forno"
-    ],
-    "data": "22/08/2026"
-  },
-  {
     "id": "carne-mo-da-r-pida-temperada-654a2c",
     "titulo": "Carne Moída Rápida Temperada",
     "tags": [
@@ -5083,5 +5043,44 @@
       "rapido"
     ],
     "data": "02/12/2026"
+  },
+  {
+    "id": "salada-r-pida-de-gr-o-de-bico-f4bc9a",
+    "titulo": "Salada Rápida de Grão-de-Bico",
+    "tags": [
+      "salada",
+      "vegetariano",
+      "rapido"
+    ],
+    "data": "03/12/2026"
+  },
+  {
+    "id": "hamb-rguer-caseiro-na-frigideira-com-sal-0cf610",
+    "titulo": "Hambúrguer Caseiro na Frigideira com Salada",
+    "tags": [
+      "carne_vermelha",
+      "grelhado",
+      "rapido"
+    ],
+    "data": "03/12/2026"
+  },
+  {
+    "id": "ragu-de-frigideira-com-piment-es-assados-93acdb",
+    "titulo": "Ragu de Frigideira com Pimentões Assados",
+    "tags": [
+      "carne_vermelha",
+      "rapido",
+      "equilibrio"
+    ],
+    "data": "03/12/2026"
+  },
+  {
+    "id": "musse-de-iogurte-com-leite-em-p-ed492d",
+    "titulo": "Musse de Iogurte com Leite em Pó",
+    "tags": [
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "03/12/2026"
   }
 ]
