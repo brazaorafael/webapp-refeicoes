@@ -1,119 +1,143 @@
 {
-  "gerado_em": "03/12/2026",
+  "gerado_em": "04/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "03/12/2026",
-    "dia_semana": "quinta",
+    "data": "04/12/2026",
+    "dia_semana": "sexta",
     "pratos": [
       {
-        "nome": "Salada Rápida de Grão-de-Bico",
-        "curso": "entrada",
-        "tempo": "15 min",
-        "url": "https://www.panelinha.com.br/receita/salada-rapida-de-grao-de-bico",
-        "porque": "Leve, rica em fibras e proteínas vegetais, equilibrando perfeitamente a refeição antes do prato principal.",
+        "nome": "Fraldinha Assada na Airfryer com Legumes",
+        "curso": "principal",
+        "tempo": "25 min",
+        "url": "https://www.panelinha.com.br/receita/fraldinha-assada-na-air-fryer",
+        "porque": "Corte de carne vermelha favorito do casal, feito de forma super rápida e limpa na Airfryer, garantindo ótima sobra para o dia seguinte.",
         "tags": [
-          "salada",
-          "vegetariano",
+          "carne_vermelha",
+          "airfryer",
+          "rapido"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "1 peça de fraldinha (~800g)",
+          "1 colher (sopa) de azeite",
+          "Sal grosso moído ou sal a gosto",
+          "Pimenta-do-reino moída na hora a gosto"
+        ],
+        "preparo": [
+          "Seque bem a peça de fraldinha com papel-toalha para garantir que o tempero grude.",
+          "Preaqueça a Airfryer a 200 ºC por alguns minutos.",
+          "Tempere a carne de todos os lados com o azeite, o sal e a pimenta-do-reino.",
+          "Coloque a fraldinha no cesto da Airfryer e programe para assar por cerca de 20 minutos.",
+          "Retire, deixe descansar por 5 minutos antes de fatiar para reter os sucos e sirva em seguida."
+        ],
+        "id": "fraldinha-assada-na-airfryer-com-legumes-c67258"
+      },
+      {
+        "nome": "Hambúrguer Caseiro na Airfryer com Acém e Costela",
+        "curso": "principal",
+        "tempo": "15 min",
+        "url": "https://www.panelinha.com.br/receita/hamburguer-na-air-fryer",
+        "porque": "Prato principal à base de carne vermelha muito saboroso, rico em proteínas e preparado sem óleo com total praticidade.",
+        "tags": [
+          "carne_vermelha",
+          "airfryer",
           "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 lata de grão-de-bico escorrido",
-          "1 tomate picado",
-          "2 colheres de sopa de azeite",
-          "Suco de 1/2 limão",
-          "Folhas de manjericão a gosto",
-          "Sal e pimenta-do-reino a gosto"
+          "180g de acém moído",
+          "180g de costela bovina moída",
+          "Azeite a gosto",
+          "Sal e pimenta-do-reino moída na hora a gosto"
         ],
         "preparo": [
-          "Lave e escorra o grão-de-bico enlatado em uma peneira.",
-          "Em uma tigela média, junte o grão-de-bico e o tomate picado.",
-          "Tempere com o azeite, o suco de limão, o sal e a pimenta-do-reino.",
-          "Adicione as folhas de manjericão rasgadas, misture delicadamente e sirva em seguida."
+          "Misture levemente as duas carnes moídas com as mãos e divida em duas porções iguais.",
+          "Modele os hambúrgueres formando discos altos de cerca de 2,5 cm e faça uma leve marca com o polegar no centro.",
+          "Tempere as superfícies de cada hambúrguer com sal e pimenta-do-reino moídos na hora.",
+          "Pincele ou regue com um toque de azeite e acomode na Airfryer preaquecida a 200 ºC.",
+          "Programe por cerca de 8 a 10 minutos para o ponto desejado e sirve quente."
         ],
-        "id": "salada-r-pida-de-gr-o-de-bico-f4bc9a"
+        "id": "hamb-rguer-caseiro-na-airfryer-com-ac-m--e29c9b"
       },
       {
-        "nome": "Hambúrguer Caseiro na Frigideira com Salada",
+        "nome": "Frango Xadrez Prático",
         "curso": "principal",
-        "tempo": "20 min",
-        "url": "https://www.panelinha.com.br/receita/hamburguer-caseiro-na-frigideira",
-        "porque": "Altamente proteico, agrada muito pelo sabor de carne vermelha e fica pronto rapidamente na frigideira.",
+        "tempo": "25 min",
+        "url": "https://www.panelinha.com.br/receita/frango-xadrez",
+        "porque": "Alternativa rica em proteína magra e vegetais coloridos, feita rapidamente em uma única panela com excelente equilíbrio de sabores.",
         "tags": [
-          "carne_vermelha",
-          "grelhado",
+          "frango",
+          "rapido",
+          "equilibrado"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "500g de peito de frango cortado em cubos",
+          "1 pimentão verde e 1 vermelho em cubos",
+          "1 cebola em cubos",
+          "3 colheres (sopa) de molho shoyu",
+          "2 colheres (sopa) de amendoim torrado sem sal"
+        ],
+        "preparo": [
+          "Aqueça uma frigideira grande ou wok em fogo alto com um fio de azeite.",
+          "Refogue a cebola e os pimentões por cerca de 2 minutos até ficarem levemente macios.",
+          "Acrescente os cubos de frango e cozinhe por mais 5 minutos mexendo até dourarem.",
+          "Adicione o molho shoyu e deixe encorpar por 1 minuto.",
+          "Finalize polvilhando o amendoim torrado por cima e sirva quente."
+        ],
+        "id": "frango-xadrez-pr-tico-58beed"
+      },
+      {
+        "nome": "Abóbora Assada com Tomilho na Airfryer",
+        "curso": "entrada",
+        "tempo": "20 min",
+        "url": "https://www.panelinha.com.br/receita/abobora-assada-com-tomilho-na-air-fryer",
+        "porque": "Entrada vegetal leve, aromática e adocicada, preparada com facilidade na Airfryer para abrir o apetite.",
+        "tags": [
+          "vegetariano",
+          "airfryer",
           "rapido"
         ],
-        "rende_sobra": true,
+        "rende_sobra": false,
         "ingredientes": [
-          "400g de patinho moído",
-          "1 colher de sopa de azeite",
-          "Sal a gosto",
-          "Pimenta-do-reino moída na hora a gosto"
-        ],
-        "preparo": [
-          "Divida a carne moída em duas porções e modele os hambúrgueres com as mãos, sem apertar demais.",
-          "Tempere ambos os lados de cada hambúrguer com sal e pimenta-do-reino.",
-          "Aqueça uma frigideira antiaderente com o azeite em fogo médio-alto.",
-          "Coloque os hambúrgueres e deixe grelhar por cerca de 3 a 4 minutos de cada lado até o ponto desejado.",
-          "Retire da frigideira e sirva acompanhado de uma salada fresca."
-        ],
-        "id": "hamb-rguer-caseiro-na-frigideira-com-sal-0cf610"
-      },
-      {
-        "nome": "Ragu de Frigideira com Pimentões Assados",
-        "curso": "principal",
-        "tempo": "30 min",
-        "url": "https://www.panelinha.com.br/receita/ragu-de-frigideira-com-pimentoes-assados",
-        "porque": "Prato à base de carne moída com preparo rápido de frigideira, ideal para garantir sobras para o almoço do dia seguinte.",
-        "tags": [
-          "carne_vermelha",
-          "rapido",
-          "equilibrio"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "400g de carne moída (acém ou patinho)",
-          "1 cebola picada",
-          "2 dentes de alho picados",
-          "1 xícara de tomate pelado em cubos",
-          "1 pimentão fatiado",
-          "2 colheres de sopa de azeite",
+          "300g de abóbora japonesa com casca em cubos",
+          "1 colher (sopa) de azeite",
+          "Ramos de tomilho fresco a gosto",
           "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Aqueça o azeite em uma frigideira grande e refogue a cebola e o alho até maciarem.",
-          "Adicione a carne moída e mexa bem, soltando os grumos, até dourar.",
-          "Acrescente o pimentão fatiado e refogue por mais alguns minutos.",
-          "Junte o tomate pelado, tempere com sal e pimenta, e deixe cozinhar em fogo baixo por 10 minutos para apurar os sabores.",
-          "Sirva quente acompanhado de legumes ou arroz."
+          "Lave bem a casca da abóbora e corte-a em cubos médios de 2 cm, descartando as sementes.",
+          "Em uma tigela, tempere os cubos de abóbora com o azeite, o sal, a pimenta e as folhas de tomilho.",
+          "Transfira a abóbora para o cesto da Airfryer preaquecida a 180 ºC.",
+          "Programe por cerca de 15 a 18 minutos, sacudindo o cesto na metade do tempo para dourar por igual.",
+          "Retire e sirva morna como entrada."
         ],
-        "id": "ragu-de-frigideira-com-piment-es-assados-93acdb"
+        "id": "ab-bora-assada-com-tomilho-na-airfryer-8e2262"
       },
       {
-        "nome": "Musse de Iogurte com Leite em Pó",
+        "nome": "Sobremesa de Doce de Leite com Iogurte em Copinhos",
         "curso": "sobremesa",
         "tempo": "10 min",
-        "url": "https://www.panelinha.com.br/receita/musse-de-iogurte-com-leite-em-po",
-        "porque": "Sobremesa de copo extremamente rápida, sem uso de fogão, ideal para encerrar o jantar a dois de maneira leve.",
+        "url": "https://www.tudogostoso.com.br",
+        "porque": "Uma opção doce equilibrada e cremosa montada em camadas rápidas, sem necessidade de uso de fogão ou forno.",
         "tags": [
           "rapido",
           "vegetariano"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 pote de iogurte natural (170g)",
-          "1/2 xícara de leite em pó",
-          "2 colheres de sopa de açúcar",
-          "Geleia de frutas da preferência para cobrir"
+          "4 colheres (sopa) de doce de leite",
+          "1 pote (170g) de iogurte natural ou grego",
+          "2 colheres (sopa) de castanha-de-caju picada"
         ],
         "preparo": [
-          "Em uma tigela, coloque o iogurte natural, o leite em pó e o açúcar.",
-          "Misture vigorosamente com um batedor de arame (fouet) até obter um creme liso e homogêneo.",
-          "Distribua a mistura em dois potinhos ou taças individuais.",
-          "Cubra com uma camada fina da geleia de frutas escolhida e leve à geladeira por pelo menos 30 minutos antes de servir."
+          "Separe duas taças ou copinhos individuais para a montagem.",
+          "Distribua metade do iogurte natural no fundo de cada copinho.",
+          "Adicione uma camada generosa de doce de leite sobre o iogurte.",
+          "Repita as camadas se desejar e finalize polvilhando as castanhas picadas por cima para dar crocância.",
+          "Sirva imediatamente ou mantenha na geladeira até a hora de consumir."
         ],
-        "id": "musse-de-iogurte-com-leite-em-p-ed492d"
+        "id": "sobremesa-de-doce-de-leite-com-iogurte-e-cf54b2"
       }
     ]
   },
