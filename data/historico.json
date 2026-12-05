@@ -1,45 +1,5 @@
 [
   {
-    "id": "bife-milanesa-assado-na-airfryer-68c2a2",
-    "titulo": "Bife à Milanesa Assado na Airfryer",
-    "tags": [
-      "carne_vermelha",
-      "airfryer",
-      "rapido"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "salada-de-folhas-verdes-com-tomate-e-mol-552e63",
-    "titulo": "Salada de Folhas Verdes com Tomate e Molho de Mostarda e Mel",
-    "tags": [
-      "vegetariano",
-      "salada",
-      "rapido"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "gelatina-mosaico-cremosa-6c14ac",
-    "titulo": "Gelatina Mosaico Cremosa",
-    "tags": [
-      "vegetariano",
-      "rapido",
-      "sobremesa"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "bisteca-de-porco-na-airfryer-com-pur-de--7e915a",
-    "titulo": "Bisteca de Porco na Airfryer com Purê de Mandioquinha",
-    "tags": [
-      "porco",
-      "airfryer",
-      "rapido"
-    ],
-    "data": "23/08/2026"
-  },
-  {
     "id": "fil-de-frango-grelhado-com-arroz-integra-d22d18",
     "titulo": "Filé de Frango Grelhado com Arroz Integral e Brócolis",
     "tags": [
@@ -5081,5 +5041,44 @@
       "vegetariano"
     ],
     "data": "04/12/2026"
+  },
+  {
+    "id": "quibe-assado-na-assadeira-fb738a",
+    "titulo": "Quibe Assado na Assadeira",
+    "tags": [
+      "carne_vermelha",
+      "forno",
+      "rapido"
+    ],
+    "data": "05/12/2026"
+  },
+  {
+    "id": "polenta-cremosa-com-ragu-r-pido-de-carne-adb0a3",
+    "titulo": "Polenta Cremosa com Ragu Rápido de Carne Moída",
+    "tags": [
+      "carne_vermelha",
+      "rapido"
+    ],
+    "data": "05/12/2026"
+  },
+  {
+    "id": "salada-de-folhas-com-molho-iogurte-e-erv-e20266",
+    "titulo": "Salada de Folhas com Molho Iogurte e Ervas",
+    "tags": [
+      "salada",
+      "vegetariano",
+      "rapido"
+    ],
+    "data": "05/12/2026"
+  },
+  {
+    "id": "ma-assada-na-airfryer-com-canela-fb94b1",
+    "titulo": "Maçã Assada na Airfryer com Canela",
+    "tags": [
+      "airfryer",
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "05/12/2026"
   }
 ]

@@ -1,143 +1,121 @@
 {
-  "gerado_em": "04/12/2026",
+  "gerado_em": "05/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "04/12/2026",
-    "dia_semana": "sexta",
+    "data": "05/12/2026",
+    "dia_semana": "sábado",
     "pratos": [
       {
-        "nome": "Fraldinha Assada na Airfryer com Legumes",
+        "nome": "Quibe Assado na Assadeira",
         "curso": "principal",
-        "tempo": "25 min",
-        "url": "https://www.panelinha.com.br/receita/fraldinha-assada-na-air-fryer",
-        "porque": "Corte de carne vermelha favorito do casal, feito de forma super rápida e limpa na Airfryer, garantindo ótima sobra para o dia seguinte.",
+        "tempo": "45 min",
+        "url": "https://panelinha.com.br/receita/quibe-assado",
+        "porque": "Atende perfeitamente à preferência por carne vermelha com um clássico assado sem óleo e que rende ótimas sobras.",
         "tags": [
           "carne_vermelha",
-          "airfryer",
+          "forno",
           "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "1 peça de fraldinha (~800g)",
-          "1 colher (sopa) de azeite",
-          "Sal grosso moído ou sal a gosto",
-          "Pimenta-do-reino moída na hora a gosto"
+          "500g de patinho moído",
+          "1 xícara de chá de trigo para quibe",
+          "1 cebola média picada",
+          "1/2 xícara de chá de folhas de hortelã picadas",
+          "2 colheres de sopa de azeite",
+          "Sal e pimenta síria a gosto"
         ],
         "preparo": [
-          "Seque bem a peça de fraldinha com papel-toalha para garantir que o tempero grude.",
-          "Preaqueça a Airfryer a 200 ºC por alguns minutos.",
-          "Tempere a carne de todos os lados com o azeite, o sal e a pimenta-do-reino.",
-          "Coloque a fraldinha no cesto da Airfryer e programe para assar por cerca de 20 minutos.",
-          "Retire, deixe descansar por 5 minutos antes de fatiar para reter os sucos e sirva em seguida."
+          "Hidrate o trigo para quibe em água por cerca de 30 minutos e esprema bem para retirar o excesso de líquido.",
+          "Em uma tigela grande, misture o patinho moído, o trigo hidratado, a cebola, a hortelã e os temperos.",
+          "Modele e transfira a massa para uma assadeira untada com azeite, alisando bem a superfície.",
+          "Faça cortes superficiais em formato de losango por cima e regue com um fio de azeite.",
+          "Leve ao forno preaquecido a 200°C por cerca de 25 a 30 minutos até dourar."
         ],
-        "id": "fraldinha-assada-na-airfryer-com-legumes-c67258"
+        "id": "quibe-assado-na-assadeira-fb738a"
       },
       {
-        "nome": "Hambúrguer Caseiro na Airfryer com Acém e Costela",
+        "nome": "Polenta Cremosa com Ragu Rápido de Carne Moída",
         "curso": "principal",
-        "tempo": "15 min",
-        "url": "https://www.panelinha.com.br/receita/hamburguer-na-air-fryer",
-        "porque": "Prato principal à base de carne vermelha muito saboroso, rico em proteínas e preparado sem óleo com total praticidade.",
+        "tempo": "30 min",
+        "url": "https://panelinha.com.br/receita/polenta-cremosa-com-ragu-de-carne-moida",
+        "porque": "Combina alta proteína e carboidrato de forma rápida e aconchegante, valorizando a carne vermelha.",
         "tags": [
           "carne_vermelha",
-          "airfryer",
           "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "180g de acém moído",
-          "180g de costela bovina moída",
-          "Azeite a gosto",
-          "Sal e pimenta-do-reino moída na hora a gosto"
+          "1 xícara de chá de fubá pré-cozido",
+          "3 xícaras de chá de caldo de carne (ou água)",
+          "350g de patinho moído",
+          "1 lata de tomate pelado",
+          "1 dente de alho picado",
+          "Azeite e sal a gosto"
         ],
         "preparo": [
-          "Misture levemente as duas carnes moídas com as mãos e divida em duas porções iguais.",
-          "Modele os hambúrgueres formando discos altos de cerca de 2,5 cm e faça uma leve marca com o polegar no centro.",
-          "Tempere as superfícies de cada hambúrguer com sal e pimenta-do-reino moídos na hora.",
-          "Pincele ou regue com um toque de azeite e acomode na Airfryer preaquecida a 200 ºC.",
-          "Programe por cerca de 8 a 10 minutos para o ponto desejado e sirve quente."
+          "Frite o alho e a carne moída em uma panela com azeite até dourarem.",
+          "Adicione o tomate pelado picado, abaixe o fogo e deixe apurar por 10 minutos para formar o ragu.",
+          "Em outra panela, ferva o caldo de carne e adicione o fubá aos poucos, mexendo sem parar para não empelotar.",
+          "Cozinhe a polenta em fogo baixo por cerca de 5 minutos até ficar cremosa.",
+          "Sirva a polenta quente coberta pelo ragu de carne moída."
         ],
-        "id": "hamb-rguer-caseiro-na-airfryer-com-ac-m--e29c9b"
+        "id": "polenta-cremosa-com-ragu-r-pido-de-carne-adb0a3"
       },
       {
-        "nome": "Frango Xadrez Prático",
-        "curso": "principal",
-        "tempo": "25 min",
-        "url": "https://www.panelinha.com.br/receita/frango-xadrez",
-        "porque": "Alternativa rica em proteína magra e vegetais coloridos, feita rapidamente em uma única panela com excelente equilíbrio de sabores.",
-        "tags": [
-          "frango",
-          "rapido",
-          "equilibrado"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "500g de peito de frango cortado em cubos",
-          "1 pimentão verde e 1 vermelho em cubos",
-          "1 cebola em cubos",
-          "3 colheres (sopa) de molho shoyu",
-          "2 colheres (sopa) de amendoim torrado sem sal"
-        ],
-        "preparo": [
-          "Aqueça uma frigideira grande ou wok em fogo alto com um fio de azeite.",
-          "Refogue a cebola e os pimentões por cerca de 2 minutos até ficarem levemente macios.",
-          "Acrescente os cubos de frango e cozinhe por mais 5 minutos mexendo até dourarem.",
-          "Adicione o molho shoyu e deixe encorpar por 1 minuto.",
-          "Finalize polvilhando o amendoim torrado por cima e sirva quente."
-        ],
-        "id": "frango-xadrez-pr-tico-58beed"
-      },
-      {
-        "nome": "Abóbora Assada com Tomilho na Airfryer",
+        "nome": "Salada de Folhas com Molho Iogurte e Ervas",
         "curso": "entrada",
-        "tempo": "20 min",
-        "url": "https://www.panelinha.com.br/receita/abobora-assada-com-tomilho-na-air-fryer",
-        "porque": "Entrada vegetal leve, aromática e adocicada, preparada com facilidade na Airfryer para abrir o apetite.",
+        "tempo": "15 min",
+        "url": "https://receitas.globo.com/ana-maria-braga/",
+        "porque": "Garante leveza, frescor e fibras logo no início da refeição com preparo super rápido.",
         "tags": [
+          "salada",
           "vegetariano",
-          "airfryer",
           "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "300g de abóbora japonesa com casca em cubos",
-          "1 colher (sopa) de azeite",
-          "Ramos de tomilho fresco a gosto",
-          "Sal e pimenta-do-reino a gosto"
+          "1 maço de mix de folhas verdes (alface e rúcula)",
+          "1 pote de iogurte natural",
+          "1 colher de sopa de suco de limão",
+          "1 colher de sopa de azeite",
+          "Hortelã picada e sal a gosto"
         ],
         "preparo": [
-          "Lave bem a casca da abóbora e corte-a em cubos médios de 2 cm, descartando as sementes.",
-          "Em uma tigela, tempere os cubos de abóbora com o azeite, o sal, a pimenta e as folhas de tomilho.",
-          "Transfira a abóbora para o cesto da Airfryer preaquecida a 180 ºC.",
-          "Programe por cerca de 15 a 18 minutos, sacudindo o cesto na metade do tempo para dourar por igual.",
-          "Retire e sirva morna como entrada."
+          "Lave bem as folhas verdes, seque-as e rasgue-as em pedaços menores.",
+          "Disponha as folhas em uma travessa ou saladeira.",
+          "Em uma tigelinha, misture o iogurte natural com o suco de limão, o azeite e a hortelã picada.",
+          "Tempere o molho com uma pitada de sal e mexa bem.",
+          "Sirva o molho à parte ou regue a salada momentos antes de consumir."
         ],
-        "id": "ab-bora-assada-com-tomilho-na-airfryer-8e2262"
+        "id": "salada-de-folhas-com-molho-iogurte-e-erv-e20266"
       },
       {
-        "nome": "Sobremesa de Doce de Leite com Iogurte em Copinhos",
+        "nome": "Maçã Assada na Airfryer com Canela",
         "curso": "sobremesa",
-        "tempo": "10 min",
-        "url": "https://www.tudogostoso.com.br",
-        "porque": "Uma opção doce equilibrada e cremosa montada em camadas rápidas, sem necessidade de uso de fogão ou forno.",
+        "tempo": "15 min",
+        "url": "https://panelinha.com.br/receita/maca-assada-airfryer",
+        "porque": "Sobremesa prática e reconfortante feita na airfryer, sem sujeira e na medida certa para o casal.",
         "tags": [
+          "airfryer",
           "rapido",
           "vegetariano"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "4 colheres (sopa) de doce de leite",
-          "1 pote (170g) de iogurte natural ou grego",
-          "2 colheres (sopa) de castanha-de-caju picada"
+          "2 maçãs inteiras",
+          "1 colher de chá de canela em pó",
+          "1 colher de sopa de açúcar mascavo",
+          "1 colher de chá de manteiga"
         ],
         "preparo": [
-          "Separe duas taças ou copinhos individuais para a montagem.",
-          "Distribua metade do iogurte natural no fundo de cada copinho.",
-          "Adicione uma camada generosa de doce de leite sobre o iogurte.",
-          "Repita as camadas se desejar e finalize polvilhando as castanhas picadas por cima para dar crocância.",
-          "Sirva imediatamente ou mantenha na geladeira até a hora de consumir."
+          "Lave bem as maçãs e retire cuidadosamente o miolo e as sementes pelo topo, sem furar o fundo.",
+          "Preencha a cavidade de cada maçã com a canela em pó e o açúcar mascavo.",
+          "Coloque um pequeno pedaço de manteiga no topo de cada maçã.",
+          "Acomode as maçãs na cesta da Airfryer e programe a 180°C por cerca de 12 a 15 minutos.",
+          "Retire com cuidado quando estiverem macias e caramelizadas, servindo morna."
         ],
-        "id": "sobremesa-de-doce-de-leite-com-iogurte-e-cf54b2"
+        "id": "ma-assada-na-airfryer-com-canela-fb94b1"
       }
     ]
   },
