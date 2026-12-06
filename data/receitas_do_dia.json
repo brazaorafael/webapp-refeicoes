@@ -1,121 +1,115 @@
 {
-  "gerado_em": "05/12/2026",
+  "gerado_em": "06/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "05/12/2026",
-    "dia_semana": "sábado",
+    "data": "06/12/2026",
+    "dia_semana": "domingo",
     "pratos": [
       {
-        "nome": "Quibe Assado na Assadeira",
+        "nome": "Ragú de Frigideira com Carne Moída",
         "curso": "principal",
-        "tempo": "45 min",
-        "url": "https://panelinha.com.br/receita/quibe-assado",
-        "porque": "Atende perfeitamente à preferência por carne vermelha com um clássico assado sem óleo e que rende ótimas sobras.",
+        "tempo": "20 min",
+        "url": "https://www.panelinha.com.br/receita/ragu-de-frigideira",
+        "porque": "Prato de carne vermelha rico em proteína, rápido e perfeito para render sobras saborosas.",
         "tags": [
           "carne_vermelha",
-          "forno",
-          "rapido"
+          "rapido",
+          "grelhado"
         ],
         "rende_sobra": true,
         "ingredientes": [
           "500g de patinho moído",
-          "1 xícara de chá de trigo para quibe",
-          "1 cebola média picada",
-          "1/2 xícara de chá de folhas de hortelã picadas",
-          "2 colheres de sopa de azeite",
-          "Sal e pimenta síria a gosto"
+          "1 lata de tomate pelado em cubos",
+          "1/2 cebola e 2 dentes de alho",
+          "3 colheres (sopa) de azeite e manjericão fresco"
         ],
         "preparo": [
-          "Hidrate o trigo para quibe em água por cerca de 30 minutos e esprema bem para retirar o excesso de líquido.",
-          "Em uma tigela grande, misture o patinho moído, o trigo hidratado, a cebola, a hortelã e os temperos.",
-          "Modele e transfira a massa para uma assadeira untada com azeite, alisando bem a superfície.",
-          "Faça cortes superficiais em formato de losango por cima e regue com um fio de azeite.",
-          "Leve ao forno preaquecido a 200°C por cerca de 25 a 30 minutos até dourar."
+          "Deixe a carne em temperatura ambiente. Pique fino a cebola e o alho.",
+          "Aqueça uma frigideira grande com azeite e doure a carne moída em etapas, sem mexer muito para não juntar água.",
+          "Retire a carne, refogue a cebola e o alho na mesma frigideira até murchar.",
+          "Junte o tomate pelado, a água e devolva a carne à frigideira, misturando bem.",
+          "Deixe apurar por alguns minutos em fogo médio, acerte o sal e finalize com folhas de manjericão."
         ],
-        "id": "quibe-assado-na-assadeira-fb738a"
+        "id": "rag-de-frigideira-com-carne-mo-da-96575c"
       },
       {
-        "nome": "Polenta Cremosa com Ragu Rápido de Carne Moída",
+        "nome": "Sobrecoxas Assadas com Páprica e Ervas",
         "curso": "principal",
-        "tempo": "30 min",
-        "url": "https://panelinha.com.br/receita/polenta-cremosa-com-ragu-de-carne-moida",
-        "porque": "Combina alta proteína e carboidrato de forma rápida e aconchegante, valorizando a carne vermelha.",
+        "tempo": "40 min",
+        "url": "https://www.panelinha.com.br/receita/sobrecoxas-assadas-com-paprica-e-ervas",
+        "porque": "Garante uma proteína suculenta no forno sem exigir trabalho, gerando excelente sobra para o dia seguinte.",
         "tags": [
-          "carne_vermelha",
-          "rapido"
+          "frango",
+          "forno",
+          "equilibrio"
         ],
-        "rende_sobra": false,
+        "rende_sobra": true,
         "ingredientes": [
-          "1 xícara de chá de fubá pré-cozido",
-          "3 xícaras de chá de caldo de carne (ou água)",
-          "350g de patinho moído",
-          "1 lata de tomate pelado",
-          "1 dente de alho picado",
-          "Azeite e sal a gosto"
+          "4 sobrecoxas de frango com pele",
+          "1 colher (sopa) de páprica doce",
+          "2 dentes de alho amassados",
+          "Suco de 1 limão, azeite, sal e ervas secas a gosto"
         ],
         "preparo": [
-          "Frite o alho e a carne moída em uma panela com azeite até dourarem.",
-          "Adicione o tomate pelado picado, abaixe o fogo e deixe apurar por 10 minutos para formar o ragu.",
-          "Em outra panela, ferva o caldo de carne e adicione o fubá aos poucos, mexendo sem parar para não empelotar.",
-          "Cozinhe a polenta em fogo baixo por cerca de 5 minutos até ficar cremosa.",
-          "Sirva a polenta quente coberta pelo ragu de carne moída."
+          "Preaqueça o forno a 200 ºC. Tempere as sobrecoxas com o limão, o alho, o sal, a páprica e as ervas.",
+          "Massageie bem os temperos sobre e sob a pele do frango.",
+          "Disponha as sobrecoxas numa assadeira com a pele virada para cima e regue com um fio de azeite.",
+          "Leve ao forno por cerca de 30 a 35 minutos, até dourar e assar por completo.",
+          "Retire e sirva quente com os acompanhamentos de sua preferência."
         ],
-        "id": "polenta-cremosa-com-ragu-r-pido-de-carne-adb0a3"
+        "id": "sobrecoxas-assadas-com-p-prica-e-ervas-b33281"
       },
       {
-        "nome": "Salada de Folhas com Molho Iogurte e Ervas",
+        "nome": "Bruschetta Desconstruída no Copo",
         "curso": "entrada",
         "tempo": "15 min",
-        "url": "https://receitas.globo.com/ana-maria-braga/",
-        "porque": "Garante leveza, frescor e fibras logo no início da refeição com preparo super rápido.",
+        "url": "https://www.panelinha.com.br/receita/bruschetta-desconstruida-no-copo",
+        "porque": "Entrada fresca, charmosa e sem fritura para abrir o apetite de forma leve.",
         "tags": [
-          "salada",
           "vegetariano",
-          "rapido"
+          "rapido",
+          "salada"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 maço de mix de folhas verdes (alface e rúcula)",
-          "1 pote de iogurte natural",
-          "1 colher de sopa de suco de limão",
-          "1 colher de sopa de azeite",
-          "Hortelã picada e sal a gosto"
+          "3 tomates maduros picados",
+          "1/2 xícara de azeitonas picadas",
+          "Folhas de manjericão fresco e azeite",
+          "1 fatia grossa de pão tostado em cubinhos (croûtons)"
         ],
         "preparo": [
-          "Lave bem as folhas verdes, seque-as e rasgue-as em pedaços menores.",
-          "Disponha as folhas em uma travessa ou saladeira.",
-          "Em uma tigelinha, misture o iogurte natural com o suco de limão, o azeite e a hortelã picada.",
-          "Tempere o molho com uma pitada de sal e mexa bem.",
-          "Sirva o molho à parte ou regue a salada momentos antes de consumir."
+          "Lave e pique os tomates em cubos pequenos, descartando o excesso de sementes.",
+          "Misture os tomates com as azeitonas picadas, azeite e sal em uma tigela.",
+          "Corte o pão em cubinhos e toste rapidamente na frigideira seca até ficarem crocantes.",
+          "Monte em copinhos individuais intercalando a mistura de tomate e os cubinhos de pão.",
+          "Finalize com folhas de manjericão fresco por cima e sirva imediatamente."
         ],
-        "id": "salada-de-folhas-com-molho-iogurte-e-erv-e20266"
+        "id": "bruschetta-desconstru-da-no-copo-6c08ff"
       },
       {
-        "nome": "Maçã Assada na Airfryer com Canela",
+        "nome": "Iogurte Temperado com Frutas Vermelhas no Copinho",
         "curso": "sobremesa",
-        "tempo": "15 min",
-        "url": "https://panelinha.com.br/receita/maca-assada-airfryer",
-        "porque": "Sobremesa prática e reconfortante feita na airfryer, sem sujeira e na medida certa para o casal.",
+        "tempo": "5 min",
+        "url": "https://www.panelinha.com.br/receita/iogurte-temperado-com-frutas-vermelhas-no-copinho",
+        "porque": "Sobremesa rápida, refrescante e sem fogão, equilibrando perfeitamente a refeição.",
         "tags": [
-          "airfryer",
           "rapido",
-          "vegetariano"
+          "vegetariano",
+          "equilibrio"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 maçãs inteiras",
-          "1 colher de chá de canela em pó",
-          "1 colher de sopa de açúcar mascavo",
-          "1 colher de chá de manteiga"
+          "1 pote de iogurte natural integral",
+          "1 colher (chá) de mel ou essência de baunilha",
+          "1/2 xícara de frutas vermelhas frescas ou congeladas"
         ],
         "preparo": [
-          "Lave bem as maçãs e retire cuidadosamente o miolo e as sementes pelo topo, sem furar o fundo.",
-          "Preencha a cavidade de cada maçã com a canela em pó e o açúcar mascavo.",
-          "Coloque um pequeno pedaço de manteiga no topo de cada maçã.",
-          "Acomode as maçãs na cesta da Airfryer e programe a 180°C por cerca de 12 a 15 minutos.",
-          "Retire com cuidado quando estiverem macias e caramelizadas, servindo morna."
+          "Em uma tigela pequena, misture o iogurte natural com o mel ou a essência de baunilha.",
+          "Distribua o iogurte temperado em dois copinhos ou potinhos individuais.",
+          "Cubra com as frutas vermelhas por cima.",
+          "Sirva em seguida ou mantenha refrigerado até a hora da sobremesa."
         ],
-        "id": "ma-assada-na-airfryer-com-canela-fb94b1"
+        "id": "iogurte-temperado-com-frutas-vermelhas-n-1ce26a"
       }
     ]
   },

@@ -1,45 +1,5 @@
 [
   {
-    "id": "fil-de-frango-grelhado-com-arroz-integra-d22d18",
-    "titulo": "Filé de Frango Grelhado com Arroz Integral e Brócolis",
-    "tags": [
-      "frango",
-      "grelhado",
-      "equilibrado"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "bife-de-alcatra-grelhado-com-arroz-e-fei-828230",
-    "titulo": "Bife de Alcatra Grelhado com Arroz e Feijão",
-    "tags": [
-      "carne_vermelha",
-      "grelhado",
-      "rapido"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "chips-de-batata-doce-assados-com-alecrim-624afb",
-    "titulo": "Chips de Batata Doce Assados com Alecrim",
-    "tags": [
-      "vegetariano",
-      "forno",
-      "low_carb"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "banana-grelhada-com-canela-e-mel-9306ef",
-    "titulo": "Banana Grelhada com Canela e Mel",
-    "tags": [
-      "vegetariano",
-      "grelhado",
-      "rapido"
-    ],
-    "data": "23/08/2026"
-  },
-  {
     "id": "carne-louca-desfiada-na-panela-de-press--7b0da2",
     "titulo": "Carne Louca Desfiada na Panela de Pressão",
     "tags": [
@@ -5080,5 +5040,45 @@
       "vegetariano"
     ],
     "data": "05/12/2026"
+  },
+  {
+    "id": "rag-de-frigideira-com-carne-mo-da-96575c",
+    "titulo": "Ragú de Frigideira com Carne Moída",
+    "tags": [
+      "carne_vermelha",
+      "rapido",
+      "grelhado"
+    ],
+    "data": "06/12/2026"
+  },
+  {
+    "id": "sobrecoxas-assadas-com-p-prica-e-ervas-b33281",
+    "titulo": "Sobrecoxas Assadas com Páprica e Ervas",
+    "tags": [
+      "frango",
+      "forno",
+      "equilibrio"
+    ],
+    "data": "06/12/2026"
+  },
+  {
+    "id": "bruschetta-desconstru-da-no-copo-6c08ff",
+    "titulo": "Bruschetta Desconstruída no Copo",
+    "tags": [
+      "vegetariano",
+      "rapido",
+      "salada"
+    ],
+    "data": "06/12/2026"
+  },
+  {
+    "id": "iogurte-temperado-com-frutas-vermelhas-n-1ce26a",
+    "titulo": "Iogurte Temperado com Frutas Vermelhas no Copinho",
+    "tags": [
+      "rapido",
+      "vegetariano",
+      "equilibrio"
+    ],
+    "data": "06/12/2026"
   }
 ]
