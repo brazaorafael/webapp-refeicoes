@@ -1,5 +1,5 @@
 {
-  "gerado_em": "06/12/2026",
+  "gerado_em": "07/12/2026",
   "diario": {
     "tipo": "diario",
     "data": "06/12/2026",
@@ -115,160 +115,120 @@
   },
   "semanal": {
     "tipo": "semanal",
-    "periodo": "02/11 a 08/11/2026",
+    "periodo": "14/12 a 20/12/2026",
     "dias": [
       {
         "dia": "Segunda",
         "pratos": [
           {
-            "nome": "Carne de Panela com Batata e Cenoura na Pressão",
+            "nome": "Salada de Folhas Verdes com Tomate-Cereja e Molho de Mostarda e Mel",
+            "curso": "entrada",
+            "tempo": "5 min",
+            "url": "https://www.panelinha.com.br/receita/Molho-de-mostarda-e-mel",
+            "porque": "Refrescante, leva 5 minutos para montar e abre o apetite equilibrando os pratos principais mais quentes.",
+            "tags": [
+              "salada",
+              "rapido",
+              "vegetariano"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "2 xícaras de mix de folhas (alface e rúcula)",
+              "1/2 xícara de tomates-cereja cortados ao meio",
+              "1 colher de sopa de azeite",
+              "1 colher de chá de vinagre balsâmico",
+              "1 colher de chá de mel",
+              "1 colher de chá de mostarda"
+            ],
+            "preparo": [
+              "Lave bem e seque as folhas e os tomates-cereja.",
+              "Em uma tigelinha, misture o azeite, o vinagre balsâmico, o mel e a mostarda até emulsificar.",
+              "Disponha as folhas e os tomates em uma saladeira.",
+              "Regue com o molho momentos antes de servir."
+            ],
+            "id": "salada-de-folhas-verdes-com-tomate-cerej-a43ce9"
+          },
+          {
+            "nome": "Ragu de Frigideira com Carne Moída e Pimentões",
             "curso": "principal",
-            "tempo": "45 min",
-            "url": "https://www.panelinha.com.br/receita/Carne-de-panela-com-batata-e-cenoura-na-pressao",
-            "porque": "Um clássico da comida caseira, prático e rápido com a panela de pressão, ideal para um jantar nutritivo e com bom rendimento.",
+            "tempo": "20 min",
+            "url": "https://www.panelinha.com.br/receita/ragu-de-frigideira",
+            "porque": "Pronta em cerca de 20 minutos, usa patinho moído e rende excelente quantidade para o dia seguinte.",
             "tags": [
               "carne_vermelha",
-              "panela_pressao",
-              "equilibrio"
+              "rapido"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "1 kg de acém em cubos (~3cm)",
-              "2 colheres (sopa) de óleo",
+              "400g de patinho moído",
+              "1 pimentão vermelho picado em cubos pequenos",
               "1 cebola picada",
               "2 dentes de alho picados",
-              "1 colher (chá) de cominho em pó",
-              "1 colher (chá) de colorau",
-              "½ colher (chá) de canela em pó",
-              "1 xícara (chá) de água fervente",
-              "½ xícara (chá) de vinagre de vinho tinto",
-              "500g de batata bolinha",
-              "2 cenouras médias",
-              "Sal e pimenta-do-reino a gosto"
+              "1/2 xícara de extrato de tomate",
+              "2 colheres de sopa de azeite"
             ],
             "preparo": [
-              "Tempere a carne com cominho, colorau, canela, sal e pimenta-do-reino.",
-              "Na panela de pressão, doure a carne em óleo em fogo médio. Adicione a cebola e o alho, refogando por 2 minutos.",
-              "Regue com vinagre e água fervente. Feche a panela e cozinhe por 30 minutos após pegar pressão.",
-              "Desligue o fogo, espere a pressão sair completamente. Adicione as batatas e cenouras, cozinhe sem pressão por ~15 minutos até ficarem macias.",
-              "Verifique o tempero e sirva a carne com o molho e os legumes, acompanhada de arroz branco."
+              "Aqueça o azeite em uma frigideira grande e refogue a cebola e o alho até dourarem.",
+              "Acrescente o patinho moído e refogue até que perca a cor avermelhada, soltando bem os grumos.",
+              "Adicione o pimentão vermelho e refogue por mais 3 minutos.",
+              "Incorpore o extrato de tomate e um pouco de água, deixando apurar por 5 minutos em fogo baixo.",
+              "Acerte o sal e sirva quente."
             ],
-            "id": "carne-de-panela-com-batata-e-cenoura-na--8f778b"
+            "id": "ragu-de-frigideira-com-carne-mo-da-e-pim-f3785b"
           },
           {
-            "nome": "Picadinho de Carne",
-            "curso": "principal",
-            "tempo": "35 min",
-            "url": "https://www.tudogostoso.com.br/receita/281-picadinho-de-carne.html",
-            "porque": "Um prato de carne vermelha tradicional, fácil de preparar e que pode ser feito em porções que gerem sobras, ideal para acompanhar arroz e farofa.",
-            "tags": [
-              "carne_vermelha",
-              "rapido",
-              "refogado"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "500g de carne bovina (alcatra ou patinho) em cubos pequenos",
-              "2 colheres (sopa) de óleo",
-              "1 cebola picada",
-              "2 dentes de alho amassados",
-              "1 tomate picado",
-              "1 xícara (chá) de molho de tomate",
-              "½ xícara (chá) de água ou caldo de carne",
-              "Cheiro-verde picado a gosto",
-              "Sal e pimenta-do-reino a gosto"
-            ],
-            "preparo": [
-              "Tempere a carne com sal e pimenta-do-reino. Em uma panela, aqueça o óleo e doure a carne em porções para não juntar água.",
-              "Retire a carne e, na mesma panela, refogue a cebola e o alho até ficarem macios.",
-              "Adicione o tomate picado e o molho de tomate, cozinhando por 5 minutos.",
-              "Retorne a carne à panela, adicione a água ou caldo de carne e cozinhe em fogo baixo por cerca de 10-15 minutos, até o molho encorpar.",
-              "Finalize com cheiro-verde picado e sirva quente com arroz e farofa."
-            ],
-            "id": "picadinho-de-carne-6d4f79"
-          },
-          {
-            "nome": "Peito de Frango Grelhado com Molho de Mostarda e Mel",
+            "nome": "Tirinhas de Carne Aceboladas com Pimentão",
             "curso": "principal",
             "tempo": "25 min",
-            "url": "https://www.tudogostoso.com.br/receita/114674-file-de-frango-com-molho-de-mostarda-e-mel.html",
-            "porque": "Uma opção de proteína branca rápida e saborosa, feita na frigideira com um molho agridoce que a torna diferente do frango grelhado comum.",
+            "url": "https://www.panelinha.com.br/receita/tirinhas-de-carne-aceboladas",
+            "porque": "Preparo rápido na frigideira combinando alta proteína com vegetais fibrosos.",
             "tags": [
-              "frango",
-              "rapido",
-              "grelhado"
+              "carne_vermelha",
+              "grelhado",
+              "rapido"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "2 filés de peito de frango (~180g cada)",
-              "1 colher (sopa) de azeite",
-              "Sal e pimenta-do-reino a gosto",
-              "PARA O MOLHO:",
-              "2 colheres (sopa) de mostarda Dijon",
-              "1 colher (sopa) de mel",
-              "1 colher (sopa) de azeite",
-              "Suco de ½ limão"
+              "400g de bife de patinho ou alcatra cortados em tiras",
+              "1 cebola grande em rodelas",
+              "1 pimentão verde em tiras",
+              "2 dentes de alho amassados",
+              "1 colher de sopa de molho inglês",
+              "2 colheres de sopa de azeite"
             ],
             "preparo": [
-              "Tempere os filés de frango com sal e pimenta-do-reino. Aqueça o azeite em uma frigideira em fogo médio-alto.",
-              "Grelhe os filés por 4-5 minutos de cada lado, ou até dourarem e estarem cozidos por dentro. Retire e reserve.",
-              "Na mesma frigideira (ou em uma tigela separada), misture a mostarda, o mel, o azeite e o suco de limão para o molho.",
-              "Leve o molho ao fogo baixo por 1-2 minutos, apenas para aquecer e misturar os sabores.",
-              "Sirva os filés de frango grelhados regados com o molho de mostarda e mel."
+              "Tempere as tiras de carne com alho e sal a gosto.",
+              "Aqueça metade do azeite em uma frigideira em fogo alto e doure a carne rapidamente, retirando-a em seguida.",
+              "Na mesma frigideira, adicione o restante do azeite e refogue a cebola e o pimentão até murcharem.",
+              "Volte a carne para a frigideira, adicione o molho inglês e misture bem por 2 minutos para incorporar.",
+              "Sirva imediatamente."
             ],
-            "id": "peito-de-frango-grelhado-com-molho-de-mo-36343c"
+            "id": "tirinhas-de-carne-aceboladas-com-piment--2265f9"
           },
           {
-            "nome": "Bruschetta de Tomate com Manjericão",
-            "curso": "entrada",
-            "tempo": "15 min",
-            "url": "https://www.tudogostoso.com.br/receita/19601-bruschetta-de-tomate-e-manjericao.html",
-            "porque": "Uma entrada clássica, fresca e fácil de montar, usando ingredientes simples e acessíveis.",
-            "tags": [
-              "rapido",
-              "vegetariano",
-              "entrada"
-            ],
-            "rende_sobra": false,
-            "ingredientes": [
-              "4 fatias de pão italiano ou ciabatta",
-              "2 tomates maduros picados em cubos pequenos",
-              "2 dentes de alho (1 amassado, 1 para esfregar)",
-              "Folhas de manjericão fresco a gosto",
-              "Azeite de oliva extra virgem a gosto",
-              "Sal e pimenta-do-reino a gosto"
-            ],
-            "preparo": [
-              "Leve as fatias de pão a uma torradeira, forno ou frigideira até ficarem levemente douradas e crocantes.",
-              "Esfregue um dente de alho cru em cada fatia de pão torrado.",
-              "Em uma tigela, misture os tomates picados, o alho amassado, as folhas de manjericão rasgadas, azeite, sal e pimenta-do-reino.",
-              "Distribua a mistura de tomate sobre as fatias de pão. Regue com um fio de azeite e sirva imediatamente."
-            ],
-            "id": "bruschetta-de-tomate-com-manjeric-o-db24ad"
-          },
-          {
-            "nome": "Mousse de Chocolate Rápida",
+            "nome": "Creme de Abacate com Cacau e Gotas de Limão",
             "curso": "sobremesa",
-            "tempo": "15 min",
-            "url": "https://www.tudogostoso.com.br/receita/11317-mousse-rapida-de-chocolate.html",
-            "porque": "Uma sobremesa clássica e indulgente que pode ser feita de forma rápida e com poucos ingredientes, perfeita para um doce no dia a dia.",
+            "tempo": "5 min",
+            "url": "https://www.panelinha.com.br/receita/creme-de-abacate-com-cacau",
+            "porque": "Pronta em poucos minutos no liquidificador, saudável, rica em gorduras boas e cremosa.",
             "tags": [
               "rapido",
-              "sobremesa"
+              "vegetariano"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "1 lata de creme de leite sem soro",
-              "1 lata de leite condensado",
-              "1 xícara (chá) de chocolate em pó 50% cacau"
+              "1 abacate maduro pequeno",
+              "2 colheres de sopa de cacau em pó 100%",
+              "2 colheres de sopa de açúcar mascavo ou adoçante",
+              "Gotinhas de suco de limão"
             ],
             "preparo": [
-              "No liquidificador, coloque o creme de leite, o leite condensado e o chocolate em pó.",
-              "Bata por cerca de 3 a 5 minutos, até a mistura ficar homogênea e aerada.",
-              "Despeje a mousse em taças individuais ou em um refratário.",
-              "Leve à geladeira por pelo menos 2 horas antes de servir para firmar."
+              "Retire a polpa do abacate e coloque no copo do liquidificador ou mixer.",
+              "Adicione o cacau em pó, o açúcar mascavo e as gotinhas de limão.",
+              "Bata até obter um creme homogêneo, brilhante e sem pedaços.",
+              "Distribua em duas tigelinhas e leve à geladeira por 15 minutos antes de servir."
             ],
-            "id": "mousse-de-chocolate-r-pida-6d9fb1"
+            "id": "creme-de-abacate-com-cacau-e-gotas-de-li-5d28b1"
           }
         ]
       },
@@ -276,128 +236,113 @@
         "dia": "Terça",
         "pratos": [
           {
-            "nome": "Polenta Cremosa com Carne Moída Gratinada",
+            "nome": "Abobrinha Italiana Grelhada com Hortelã e Azeite",
+            "curso": "entrada",
+            "tempo": "10 min",
+            "url": "https://www.panelinha.com.br/receita/abobrinha-grelhada-com-hortela",
+            "porque": "Aproveita o calor da frigideira trazendo legumes direto para o início da refeição.",
+            "tags": [
+              "vegetariano",
+              "rapido",
+              "grelhado"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "1 abobrinha italiana média fatiada em lâminas finas",
+              "Folhas de 3 ramos de hortelã fresca picadas",
+              "2 colheres de sopa de azeite",
+              "Suco de 1/2 limão",
+              "Sal a gosto"
+            ],
+            "preparo": [
+              "Aqueça uma frigideira ou grill antiaderente com um fio de azeite.",
+              "Disponha as lâminas de abobrinha sem sobrepor muito e deixe grelhar por 2 minutos de cada lado.",
+              "Transfira para um prato de servir.",
+              "Tempere com sal, o restante do azeite, o suco de limão e salpique a hortelã fresca por cima."
+            ],
+            "id": "abobrinha-italiana-grelhada-com-hortel-e-74cc90"
+          },
+          {
+            "nome": "Picadinho de Carne com Legumes e Caldo Encorpado",
             "curso": "principal",
-            "tempo": "40 min",
-            "url": "https://www.tudogostoso.com.br/receita/10148-polenta-cremosa-com-carne-moida.html",
-            "porque": "Um prato completo e reconfortante, combinando carboidrato e proteína, com a polenta rápida de fazer e o molho de carne moída podendo ser preparado previamente.",
+            "tempo": "35 min",
+            "url": "https://receitas.globo.com/anamariabraga/picadinho-de-carne-com-legumes.htm",
+            "porque": "Clássico brasileiro feito cozido na panela, alto teor proteico e sabor caseiro marcante.",
             "tags": [
               "carne_vermelha",
-              "rapido",
-              "forno"
+              "rapido"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "PARA A POLENTA:",
-              "1 xícara (chá) de fubá pré-cozido",
-              "4 xícaras (chá) de água",
-              "1 tablete de caldo de carne (ou sal a gosto)",
-              "2 colheres (sopa) de manteiga",
-              "½ xícara (chá) de queijo parmesão ralado",
-              "PARA A CARNE MOÍDA:",
-              "500g de carne moída",
+              "400g de alcatra ou coxão mole em cubos",
               "1 cebola picada",
-              "2 dentes de alho amassados",
-              "1 lata de tomate pelado picado (ou 1 xícara de molho pronto)",
-              "Sal e pimenta-do-reino a gosto",
-              "Queijo muçarela fatiado a gosto para gratinar"
+              "2 dentes de alho picados",
+              "1 tomate picado sem sementes",
+              "1 cenoura média em cubinhos",
+              "Salsinha picada e azeite"
             ],
             "preparo": [
-              "Prepare a carne moída: refogue cebola e alho, adicione a carne e doure. Junte o tomate pelado, tempere com sal e pimenta e cozinhe por 10 minutos.",
-              "Prepare a polenta: dissolva o caldo de carne na água e leve ao fogo. Quando ferver, adicione o fubá em chuva, mexendo sempre para não empelotar.",
-              "Cozinhe a polenta em fogo baixo por 5-7 minutos, mexendo ocasionalmente, até engrossar. Desligue o fogo, adicione a manteiga e o parmesão, misture bem.",
-              "Em um refratário, faça camadas de polenta e carne moída. Finalize com uma camada de carne moída e cubra com fatias de queijo muçarela.",
-              "Leve ao forno pré-aquecido a 180°C por 15-20 minutos, ou até o queijo gratinar e borbulhar. Sirva quente."
+              "Aqueça o azeite em uma panela e doure os cubos de carne de todos os lados.",
+              "Adicione a cebola e o alho, refogando até murcharem.",
+              "Acrescente o tomate, a cenoura e cubra com água quente.",
+              "Tampe e deixe cozinhar em fogo médio por cerca de 20 minutos até a carne amaciar.",
+              "Finalize com salsinha picada e sirva."
             ],
-            "id": "polenta-cremosa-com-carne-mo-da-gratinad-612ba7"
+            "id": "picadinho-de-carne-com-legumes-e-caldo-e-65b8fe"
           },
           {
-            "nome": "Bife à Milanesa Assado na Airfryer",
+            "nome": "Filé de Frango Grelhado com Páprica e Legumes Salteados",
             "curso": "principal",
-            "tempo": "30 min",
-            "url": "https://panelinha.com.br/receita/Bife-a-milanesa-na-Air-Fryer-da-Rita-Lobo",
-            "porque": "Uma versão mais saudável do clássico bife à milanesa, feita na airfryer para garantir crocância sem a necessidade de fritura em óleo.",
-            "tags": [
-              "carne_vermelha",
-              "airfryer",
-              "rapido"
-            ],
-            "rende_sobra": false,
-            "ingredientes": [
-              "2 bifes de carne (contrafilé ou alcatra) finos (~150g cada)",
-              "1 ovo batido",
-              "1 xícara (chá) de farinha de rosca",
-              "½ xícara (chá) de farinha de trigo",
-              "Sal e pimenta-do-reino a gosto",
-              "Azeite em spray ou pincel para untar"
-            ],
-            "preparo": [
-              "Tempere os bifes com sal e pimenta-do-reino. Prepare três pratos: um com farinha de trigo, um com o ovo batido e outro com a farinha de rosca.",
-              "Passe cada bife primeiro na farinha de trigo, depois no ovo batido e, por último, na farinha de rosca, cobrindo bem todos os lados.",
-              "Pré-aqueça a Airfryer a 180°C por 5 minutos. Unte os bifes empanados com azeite em spray ou pincel.",
-              "Coloque os bifes na cesta da Airfryer, sem sobrepor, e asse por 10-12 minutos, virando na metade do tempo, até dourarem e ficarem crocantes.",
-              "Sirva imediatamente, acompanhado de salada ou purê."
-            ],
-            "id": "bife-milanesa-assado-na-airfryer-68c2a2"
-          },
-          {
-            "nome": "Salada de Grão-de-Bico com Pepino e Rabanete",
-            "curso": "entrada",
             "tempo": "20 min",
-            "url": "https://www.panelinha.com.br/receita/Salada-fatuche-com-grao-de-bico",
-            "porque": "Uma salada fresca, crocante e com boa fonte de proteína vegetal, muito rápida de montar e saudável.",
+            "url": "https://www.panelinha.com.br/receita/fileto-de-frango-grelhado",
+            "porque": "Praticidade máxima para uma noite corrida, com páprica conferindo cor e sabor.",
             "tags": [
-              "vegetariano",
-              "salada",
+              "frango",
+              "grelhado",
               "rapido"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "1 maço de alface americana",
-              "1 lata de grão-de-bico cozido (1½ xícara)",
-              "6 rabanetes fatiados",
-              "1 pepino japonês fatiado",
-              "Folhas de hortelã a gosto",
-              "PARA O MOLHO:",
-              "¼ xícara (chá) de tahine",
-              "¼ xícara (chá) de água filtrada",
-              "1 dente de alho amassado",
-              "Caldo de 1 limão",
-              "Azeite a gosto",
-              "Sal e pimenta-do-reino a gosto"
+              "2 filés de peito de frango",
+              "1 colher de chá de páprica doce",
+              "Suco de 1/2 limão",
+              "1 abobrinha pequena em rodelas",
+              "1 cenoura pequena em rodelas finas",
+              "2 colheres de sopa de azeite"
             ],
             "preparo": [
-              "Lave as folhas de alface e hortelã, seque bem e rasgue a alface. Reserve.",
-              "Num pote com tampa, misture tahine, água, alho, caldo de limão, azeite, sal e pimenta para o molho. Chacoalhe bem.",
-              "Em uma tigela, misture o grão-de-bico escorrido, pepino e rabanete fatiados.",
-              "Adicione as folhas de alface e hortelã à tigela, regue com o molho e misture delicadamente antes de servir."
+              "Tempere os filés de frango com o limão, a páprica e sal.",
+              "Aqueça metade do azeite em uma frigideira e grelhe os filés por 4 minutos de cada lado até dourarem.",
+              "Retire o frango e reserve.",
+              "Na mesma frigideira, adicione o restante do azeite e salteie a abobrinha e a cenoura por 5 minutos até ficarem al dente.",
+              "Sirve os legumes ao lado do frango."
             ],
-            "id": "salada-de-gr-o-de-bico-com-pepino-e-raba-abd466"
+            "id": "fil-de-frango-grelhado-com-p-prica-e-leg-1ec291"
           },
           {
-            "nome": "Sobremesa de 3 Ingredientes (Leite Condensado, Limão e Biscoito)",
+            "nome": "Banana Caramelizada na Frigideira com Canela",
             "curso": "sobremesa",
-            "tempo": "15 min",
-            "url": "https://www.tudogostoso.com.br/receita/11317-mousse-rapida-de-limao.html",
-            "porque": "Extremamente simples e rápida, ideal para quando o tempo é curto e a vontade de um doce é grande.",
+            "tempo": "8 min",
+            "url": "https://www.tudogostoso.com.br/receita/180295-banana-caramelizada-rapida.html",
+            "porque": "Pronta em poucos minutos na frigideira, matando a vontade de doce de forma simples.",
             "tags": [
               "rapido",
-              "sobremesa"
+              "vegetariano"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "1 lata de leite condensado",
-              "1 caixa de creme de leite",
-              "Suco de 2 limões",
-              "Biscoitos maizena ou tipo cookie (opcional, para base ou decoração)"
+              "2 bananas nanicas maduras cortadas ao meio no sentido do comprimento",
+              "1 colher de chá de manteiga",
+              "1 colher de chá de canela em pó",
+              "1 fio de mel"
             ],
             "preparo": [
-              "No liquidificador, bata o leite condensado, o creme de leite e o suco dos limões até obter um creme homogêneo e espesso.",
-              "Em taças individuais ou um refratário, faça uma camada de biscoitos triturados (opcional).",
-              "Despeje o creme de limão sobre a camada de biscoitos ou diretamente nas taças.",
-              "Leve à geladeira por pelo menos 1 hora para firmar. Decore com raspas de limão ou mais biscoitos antes de servir."
+              "Aqueça a manteiga em uma frigideira pequena em fogo médio.",
+              "Coloque as fatias de banana com a face cortada para baixo.",
+              "Deixe dourar por cerca de 3 minutos, vire com cuidado e doure o outro lado.",
+              "Polvilhe a canela em pó por cima, regue com o fio de mel e sirva morna."
             ],
-            "id": "sobremesa-de-3-ingredientes-leite-conden-5e3e1d"
+            "id": "banana-caramelizada-na-frigideira-com-ca-b57eb4"
           }
         ]
       },
@@ -405,157 +350,111 @@
         "dia": "Quarta",
         "pratos": [
           {
-            "nome": "Carne Louca Desfiada",
-            "curso": "principal",
-            "tempo": "45 min",
-            "url": "https://www.panelinha.com.br/receita/Carne-louca-desfiada-para-sanduiche",
-            "porque": "Uma receita de carne vermelha que pode ser feita na panela de pressão, resultando em uma carne super macia e desfiada, versátil para sanduíches ou como acompanhamento.",
+            "nome": "Salada Rápida de Pepino com Iogurte e Limão",
+            "curso": "entrada",
+            "tempo": "10 min",
+            "url": "https://www.tudogostoso.com.br/receita/190453-salada-de-pepino-com-iogurte.html",
+            "porque": "Extremamente refrescante, leve e com textura crocante para contrastar com pratos quentes.",
             "tags": [
-              "carne_vermelha",
-              "panela_pressao",
-              "rapido"
+              "salada",
+              "rapido",
+              "vegetariano"
             ],
-            "rende_sobra": true,
+            "rende_sobra": false,
             "ingredientes": [
-              "1 kg de carne bovina (paleta ou acém) em peça",
-              "2 colheres (sopa) de óleo",
-              "1 cebola grande em rodelas",
-              "1 pimentão verde em tiras",
-              "1 pimentão vermelho em tiras",
-              "2 dentes de alho amassados",
-              "1 lata de tomate pelado picado",
-              "1 xícara (chá) de caldo de carne",
-              "½ xícara (chá) de azeitonas verdes fatiadas",
-              "Cheiro-verde picado a gosto",
-              "Sal e pimenta-do-reino a gosto"
+              "1 pepino japonês fatiado bem fino",
+              "3 colheres de sopa de iogurte natural desnatado",
+              "Folhas de hortelã picadas",
+              "Suco de 1/2 limão",
+              "Sal a gosto"
             ],
             "preparo": [
-              "Tempere a carne com sal e pimenta-do-reino. Na panela de pressão, doure a carne em óleo de todos os lados.",
-              "Adicione a cebola, alho, pimentões, tomate pelado e caldo de carne. Feche a panela.",
-              "Cozinhe na pressão por 40 minutos após chiar. Desligue o fogo e espere a pressão sair naturalmente.",
-              "Retire a carne e desfie com dois garfos. Retorne a carne desfiada à panela com o molho.",
-              "Junte as azeitonas e o cheiro-verde. Aqueça por mais 5 minutos e sirva quente."
+              "Fatie o pepino japonês em rodelas bem finas (se preferir, use um mandolin).",
+              "Em uma tigela, misture o iogurte natural com o suco de limão e o sal.",
+              "Adicione o pepino fatiado e misture bem.",
+              "Salpique a hortelã picada por cima e sirva gelado."
             ],
-            "id": "carne-louca-desfiada-2752bc"
+            "id": "salada-r-pida-de-pepino-com-iogurte-e-li-94d230"
           },
           {
-            "nome": "Fricassê de Frango Cremoso",
+            "nome": "Almôndegas ao Forno com Molho de Tomate Rápido",
             "curso": "principal",
             "tempo": "35 min",
-            "url": "https://www.tudogostoso.com.br/receita/2950-fricasse-de-frango.html",
-            "porque": "Uma opção de proteína branca cremosa e saborosa, fácil de preparar e que agrada a muitos, rendendo bem e podendo ser gratinado no forno.",
+            "url": "https://www.panelinha.com.br/receita/almondegas-ao-forno",
+            "porque": "Assadas sem óleo de fritura, evitam sujeira e rendem porções muito saborosas.",
             "tags": [
-              "frango",
-              "rapido",
+              "carne_vermelha",
               "forno"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "1 peito de frango cozido e desfiado",
-              "1 lata de milho verde escorrida",
-              "1 lata de creme de leite",
-              "1 copo de requeijão cremoso",
-              "½ cebola picada",
-              "2 dentes de alho amassados",
-              "1 colher (sopa) de azeite",
-              "Queijo muçarela fatiado a gosto",
-              "Batata palha (opcional, para decorar)",
-              "Sal e pimenta-do-reino a gosto"
+              "400g de carne moída",
+              "1 ovo",
+              "2 colheres de sopa de aveia em flocos finos",
+              "1 cebola pequena picada",
+              "1 xícara de molho de tomate natural",
+              "Azeite, sal e pimenta-do-reino"
             ],
             "preparo": [
-              "Em uma panela, aqueça o azeite e refogue a cebola e o alho até dourarem.",
-              "Adicione o frango desfiado, o milho, o creme de leite e o requeijão. Misture bem e tempere com sal e pimenta.",
-              "Despeje o fricassê em um refratário e cubra com as fatias de queijo muçarela.",
-              "Leve ao forno pré-aquecido a 200°C por cerca de 15 minutos, ou até o queijo derreter e gratinar.",
-              "Retire do forno, decore com batata palha (se usar) e sirva quente."
+              "Pré-aquecer o forno a 200°C.",
+              "Em uma tigela, misture a carne moída, o ovo, a aveia, a cebola picada, sal e pimenta até dar liga.",
+              "Modele as almôndegas em formato de bolinhas e disponha em uma assadeira untada com azeite.",
+              "Leve ao forno por cerca de 20 minutos até dourarem.",
+              "Cubra com o molho de tomate aquecido na hora de servir."
             ],
-            "id": "fricass-de-frango-cremoso-7e3012"
+            "id": "alm-ndegas-ao-forno-com-molho-de-tomate--2250a1"
           },
           {
-            "nome": "Filé Mignon Suíno Assado com Ervas",
+            "nome": "Papilote de Frango com Tomates e Tomilho",
             "curso": "principal",
-            "tempo": "40 min",
-            "url": "https://www.tudogostoso.com.br/receita/11846-file-mignon-suino-assado-com-ervas.html",
-            "porque": "Um prato de carne de porco (preferência do casal) prático, saboroso e assado no forno, ideal para um jantar equilibrado.",
+            "tempo": "30 min",
+            "url": "https://www.panelinha.com.br/receita/papilote-de-frango",
+            "porque": "Assado fechado no papel-alumínio, retém todos os sucos resultando em um prato leve e limpo.",
             "tags": [
-              "porco",
+              "frango",
               "forno",
-              "equilibrio"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "1 peça de filé mignon suíno (~800g)",
-              "2 dentes de alho amassados",
-              "1 colher (sopa) de alecrim fresco picado",
-              "1 colher (sopa) de tomilho fresco picado",
-              "2 colheres (sopa) de azeite",
-              "Suco de ½ limão",
-              "Sal e pimenta-do-reino a gosto"
-            ],
-            "preparo": [
-              "Tempere o filé mignon suíno com alho amassado, alecrim, tomilho, azeite, suco de limão, sal e pimenta-do-reino. Deixe marinar por 15 minutos.",
-              "Pré-aqueça o forno a 200°C.",
-              "Em uma assadeira, coloque o filé mignon suíno e leve para assar por cerca de 30-35 minutos, virando na metade do tempo, até dourar e ficar cozido por dentro.",
-              "Retire do forno, fatie e sirva imediatamente com os sucos da assadeira."
-            ],
-            "id": "fil-mignon-su-no-assado-com-ervas-0e25e3"
-          },
-          {
-            "nome": "Pão de Alho na Air Fryer",
-            "curso": "entrada",
-            "tempo": "15 min",
-            "url": "https://www.panelinha.com.br/receita/Pao-de-alho-na-Air-Fryer-da-Rita-Lobo",
-            "porque": "Uma entrada rápida e deliciosa, feita na air fryer para evitar fritura em óleo, resultando em um pão de alho crocante e saboroso.",
-            "tags": [
-              "rapido",
-              "airfryer",
-              "entrada"
+              "low_carb"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "1 baguete pequena ou 2 pães franceses",
-              "2 colheres (sopa) de manteiga sem sal em temperatura ambiente",
-              "2 dentes de alho amassados",
-              "1 colher (sopa) de salsinha picada",
-              "Sal a gosto"
+              "2 filés de peito de frango",
+              "1 xícara de tomates sweet grape cortados ao meio",
+              "1/2 cebola fatiada em luas",
+              "Ramos de tomilho fresco",
+              "2 colheres de sopa de azeite",
+              "Sal e pimenta-do-reino"
             ],
             "preparo": [
-              "Corte o pão em fatias, sem ir até o final da base. Reserve.",
-              "Em uma tigela pequena, misture a manteiga, o alho amassado, a salsinha picada e uma pitada de sal.",
-              "Espalhe a pasta de alho entre as fatias do pão e também por cima.",
-              "Pré-aqueça a Air Fryer a 180°C por 3 minutos. Coloque o pão de alho na cesta.",
-              "Asse por 8-10 minutos, ou até o pão ficar dourado e crocante. Sirva quente."
+              "Pré-aqueça o forno a 200°C.",
+              "Corte dois pedaços grandes de papel-alumínio.",
+              "No centro de cada pedaço, coloque um filé de frango temperado com sal e pimenta.",
+              "Distribua por cima os tomates, a cebola e os ramos de tomilho, regando com o azeite.",
+              "Feche bem as bordas do papel-alumínio formando trouxinhas herméticas e leve ao forno por 25 minutos."
             ],
-            "id": "p-o-de-alho-na-air-fryer-be6cd7"
+            "id": "papilote-de-frango-com-tomates-e-tomilho-103552"
           },
           {
-            "nome": "Bolo de Caneca no Micro-ondas",
+            "nome": "Frutas Vermelhas com Iogurte Grego e Mel",
             "curso": "sobremesa",
             "tempo": "5 min",
-            "url": "https://www.tudogostoso.com.br/receita/114674-bolo-de-caneca-de-chocolate.html",
-            "porque": "Uma sobremesa individual super rápida, perfeita para a vontade de um doce caseiro sem muito trabalho.",
+            "url": "https://receitas.globo.com/anamariabraga/iogurte-grego-com-frutas-vermelhas.htm",
+            "porque": "Zero preparo pesado, refrescante, equilibrada e com boa densidade de proteínas.",
             "tags": [
               "rapido",
-              "sobremesa"
+              "vegetariano"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "4 colheres (sopa) de farinha de trigo",
-              "4 colheres (sopa) de açúcar",
-              "2 colheres (sopa) de chocolate em pó ou achocolatado",
-              "1 ovo pequeno",
-              "3 colheres (sopa) de leite",
-              "3 colheres (sopa) de óleo",
-              "½ colher (chá) de fermento em pó"
+              "1 pote (100g) de iogurte grego natural",
+              "1/2 xícara de morangos picados ou frutas vermelhas",
+              "1 colher de chá de mel"
             ],
             "preparo": [
-              "Em uma caneca grande, misture a farinha, o açúcar e o chocolate em pó.",
-              "Adicione o ovo, o leite e o óleo. Misture bem com um garfo até a massa ficar homogênea.",
-              "Acrescente o fermento em pó e misture delicadamente.",
-              "Leve a caneca ao micro-ondas em potência alta por 1 minuto e 30 segundos a 2 minutos (o tempo pode variar).",
-              "Sirva imediatamente, opcionalmente com sorvete ou calda."
+              "Em uma tigelinha ou copo, coloque o iogurte grego natural.",
+              "Adicione os morangos picados ou frutas vermelhas por cima.",
+              "Finalize regando com o fio de mel e sirva em seguida."
             ],
-            "id": "bolo-de-caneca-no-micro-ondas-dc2b6b"
+            "id": "frutas-vermelhas-com-iogurte-grego-e-mel-376bc7"
           }
         ]
       },
@@ -563,153 +462,114 @@
         "dia": "Quinta",
         "pratos": [
           {
-            "nome": "Rosbife de Lagarto na Air Fryer",
-            "curso": "principal",
-            "tempo": "30 min",
-            "url": "https://www.panelinha.com.br/receita/Rosbife-de-lagarto-na-Air-Fryer-da-Rita-Lobo",
-            "porque": "Uma opção de carne vermelha magra e saborosa, que cozinha de forma eficiente e sem fritura na air fryer, ótimo para fatiar e servir com acompanhamentos.",
-            "tags": [
-              "carne_vermelha",
-              "airfryer",
-              "rapido"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "1 peça de lagarto (800 g)",
-              "1 colher (sopa) de sal grosso",
-              "3 colheres (chá) de páprica doce",
-              "½ colher (chá) de pimenta-do-reino em grãos",
-              "2 colheres (chá) de azeite"
-            ],
-            "preparo": [
-              "Seque bem a carne com papel-toalha. No pilão, bata o sal grosso com a pimenta e a páprica até quebrar bem os grãos.",
-              "Besunte a peça de lagarto com azeite e carimbe nas especiarias, cobrindo toda a superfície da carne, pressionando bem.",
-              "Pré-aqueça a Air Fryer a 200 ºC e asse o rosbife por 20 minutos.",
-              "Transfira o rosbife assado para uma tábua e deixe descansar por 10 minutos antes de fatiar para que os sucos se redistribuam. Sirva a seguir."
-            ],
-            "id": "rosbife-de-lagarto-na-air-fryer-ed6dd1"
-          },
-          {
-            "nome": "Picadinho Oriental com Abóbora e Brócolis",
-            "curso": "principal",
-            "tempo": "35 min",
-            "url": "https://www.tudogostoso.com.br/receita/201209-picadinho-oriental-com-abobora-e-brocolis.html",
-            "porque": "Um picadinho de carne vermelha com um toque diferente e saudável, incorporando legumes como abóbora e brócolis, rápido de fazer.",
-            "tags": [
-              "carne_vermelha",
-              "rapido",
-              "equilibrio"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "500g de carne bovina (alcatra ou patinho) em cubos",
-              "1 colher (sopa) de óleo de gergelim (ou azeite)",
-              "1 cebola picada",
-              "2 dentes de alho amassados",
-              "1 pedaço pequeno de gengibre ralado (2cm)",
-              "200g de abóbora cabotiá em cubos",
-              "1 maço pequeno de brócolis picado",
-              "2 colheres (sopa) de shoyu",
-              "1 colher (sopa) de mel ou açúcar mascavo",
-              "¼ xícara (chá) de água",
-              "Sal e pimenta-do-reino a gosto",
-              "Gergelim torrado para finalizar (opcional)"
-            ],
-            "preparo": [
-              "Tempere a carne com sal e pimenta. Aqueça o óleo de gergelim em uma panela e doure a carne em porções. Reserve.",
-              "Na mesma panela, refogue a cebola, alho e gengibre até perfumar.",
-              "Adicione a abóbora e o brócolis, refogue por 5 minutos. Retorne a carne à panela.",
-              "Misture o shoyu, o mel e a água. Despeje sobre a carne e os legumes, cozinhe em fogo baixo por 10-15 minutos, até a abóbora ficar macia e o molho encorpar.",
-              "Verifique o tempero, finalize com gergelim torrado (se usar) e sirva com arroz branco."
-            ],
-            "id": "picadinho-oriental-com-ab-bora-e-br-coli-07e8d3"
-          },
-          {
-            "nome": "Curry de Peixe com Leite de Coco",
-            "curso": "principal",
-            "tempo": "30 min",
-            "url": "https://www.tudogostoso.com.br/receita/188448-curry-de-peixe-com-leite-de-coco.html",
-            "porque": "A única opção de peixe da semana, preparada de forma rápida e sem fritura, em um molho saboroso e aromático, perfeita para variar o cardápio.",
-            "tags": [
-              "peixe",
-              "rapido",
-              "refogado"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "500g de filés de peixe branco (tilápia, cação ou merluza)",
-              "1 cebola picada",
-              "2 dentes de alho amassados",
-              "1 pedaço pequeno de gengibre ralado (2cm)",
-              "1 colher (sopa) de pasta de curry (ou 1 colher de chá de curry em pó)",
-              "1 lata de leite de coco (400ml)",
-              "1 pimentão vermelho em tiras",
-              "½ xícara (chá) de coentro picado",
-              "1 colher (sopa) de azeite",
-              "Sal e pimenta-do-reino a gosto"
-            ],
-            "preparo": [
-              "Tempere os filés de peixe com sal e pimenta-do-reino. Reserve.",
-              "Em uma panela, aqueça o azeite e refogue a cebola, alho e gengibre até perfumar.",
-              "Adicione a pasta de curry (ou pó) e refogue por 1 minuto. Junte o pimentão e refogue por mais 3 minutos.",
-              "Despeje o leite de coco na panela, misture bem e deixe ferver. Com cuidado, adicione os filés de peixe.",
-              "Cozinhe em fogo baixo por 8-10 minutos, ou até o peixe ficar cozido. Finalize com coentro picado e sirva com arroz branco."
-            ],
-            "id": "curry-de-peixe-com-leite-de-coco-97f93a"
-          },
-          {
-            "nome": "Grão-de-Bico Assado com Especiarias",
+            "nome": "Cestinha de Tomates Assados com Alho e Manjericão",
             "curso": "entrada",
-            "tempo": "40 min",
-            "url": "https://www.panelinha.com.br/receita/Grao-de-bico-assado-com-especiarias",
-            "porque": "Um snack crocante e proteico, perfeito como aperitivo ou para beliscar antes do jantar, feito no forno ou air fryer.",
+            "tempo": "20 min",
+            "url": "https://www.panelinha.com.br/receita/tomates-assados-com-alho",
+            "porque": "Concentra os sabores dos vegetais com zero atenção ativa enquanto aquece.",
             "tags": [
+              "forno",
               "vegetariano",
-              "airfryer",
               "rapido"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "2 latas de grão-de-bico cozido",
-              "3 colheres (sopa) de azeite",
-              "1 colher (sopa) de cominho em pó",
-              "1 colher (sopa) de páprica doce",
-              "Raspas de 1 limão (opcional)",
-              "Sal e pimenta-do-reino a gosto"
+              "2 xícaras de tomates italianos pequenos ou cereja",
+              "2 dentes de alho com casca levemente esmagados",
+              "Ramos de manjericão fresco",
+              "2 colheres de sopa de azeite",
+              "Sal grosso a gosto"
             ],
             "preparo": [
-              "Escorra o grão-de-bico e seque bem com papel toalha.",
-              "Em uma assadeira, misture o grão-de-bico com azeite, cominho, páprica, sal e pimenta-do-reino.",
-              "Espalhe em uma única camada e leve ao forno pré-aquecido a 200°C (ou Air Fryer) por 30-40 minutos, mexendo na metade do tempo, até ficar crocante.",
-              "Opcional: adicione raspas de limão após assar. Sirva quente ou frio como petisco."
+              "Pré-aqueça o forno a 200°C.",
+              "Em uma travessa pequena, coloque os tomates inteiros e os dentes de alho.",
+              "Regue generosamente com o azeite e salpique sal grosso e o manjericão.",
+              "Leve ao forno por cerca de 15 minutos até que os tomates comecem a estourar e murchar."
             ],
-            "id": "gr-o-de-bico-assado-com-especiarias-7141f0"
+            "id": "cestinha-de-tomates-assados-com-alho-e-m-f702a6"
           },
           {
-            "nome": "Creme de Papaia com Cassis",
-            "curso": "sobremesa",
-            "tempo": "10 min",
-            "url": "https://www.tudogostoso.com.br/receita/154446-creme-de-mamao-com-cassis.html",
-            "porque": "Uma sobremesa clássica e refrescante, feita rapidamente no liquidificador, ideal para finalizar uma refeição levemente.",
+            "nome": "Lombo Suíno Assado com Ervas e Mostarda",
+            "curso": "principal",
+            "tempo": "40 min",
+            "url": "https://www.tudogostoso.com.br/receita/124356-lombo-suino-assado-com-mostarda.html",
+            "porque": "Opção de carne magra assada no forno com excelente sobra saborosa para o dia seguinte.",
             "tags": [
-              "rapido",
-              "sobremesa",
-              "frutas"
+              "porco",
+              "forno"
+            ],
+            "rende_sobra": true,
+            "ingredientes": [
+              "400g de peça de lombo suíno",
+              "1 colher de sopa de mustardas em grãos",
+              "2 dentes de alho picados",
+              "Suco de 1 limão",
+              "Ramos de alecrim fresco",
+              "2 colheres de sopa de azeite"
+            ],
+            "preparo": [
+              "Pré-aqueça o forno a 200°C.",
+              "Tempere o lombo suíno com o alho, o suco de limão e o sal.",
+              "Pincele a mostarda em grãos por toda a superfície da carne e decore com os ramos de alecrim.",
+              "Coloque em uma assadeira, regue com o azeite, cubra com papel-alumínio e asse por 25 minutos.",
+              "Retire o alumínio e deixe por mais 10 minutos para dourar."
+            ],
+            "id": "lombo-su-no-assado-com-ervas-e-mostarda-c82f21"
+          },
+          {
+            "nome": "Sobrecoxas de Frango Assadas com Laranja e Alecrim",
+            "curso": "principal",
+            "tempo": "45 min",
+            "url": "https://www.panelinha.com.br/receita/sobrecoxa-de-frango-com-laranja",
+            "porque": "O frango vai direto ao forno marinando em sabores fáceis, ficando extremamente suculento.",
+            "tags": [
+              "frango",
+              "forno"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "1 mamão papaia maduro, sem casca e sementes",
-              "2 bolas de sorvete de creme",
-              "2 colheres (sopa) de licor de cassis (opcional)",
-              "Folhas de hortelã para decorar (opcional)"
+              "4 unidades de coxas e sobrecoxas de frango sem excesso de gordura",
+              "Suco de 1 laranja espremida",
+              "2 dentes de alho picados",
+              "Ramos de alecrim fresco",
+              "2 colheres de sopa de azeite",
+              "Sal e pimenta-do-reino"
             ],
             "preparo": [
-              "Corte o mamão papaia em pedaços e coloque no liquidificador.",
-              "Adicione as bolas de sorvete de creme ao liquidificador.",
-              "Bata tudo até obter um creme homogêneo e liso.",
-              "Despeje o creme em taças individuais. Regue com o licor de cassis (se usar) e decore com folhas de hortelã. Sirva imediatamente."
+              "Pré-aqueça o forno a 200°C.",
+              "Disponha as sobrecoxas em uma assadeira e tempere com alho, sal, pimenta e o suco de laranja.",
+              "Adicione os ramos de alecrim e regue com o azeite.",
+              "Cubra com papel-alumínio e leve ao forno por 30 minutos.",
+              "Retire o papel e deixe assar por mais 15 minutos até a pele ficar dourada."
             ],
-            "id": "creme-de-papaia-com-cassis-446b9f"
+            "id": "sobrecoxas-de-frango-assadas-com-laranja-bcde3e"
+          },
+          {
+            "nome": "Pêra Assada com Canela e Queijo Cottage",
+            "curso": "sobremesa",
+            "tempo": "20 min",
+            "url": "https://www.panelinha.com.br/receita/pera-assada-com-canela",
+            "porque": "Sobremesa quente aconchegante combinando a doçura da fruta com o contraste do queijo.",
+            "tags": [
+              "forno",
+              "vegetariano",
+              "rapido"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "2 pêras firmes cortadas ao meio, com sementes removidas",
+              "1 colher de chá de canela em pó",
+              "1 colher de sopa de mel",
+              "4 colheres de sopa de queijo cottage"
+            ],
+            "preparo": [
+              "Pré-aqueça o forno a 180°C.",
+              "Coloque as metades de pêra em uma assadeira pequena, com a cavidade para cima.",
+              "Polvilhe a canela em pó e regue com o mel.",
+              "Asse por 15 minutos até que fiquem macias.",
+              "Sirva mornas acompanhadas de uma colherada de queijo cottage em cada metade."
+            ],
+            "id": "p-ra-assada-com-canela-e-queijo-cottage-107970"
           }
         ]
       },
@@ -717,134 +577,111 @@
         "dia": "Sexta",
         "pratos": [
           {
-            "nome": "Lasanha à Bolonhesa na Air Fryer",
+            "nome": "Cenouras Rústicas Assadas com Cominho",
+            "curso": "entrada",
+            "tempo": "25 min",
+            "url": "https://www.panelinha.com.br/receita/cenoura-rustica-com-cominho",
+            "porque": "Cozimento passivo no forno, realçando o dulçor natural com toque de especiaria.",
+            "tags": [
+              "forno",
+              "vegetariano",
+              "rapido"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "2 cenouras médias cortadas em palitos",
+              "1/2 colher de chá de cominho em pó",
+              "2 colheres de sopa de azeite",
+              "Sal grosso a gosto"
+            ],
+            "preparo": [
+              "Pré-aqueça o forno a 200°C.",
+              "Em uma tigela, misture os palitos de cenoura com o azeite, o cominho e o sal grosso.",
+              "Espalhe em uma assadeira sem amontoar.",
+              "Asse por cerca de 20 minutos, mexendo na metade do tempo, até ficarem macias e levemente tostadas nas pontas."
+            ],
+            "id": "cenouras-r-sticas-assadas-com-cominho-b3e166"
+          },
+          {
+            "nome": "Hambúrguer Caseiro na Airfryer com Queijo",
             "curso": "principal",
-            "tempo": "30 min",
-            "url": "https://www.panelinha.com.br/receita/Lasanha-a-bolonhesa-na-Air-Fryer-da-Rita-Lobo",
-            "porque": "Uma lasanha clássica de carne vermelha, feita de forma mais prática na air fryer (ou forno convencional), ótima para o jantar de sexta e para sobras de fim de semana.",
+            "tempo": "20 min",
+            "url": "https://www.tudogostoso.com.br/receita/189342-hamburguer-caseiro-na-airfryer.html",
+            "porque": "Faz as vezes de um jantar de fim de semana descomplicado, feito sem fritura e com controle total.",
             "tags": [
               "carne_vermelha",
               "airfryer",
-              "massa"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "50g de massa seca para lasanha (4 folhas)",
-              "3 fatias de queijo muçarela",
-              "3 colheres (sopa) de queijo parmesão ralado",
-              "PARA O MOLHO BRANCO:",
-              "2 xícaras (chá) de leite gelado",
-              "1½ colher (sopa) de manteiga",
-              "1½ colher (sopa) de farinha de trigo",
-              "½ colher (chá) de sal",
-              "Noz-moscada ralada na hora a gosto",
-              "PARA O MOLHO À BOLONHESA:",
-              "200g de carne moída",
-              "1 cebola pequena picada",
-              "1 dente de alho amassado",
-              "1 lata de tomate pelado picado (ou 1 xícara de molho pronto)",
-              "Azeite, sal e pimenta-do-reino a gosto"
-            ],
-            "preparo": [
-              "Prepare o molho bolonhesa: refogue cebola e alho no azeite, adicione carne moída e doure. Junte tomate pelado, tempere e cozinhe por 15 minutos.",
-              "Prepare o molho branco: derreta manteiga, adicione farinha, cozinhe por 1 minuto. Junte o leite aos poucos, mexendo até engrossar. Tempere com sal e noz-moscada.",
-              "Em um refratário pequeno (12x18cm) que possa ir na Air Fryer, monte camadas: molho bolonhesa, massa, molho branco, muçarela.",
-              "Repita as camadas e finalize com molho branco e parmesão ralado.",
-              "Pré-aqueça a Air Fryer a 170 ºC e asse a lasanha por 20 minutos. Sirva quente."
-            ],
-            "id": "lasanha-bolonhesa-na-air-fryer-f256bb"
-          },
-          {
-            "nome": "Ensopado de Carne com Abóbora e Couve na Panela de Pressão",
-            "curso": "principal",
-            "tempo": "45 min",
-            "url": "https://www.tudogostoso.com.br/receita/188448-ensopado-de-carne-com-abobora-e-couve.html",
-            "porque": "Um ensopado de carne vermelha nutritivo e saboroso, com o benefício da panela de pressão para agilizar o preparo, ideal para um jantar reconfortante.",
-            "tags": [
-              "carne_vermelha",
-              "panela_pressao",
-              "equilibrio"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "500g de carne bovina (paleta ou acém) em cubos",
-              "1 colher (sopa) de óleo",
-              "1 cebola picada",
-              "2 dentes de alho amassados",
-              "1 tomate picado",
-              "2 xícaras (chá) de caldo de carne",
-              "300g de abóbora em cubos",
-              "1 maço de couve picada",
-              "Sal e pimenta-do-reino a gosto"
-            ],
-            "preparo": [
-              "Tempere a carne com sal e pimenta-do-reino. Na panela de pressão, aqueça o óleo e doure a carne.",
-              "Adicione a cebola, alho e tomate, refogue por 5 minutos.",
-              "Junte o caldo de carne, feche a panela e cozinhe na pressão por 20 minutos após chiar.",
-              "Desligue o fogo e espere a pressão sair. Abra a panela e adicione a abóbora. Cozinhe sem pressão por mais 10 minutos, ou até a abóbora ficar macia.",
-              "Por último, adicione a couve e cozinhe por apenas 2-3 minutos, até murchar. Verifique o tempero e sirva quente."
-            ],
-            "id": "ensopado-de-carne-com-ab-bora-e-couve-na-659347"
-          },
-          {
-            "nome": "Macarrão com Carne Moída",
-            "curso": "principal",
-            "tempo": "25 min",
-            "url": "https://www.tudogostoso.com.br/receita/1715-macarrao-com-carne-moida.html",
-            "porque": "Um prato rápido e satisfatório de carne vermelha, perfeito para um jantar descomplicado e prático.",
-            "tags": [
-              "carne_vermelha",
-              "massa",
               "rapido"
             ],
-            "rende_sobra": true,
+            "rende_sobra": false,
             "ingredientes": [
-              "250g de macarrão (espaguete, parafuso ou penne)",
-              "300g de carne moída",
-              "1 colher (sopa) de óleo",
-              "1 cebola picada",
-              "2 dentes de alho amassados",
-              "1 lata de molho de tomate (340g)",
-              "½ xícara (chá) de água",
-              "Queijo parmesão ralado para servir (opcional)",
-              "Sal e pimenta-do-reino a gosto"
+              "400g de carne moída (blend de patinho e acém)",
+              "Sal e pimenta-do-reino a gosto",
+              "2 fatias de queijo minas padrão ou muçarela"
             ],
             "preparo": [
-              "Cozinhe o macarrão conforme as instruções da embalagem. Escorra e reserve.",
-              "Em uma panela, aqueça o óleo e refogue a cebola e o alho até dourarem.",
-              "Adicione a carne moída e refogue até dourar e ficar soltinha. Tempere com sal e pimenta-do-reino.",
-              "Junte o molho de tomate e a água. Deixe ferver e cozinhe em fogo baixo por 10 minutos para apurar o sabor.",
-              "Misture o molho de carne moída ao macarrão cozido. Sirva quente, com queijo parmesão ralado se desejar."
+              "Divida a carne moída em duas partes iguais e modele os hambúrgueres redondos e firmes.",
+              "Tempere ambos os lados com sal e pimenta-do-reino.",
+              "Pré-aqueça a airfryer a 200°C por 5 minutos.",
+              "Coloque os hambúrgueres na cesta e deixe assar por 10 minutos.",
+              "Abra, coloque uma fatia de queijo sobre cada hambúrguer e deixe por mais 2 minutos até derreter."
             ],
-            "id": "macarr-o-com-carne-mo-da-d561b8"
+            "id": "hamb-rguer-caseiro-na-airfryer-com-queij-061439"
           },
           {
-            "nome": "Sobremesa Gelada de Biscoito Fácil",
-            "curso": "sobremesa",
+            "nome": "Filé de Frango Grelhado com Páprica e Legumes Salteados",
+            "curso": "principal",
             "tempo": "20 min",
-            "url": "https://www.tudogostoso.com.br/receita/114674-sobremesa-gelada-de-biscoito.html",
-            "porque": "Uma sobremesa em camadas refrescante e sem forno, ideal para um fim de semana descontraído e prática de fazer.",
+            "url": "https://www.panelinha.com.br/receita/fileto-de-frango-grelhado",
+            "porque": "Praticidade máxima para iniciar o fim de semana sem complicação na cozinha.",
+            "tags": [
+              "frango",
+              "grelhado",
+              "rapido"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "2 filés de peito de frango",
+              "1 colher de chá de páprica doce",
+              "Suco de 1/2 limão",
+              "1 abobrinha pequena em rodelas",
+              "2 colheres de sopa de azeite"
+            ],
+            "preparo": [
+              "Tempere os filés de frango com o limão, a páprica e o sal.",
+              "Aqueça o azeite em uma frigideira em fogo médio-alto.",
+              "Grelhe os filés de frango por 4 minutos de cada lado até dourarem.",
+              "Na mesma frigideira, salteie as rodelas de abobrinha por 4 minutos.",
+              "Sirva o frango acompanhado da abobrinha."
+            ],
+            "id": "fil-de-frango-grelhado-com-p-prica-e-leg-1ec291"
+          },
+          {
+            "nome": "Salada de Frutas Cítricas com Folhas de Hortelã",
+            "curso": "sobremesa",
+            "tempo": "10 min",
+            "url": "https://www.tudogostoso.com.br/receita/112543-salada-de-frutas-refrescante.html",
+            "porque": "Leve, digestiva para a sexta-feira e altamente prática para consumir gelada.",
             "tags": [
               "rapido",
-              "sobremesa"
+              "vegetariano",
+              "salada"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "1 pacote de biscoito maisena ou Maria",
-              "1 lata de leite condensado",
-              "1 caixa de creme de leite",
-              "1 xícara (chá) de leite",
-              "2 colheres (sopa) de amido de milho",
-              "Chocolate em pó ou raspas de chocolate para decorar (opcional)"
+              "2 rodelas de abacaxi picadas",
+              "1 manga pequena em cubos",
+              "1 kiwi cortado em rodelas",
+              "Suco de 1 laranja fresca",
+              "Folhas de hortelã picadas"
             ],
             "preparo": [
-              "Em uma panela, dissolva o amido de milho no leite. Adicione o leite condensado e leve ao fogo baixo, mexendo sempre até engrossar.",
-              "Retire do fogo e misture o creme de leite. Deixe esfriar um pouco.",
-              "Em um refratário, faça uma camada de biscoitos umedecidos em leite (se preferir).",
-              "Despeje uma camada do creme sobre os biscoitos. Repita as camadas, finalizando com creme.",
-              "Leve à geladeira por pelo menos 3 horas para firmar. Decore com chocolate em pó ou raspas antes de servir."
+              "Descasque e pique o abacaxi, a manga e o kiwi em pedaços do mesmo tamanho.",
+              "Coloque todas as frutas picadas em uma tigela.",
+              "Regue com o suco de laranja fresco para dar brilho e sabor.",
+              "Misture delicadamente as folhas de hortelã picadas e leve à geladeira antes de servir."
             ],
-            "id": "sobremesa-gelada-de-biscoito-f-cil-a43a19"
+            "id": "salada-de-frutas-c-tricas-com-folhas-de--d5c30a"
           }
         ]
       },
@@ -852,156 +689,101 @@
         "dia": "Sábado",
         "pratos": [
           {
-            "nome": "Costelinha Assada com Páprica e Laranja",
-            "curso": "principal",
-            "tempo": "45 min",
-            "url": "https://www.panelinha.com.br/receita/Costelinha-assada-com-paprica-e-laranja",
-            "porque": "Uma receita de carne de porco saborosa e ideal para um jantar de fim de semana, assada no forno com um molho agridoce que a torna especial.",
+            "nome": "Salada de Folhas Verdes com Tomate-Cereja e Molho de Mostarda e Mel",
+            "curso": "entrada",
+            "tempo": "5 min",
+            "url": "https://www.panelinha.com.br/receita/Molho-de-mostarda-e-mel",
+            "porque": "Refrescante e rápida para abrir o apetite no almoço ou jantar de sábado.",
             "tags": [
-              "porco",
-              "forno",
-              "carne_vermelha"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "1 kg de costelinha de porco",
-              "2 colheres (sopa) de páprica doce",
-              "1 colher (sopa) de alho em pó (ou 2 dentes de alho amassados)",
-              "1 colher (chá) de cominho em pó",
-              "Suco de 2 laranjas",
-              "2 colheres (sopa) de mel (opcional)",
-              "Sal e pimenta-do-reino a gosto",
-              "Azeite a gosto"
-            ],
-            "preparo": [
-              "Tempere a costelinha com sal, pimenta-do-reino, páprica, alho em pó e cominho. Esfregue bem os temperos na carne.",
-              "Em uma assadeira, coloque a costelinha e regue com o suco de laranja e o mel (se usar). Cubra com papel alumínio.",
-              "Leve ao forno pré-aquecido a 180°C por 30 minutos. Retire o papel alumínio e aumente a temperatura para 200°C.",
-              "Asse por mais 15-20 minutos, virando ocasionalmente, até a costelinha dourar e ficar crocante. Sirva quente."
-            ],
-            "id": "costelinha-assada-com-p-prica-e-laranja-497022"
-          },
-          {
-            "nome": "Strogonoff de Frango Irresistível",
-            "curso": "principal",
-            "tempo": "30 min",
-            "url": "https://www.tudogostoso.com.br/receita/201209-strogonoff-de-frango-irresistivel.html",
-            "porque": "Um prato de frango cremoso e muito apreciado, rápido de fazer e que pode ser acompanhado de arroz e batata palha (ou assadas na air fryer para evitar fritura).",
-            "tags": [
-              "frango",
+              "salada",
               "rapido",
-              "refogado"
+              "vegetariano"
             ],
-            "rende_sobra": true,
+            "rende_sobra": false,
             "ingredientes": [
-              "500g de peito de frango em cubos",
-              "1 colher (sopa) de manteiga ou azeite",
-              "1 cebola pequena picada",
-              "2 dentes de alho amassados",
-              "1 lata de molho de tomate (340g)",
-              "1 lata de creme de leite",
-              "1 xícara (chá) de champignon fatiado (opcional)",
-              "Mostarda e ketchup a gosto (1 colher de sopa de cada)",
-              "Sal e pimenta-do-reino a gosto"
+              "2 xícaras de mix de folhas verdes",
+              "1/2 xícara de tomates-cereja",
+              "1 colher de sopa de azeite",
+              "1 colher de chá de vinagre",
+              "1 colher de chá de mel e mostarda"
             ],
             "preparo": [
-              "Tempere o frango com sal e pimenta-do-reino. Em uma panela, aqueça a manteiga/azeite e doure o frango em porções. Retire e reserve.",
-              "Na mesma panela, refogue a cebola e o alho até dourarem. Adicione o molho de tomate, mostarda e ketchup, misture bem.",
-              "Retorne o frango à panela, adicione o champignon (se usar) e cozinhe por 5 minutos.",
-              "Desligue o fogo e adicione o creme de leite, misturando delicadamente. Não deixe ferver após adicionar o creme de leite.",
-              "Sirva imediatamente com arroz branco e batata palha ou batatas assadas."
+              "Lave e seque as folhas e os tomates.",
+              "Misture os ingredientes do molho em um recipiente separado.",
+              "Monte a salada em uma travessa e tempere na hora de servir."
             ],
-            "id": "strogonoff-de-frango-irresist-vel-89afbd"
+            "id": "salada-de-folhas-verdes-com-tomate-cerej-a43ce9"
           },
           {
-            "nome": "Bife de Ancho Grelhado com Chimichurri",
+            "nome": "Ragu de Frigideira com Carne Moída e Pimentões",
             "curso": "principal",
             "tempo": "20 min",
-            "url": "https://www.tudogostoso.com.br/receita/201209-bife-de-ancho-com-chimichurri.html",
-            "porque": "Uma opção de carne vermelha suculenta e saborosa, preparada na grelha ou frigideira, realçada pelo molho chimichurri, ideal para um jantar rápido e especial.",
+            "url": "https://www.panelinha.com.br/receita/ragu-de-frigideira",
+            "porque": "Aproveita o preparo prático e saboroso com patinho moído para o fim de semana.",
             "tags": [
               "carne_vermelha",
-              "grelhado",
               "rapido"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "2 bifes de ancho (~250g cada)",
-              "Sal grosso a gosto",
-              "Pimenta-do-reino moída na hora a gosto",
-              "Azeite para grelhar",
-              "PARA O CHIMICHURRI:",
-              "2 colheres (sopa) de salsinha picada",
-              "1 colher (sopa) de orégano seco",
-              "2 dentes de alho picados",
-              "½ xícara (chá) de azeite extra virgem",
-              "2 colheres (sopa) de vinagre de vinho tinto",
-              "Pimenta calabresa a gosto (opcional)"
+              "400g de patinho moído",
+              "1 pimentão vermelho picado",
+              "1 cebola e 2 dentes de alho picados",
+              "1/2 xícara de extrato de tomate",
+              "2 colheres de sopa de azeite"
             ],
             "preparo": [
-              "Prepare o chimichurri: em uma tigela, misture a salsinha, orégano, alho, pimenta calabresa (se usar), azeite e vinagre. Deixe descansar por 10 minutos.",
-              "Tempere os bifes de ancho com sal grosso e pimenta-do-reino moída na hora.",
-              "Aqueça uma grelha ou frigideira de fundo grosso em fogo alto com um fio de azeite até ficar bem quente.",
-              "Grelhe os bifes por 3-4 minutos de cada lado para malpassado, ajustando o tempo para o ponto desejado.",
-              "Retire os bifes da grelha, deixe descansar por 2 minutos e fatie. Sirva imediatamente regado com o chimichurri."
+              "Refogue a cebola e o alho no azeite.",
+              "Adicione o patinho moído e mexa até soltar bem e dourar.",
+              "Junte o pimentão e o extrato de tomate, cozinhando por 5 minutos.",
+              "Sirva quente acompanhado de legumes ou massa."
             ],
-            "id": "bife-de-ancho-grelhado-com-chimichurri-4796ea"
+            "id": "ragu-de-frigideira-com-carne-mo-da-e-pim-f3785b"
           },
           {
-            "nome": "Queijo Brie Aperitivo na Air Fryer",
-            "curso": "entrada",
-            "tempo": "15 min",
-            "url": "https://www.panelinha.com.br/receita/Queijo-brie-aperitivo-na-Air-Fryer-da-Rita-Lobo",
-            "porque": "Uma entrada elegante e rápida de fazer, com o queijo brie ficando derretido e delicioso na air fryer, pode ser servido com geleia e torradas.",
+            "nome": "Lombo Suíno Assado com Ervas e Mostarda",
+            "curso": "principal",
+            "tempo": "40 min",
+            "url": "https://www.tudogostoso.com.br/receita/124356-lombo-suino-assado-com-mostarda.html",
+            "porque": "Carne suína magra assada no forno para garantir um prato principal robusto no sábado.",
+            "tags": [
+              "porco",
+              "forno"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "400g de peça de lombo suíno",
+              "1 colher de sopa de mostarda",
+              "Alho, limão, alecrim e azeite a gosto"
+            ],
+            "preparo": [
+              "Tempere o lombo com alho, limão e sal.",
+              "Pincele a mostarda e decore com alecrim.",
+              "Asse coberto com papel-alumínio a 200°C por 30 minutos, depois doure sem o papel."
+            ],
+            "id": "lombo-su-no-assado-com-ervas-e-mostarda-c82f21"
+          },
+          {
+            "nome": "Creme de Abacate com Cacau e Gotas de Limão",
+            "curso": "sobremesa",
+            "tempo": "5 min",
+            "url": "https://www.panelinha.com.br/receita/creme-de-abacate-com-cacau",
+            "porque": "Sobremesa cremosa, rápida e nutritiva para encerrar o dia.",
             "tags": [
               "rapido",
-              "airfryer",
-              "entrada"
+              "vegetariano"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "1 peça de queijo petit brie (125 g)",
-              "¼ colher (chá) de azeite",
-              "1 colher (chá) de mel",
-              "¼ colher (chá) de pimenta calabresa seca",
-              "5 ramos de tomilho-limão (ou tomilho comum)"
+              "1 abacate maduro",
+              "2 colheres de sopa de cacau em pó",
+              "Açúcar mascavo e limão a gosto"
             ],
             "preparo": [
-              "Pré-aqueça a Air Fryer a 160 ºC e programe para assar por 10 minutos.",
-              "Coloque o queijo brie numa tigela pequena ou pratinho que possa ir na Air Fryer.",
-              "Polvilhe o queijo com a pimenta calabresa, o tomilho debulhado e regue com azeite e mel.",
-              "Leve para assar na Air Fryer até o queijo derreter e ficar borbulhante. Sirva imediatamente com torradas ou pão."
+              "Bata todos os ingredientes no liquidificador até obter um creme liso.",
+              "Sirve gelado."
             ],
-            "id": "queijo-brie-aperitivo-na-air-fryer-f9b408"
-          },
-          {
-            "nome": "Brownie na Air Fryer",
-            "curso": "sobremesa",
-            "tempo": "25 min",
-            "url": "https://www.panelinha.com.br/receita/Brownie-na-Air-Fryer-da-Rita-Lobo",
-            "porque": "Um brownie delicioso e com casquinha crocante, feito de forma mais rápida e prática na air fryer, perfeito para a vontade de um doce.",
-            "tags": [
-              "airfryer",
-              "sobremesa",
-              "rapido"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "160 g de chocolate meio amargo 60% cacau picado",
-              "160 g de manteiga",
-              "3 ovos",
-              "1½ xícara (chá) de açúcar",
-              "1 xícara (chá) de farinha de trigo",
-              "½ xícara (chá) de cacau em pó"
-            ],
-            "preparo": [
-              "Derreta o chocolate picado com a manteiga em banho-maria ou micro-ondas. Reserve.",
-              "Em uma tigela, bata os ovos com o açúcar até obter um creme claro e fofo.",
-              "Adicione a mistura de chocolate e manteiga aos ovos, misturando bem. Incorpore a farinha e o cacau em pó até a massa ficar homogênea.",
-              "Unte 4 ramequins individuais (8cm de diâmetro) com manteiga e farinha. Divida a massa igualmente entre eles.",
-              "Pré-aqueça a Air Fryer a 150 ºC e asse os brownies nos ramequins por 15-20 minutos. Deixe amornar antes de servir."
-            ],
-            "id": "brownie-na-air-fryer-ec7dec"
+            "id": "creme-de-abacate-com-cacau-e-gotas-de-li-5d28b1"
           }
         ]
       },
@@ -1009,243 +791,146 @@
         "dia": "Domingo",
         "pratos": [
           {
-            "nome": "Cupim na Pressão com Mandioca Cozida",
+            "nome": "Salada Rápida de Pepino com Iogurte e Limão",
+            "curso": "entrada",
+            "tempo": "10 min",
+            "url": "https://www.tudogostoso.com.br/receita/190453-salada-de-pepino-com-iogurte.html",
+            "porque": "Refrescante e leve para iniciar o almoço de domingo em família.",
+            "tags": [
+              "salada",
+              "rapido",
+              "vegetariano"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "1 pepino japonês fatiado",
+              "3 colheres de sopa de iogurte natural",
+              "Hortelã, limão e sal a gosto"
+            ],
+            "preparo": [
+              "Fatie o pepino finamente.",
+              "Misture o iogurte com limão e sal.",
+              "Envolva o pepino no molho e finalize com hortelã."
+            ],
+            "id": "salada-r-pida-de-pepino-com-iogurte-e-li-94d230"
+          },
+          {
+            "nome": "Filé de Peixe Assado com Crosta de Ervas",
             "curso": "principal",
-            "tempo": "50 min",
-            "url": "https://www.tudogostoso.com.br/receita/114674-cupim-na-panela-de-pressao-com-mandioca.html",
-            "porque": "Um corte de carne vermelha que se torna extremamente macio e saboroso quando feito na panela de pressão, ideal para um almoço ou jantar de domingo mais especial, com sobras garantidas.",
+            "tempo": "30 min",
+            "url": "https://www.panelinha.com.br/receita/peixe-assado-com-ervas",
+            "porque": "Respeita a cota máxima de peixe da semana, preparado no forno sem cheiro forte.",
+            "tags": [
+              "peixe",
+              "forno",
+              "low_carb"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "400g de filé de tilápia ou pescada",
+              "Ervas finas secas ou frescas",
+              "1 tomate em rodelas",
+              "1/2 cebola em rodelas",
+              "Azeite, limão e sal"
+            ],
+            "preparo": [
+              "Pré-aqueça o forno a 200°C.",
+              "Tempere os filés de peixe com limão e sal.",
+              "Em uma travessa, faça uma cama com as rodelas de cebola e tomate, disponha o peixe por cima.",
+              "Polvilhe as ervas finas, regue com azeite e asse por 20 minutos."
+            ],
+            "id": "fil-de-peixe-assado-com-crosta-de-ervas-b1e7ab"
+          },
+          {
+            "nome": "Almôndegas ao Forno com Molho de Tomate Rápido",
+            "curso": "principal",
+            "tempo": "35 min",
+            "url": "https://www.panelinha.com.br/receita/almondegas-ao-forno",
+            "porque": "Garante uma opção reconfortante de carne vermelha para o fechamento da semana.",
             "tags": [
               "carne_vermelha",
-              "panela_pressao",
               "forno"
             ],
-            "rende_sobra": true,
+            "rende_sobra": false,
             "ingredientes": [
-              "1 kg de cupim bovino",
-              "2 colheres (sopa) de óleo",
-              "1 cebola grande picada",
-              "3 dentes de alho amassados",
-              "1 pimentão verde picado",
-              "1 tomate picado",
-              "2 tabletes de caldo de carne",
-              "2 xícaras (chá) de água quente",
-              "500g de mandioca em pedaços",
-              "Cheiro-verde picado a gosto",
-              "Sal e pimenta-do-reino a gosto"
+              "400g de carne moída",
+              "1 ovo e 2 colheres de aveia",
+              "Molho de tomate natural e temperos"
             ],
             "preparo": [
-              "Tempere o cupim com sal e pimenta-do-reino. Na panela de pressão, aqueça o óleo e sele o cupim de todos os lados até dourar.",
-              "Adicione a cebola, alho, pimentão e tomate, refogue por 5 minutos. Junte os tabletes de caldo e a água quente.",
-              "Feche a panela de pressão e cozinhe por 40 minutos após pegar pressão. Desligue o fogo e espere a pressão sair naturalmente.",
-              "Abra a panela, adicione a mandioca em pedaços e cozinhe sem pressão por mais 15-20 minutos, ou até a mandioca ficar macia.",
-              "Verifique o tempero, finalize com cheiro-verde picado e sirva o cupim com a mandioca e o molho."
+              "Modele e asse as almôndegas no forno a 200°C por 20 minutos.",
+              "Cubra com molho de tomate aquecido e sirva."
             ],
-            "id": "cupim-na-press-o-com-mandioca-cozida-d9afa0"
+            "id": "alm-ndegas-ao-forno-com-molho-de-tomate--2250a1"
           },
           {
-            "nome": "Carne de Panela com Milho e Abóbora",
-            "curso": "principal",
-            "tempo": "40 min",
-            "url": "https://www.panelinha.com.br/receita/Carne-de-panela-com-milho-e-abobora",
-            "porque": "Uma versão brasileira e reconfortante da carne de panela, com a doçura do milho e da abóbora, perfeita para um almoço de domingo.",
-            "tags": [
-              "carne_vermelha",
-              "refogado",
-              "equilibrio"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "500g de carne bovina (paleta ou acém) em cubos",
-              "1 colher (sopa) de óleo",
-              "1 cebola picada",
-              "2 dentes de alho amassados",
-              "1 lata de milho verde escorrido",
-              "300g de abóbora cabotiá em cubos",
-              "1 xícara (chá) de caldo de carne",
-              "Cheiro-verde picado a gosto",
-              "Sal e pimenta-do-reino a gosto"
-            ],
-            "preparo": [
-              "Tempere a carne com sal e pimenta-do-reino. Em uma panela de fundo grosso, aqueça o óleo e doure a carne em fogo alto.",
-              "Adicione a cebola e o alho, refogue por 3 minutos. Junte o caldo de carne, tampe a panela e cozinhe em fogo baixo por 20 minutos.",
-              "Acrescente o milho e a abóbora em cubos. Cozinhe por mais 15-20 minutos, ou até a abóbora ficar macia e o molho encorpado.",
-              "Verifique o tempero e finalize com cheiro-verde picado. Sirva quente com arroz branco."
-            ],
-            "id": "carne-de-panela-com-milho-e-ab-bora-5e8ac7"
-          },
-          {
-            "nome": "Assado de Tiras na Grelha com Batatas Rústicas",
-            "curso": "principal",
-            "tempo": "40 min",
-            "url": "https://www.tudogostoso.com.br/receita/201209-assado-de-tiras-com-batatas-rusticas.html",
-            "porque": "Uma opção de carne vermelha suculenta e saborosa, ideal para um almoço de domingo, preparada na grelha e acompanhada de batatas rústicas assadas.",
-            "tags": [
-              "carne_vermelha",
-              "grelhado",
-              "rapido"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "800g de assado de tiras",
-              "4 batatas médias com casca, cortadas em gomos",
-              "2 colheres (sopa) de azeite",
-              "Ramos de alecrim fresco",
-              "Sal grosso e pimenta-do-reino a gosto"
-            ],
-            "preparo": [
-              "Tempere as batatas em gomos com azeite, sal, pimenta-do-reino e alecrim. Leve ao forno pré-aquecido a 200°C por 30 minutos, ou até ficarem macias e douradas.",
-              "Enquanto as batatas assam, tempere o assado de tiras com sal grosso e pimenta-do-reino.",
-              "Aqueça bem uma grelha ou frigideira de fundo grosso. Grelhe o assado de tiras por 5-7 minutos de cada lado para um ponto médio, ajustando ao seu gosto.",
-              "Retire a carne da grelha e deixe descansar por 5 minutos antes de fatiar.",
-              "Sirva o assado de tiras fatiado com as batatas rústicas assadas."
-            ],
-            "id": "assado-de-tiras-na-grelha-com-batatas-r--184763"
-          },
-          {
-            "nome": "Sopa de Legumes com Pesto",
-            "curso": "entrada",
-            "tempo": "30 min",
-            "url": "https://www.tudogostoso.com.br/receita/201209-sopa-de-legumes-com-pesto.html",
-            "porque": "Uma entrada leve e nutritiva, ideal para equilibrar um prato principal mais robusto, com o pesto adicionando um toque especial de sabor.",
-            "tags": [
-              "vegetariano",
-              "sopa",
-              "rapido"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "1 colher (sopa) de azeite",
-              "1 cebola pequena picada",
-              "2 dentes de alho amassados",
-              "1 cenoura em cubos",
-              "1 abobrinha em cubos",
-              "2 batatas em cubos",
-              "4 xícaras (chá) de caldo de legumes",
-              "Sal e pimenta-do-reino a gosto",
-              "2 colheres (sopa) de pesto pronto (ou caseiro) para servir"
-            ],
-            "preparo": [
-              "Em uma panela, aqueça o azeite e refogue a cebola e o alho até ficarem macios.",
-              "Adicione a cenoura, abobrinha e batatas. Refogue por 5 minutos.",
-              "Despeje o caldo de legumes, tempere com sal e pimenta-do-reino. Deixe ferver e cozinhe em fogo baixo por 15-20 minutos, ou até os legumes ficarem macios.",
-              "Verifique o tempero. Sirva a sopa quente em pratos individuais, adicionando uma colher de pesto em cada porção."
-            ],
-            "id": "sopa-de-legumes-com-pesto-ec2aa3"
-          },
-          {
-            "nome": "Mousse de Limão Rápida",
+            "nome": "Banana Caramelizada na Frigideira com Canela",
             "curso": "sobremesa",
-            "tempo": "10 min",
-            "url": "https://www.tudogostoso.com.br/receita/11317-mousse-rapida-de-limao.html",
-            "porque": "Uma sobremesa clássica, refrescante e muito fácil de fazer, sem ir ao forno, perfeita para finalizar a refeição.",
+            "tempo": "8 min",
+            "url": "https://www.tudogostoso.com.br/receita/180295-banana-caramelizada-rapida.html",
+            "porque": "Doce simples, rápido e reconfortante para finalizar o domingo.",
             "tags": [
               "rapido",
-              "sobremesa"
+              "vegetariano"
             ],
-            "rende_sobra": true,
+            "rende_sobra": false,
             "ingredientes": [
-              "1 lata de leite condensado",
-              "1 caixa de creme de leite",
-              "Suco de 2 limões grandes",
-              "Raspas de limão para decorar (opcional)"
+              "2 bananas nanicas",
+              "Manteiga, canela e mel"
             ],
             "preparo": [
-              "No liquidificador, coloque o leite condensado, o creme de leite e o suco dos limões.",
-              "Bata por cerca de 3 a 5 minutos, até a mistura ficar homogênea e adquirir uma consistência cremosa.",
-              "Despeje a mousse em um refratário ou em taças individuais.",
-              "Leve à geladeira por pelo menos 1 hora para firmar. Decore com raspas de limão antes de servir."
+              "Doure as bananas na manteiga na frigideira.",
+              "Polvilhe canela e regue com mel antes de servir."
             ],
-            "id": "mousse-de-lim-o-r-pida-de62c5"
+            "id": "banana-caramelizada-na-frigideira-com-ca-b57eb4"
           }
         ]
       }
     ],
     "lista_compras": {
       "Proteínas": [
-        "Acém bovino (1.5 kg)",
-        "Alcatra ou patinho bovino (1.5 kg)",
-        "Peito de frango (1 kg)",
-        "Atum em lata (1 lata)",
-        "Filé mignon suíno (800g)",
-        "Filés de peixe branco (500g)",
-        "Costelinha de porco (1 kg)",
-        "Bifes de ancho (500g)",
-        "Cupim bovino (1 kg)"
+        "1,6 kg de patinho moído",
+        "400g de alcatra ou coxão mole em cubos",
+        "4 filés de peito de frango",
+        "4 unidades de coxas e sobrecoxas de frango",
+        "800g de peça de lombo suíno",
+        "400g de filé de peixe branco (tilápia ou pescada)"
       ],
       "Legumes e verduras": [
-        "Cebola (6 unidades)",
-        "Alho (2 cabeças)",
-        "Cenoura (5 unidades)",
-        "Batata bolinha (500g)",
-        "Alface americana (2 maços)",
-        "Rabanete (12 unidades)",
-        "Pepino japonês (2 unidades)",
-        "Hortelã fresca (2 maços)",
-        "Pimentão verde (2 unidades)",
-        "Pimentão vermelho (3 unidades)",
-        "Abóbora cabotiá (1 kg)",
-        "Brócolis (1 maço)",
-        "Couve (1 maço)",
-        "Salsinha (2 maços)",
-        "Alecrim fresco (1 maço)",
-        "Tomilho fresco (1 maço)",
-        "Azeitonas verdes (½ xícara)",
-        "Abobrinha (1 unidade)",
-        "Batatas médias (4 unidades)"
+        "3 abobrinhas italianas",
+        "3 cenouras médias",
+        "2 pimentões vermelhos",
+        "1 pimentão verde",
+        "3 cebolas grandes",
+        "Cabeças de alho",
+        "Mix de folhas verdes (alface e rúcula)",
+        "3 pepinos japoneses",
+        "Tomates-cereja e tomates italianos (aprox. 1 kg no total)"
       ],
       "Hortifruti": [
-        "Limão (6 unidades)",
-        "Tomate (6 unidades)",
-        "Maçã (1 unidade)",
-        "Mamão papaia (1 unidade)",
-        "Laranja (2 unidades)",
-        "Gengibre (1 pedaço pequeno)"
+        "2 abacates maduros",
+        "Bananas nanicas",
+        "Morangos ou frutas vermelhas",
+        "Pêras firmes",
+        "Abacaxi, manga e kiwi",
+        "Limões e laranjas",
+        "Hortelã fresca, salsinha, tomilho e alecrim"
       ],
       "Mercearia e despensa": [
-        "Óleo vegetal (para cozinhar)",
-        "Azeite de oliva extra virgem",
-        "Vinagre de vinho tinto",
-        "Cominho em pó",
-        "Colorau",
-        "Canela em pó",
-        "Farinha de rosca",
-        "Farinha de trigo",
-        "Fubá pré-cozido",
-        "Caldo de carne (em tabletes ou pronto)",
-        "Molho de tomate (em lata ou pronto)",
-        "Queijo muçarela (em fatias)",
-        "Queijo parmesão ralado",
-        "Iogurte natural (1 pote)",
-        "Pão italiano ou ciabatta (1 unidade)",
-        "Chocolate meio amargo (1 barra)",
-        "Creme de leite (4 caixas)",
-        "Leite condensado (4 latas)",
-        "Chocolate em pó 50% cacau",
-        "Tahine (pasta de gergelim)",
-        "Grão-de-bico cozido em lata (4 latas)",
-        "Gelatina em pó (sabor morango)",
-        "Biscoito maizena ou Maria (1 pacote)",
-        "Ovos (6 unidades)",
-        "Manteiga sem sal",
-        "Fermento em pó",
-        "Leite (1 litro)",
-        "Óleo de gergelim (opcional)",
-        "Shoyu",
+        "Azeite de oliva",
+        "Extrato de tomate e molho de tomate natural",
+        "Aveia em flocos finos",
+        "Vinagre balsâmico",
+        "Mostarda comum e em grãos",
         "Mel",
-        "Pasta de curry (ou curry em pó)",
-        "Leite de coco (1 lata)",
-        "Coentro fresco (1 maço)",
-        "Sorvete de creme (1 pote)",
-        "Licor de cassis (opcional)",
-        "Massa seca para lasanha",
-        "Azeitonas verdes fatiadas",
-        "Mostarda Dijon",
-        "Ketchup",
-        "Champignon fatiado (1 lata)",
-        "Pimenta calabresa seca (opcional)",
-        "Tomilho-limão (ou tomilho comum)",
-        "Doce de leite (1 pote)",
-        "Pesto pronto (1 pote)"
+        "Cacau em pó 100%",
+        "Açúcar mascavo ou adoçante",
+        "Páprica doce",
+        "Cominho em pó",
+        "Canela em pó",
+        "Molho inglês",
+        "Queijo cottage ou iogurte grego natural",
+        "Sal e pimenta-do-reino"
       ]
     }
   }

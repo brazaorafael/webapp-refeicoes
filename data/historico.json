@@ -1,206 +1,5 @@
 [
   {
-    "id": "carne-louca-desfiada-na-panela-de-press--7b0da2",
-    "titulo": "Carne Louca Desfiada na Panela de Pressão",
-    "tags": [
-      "carne_vermelha",
-      "panela_pressao",
-      "rende_sobra"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "iscas-de-frango-aceboladas-cc5603",
-    "titulo": "Iscas de Frango Aceboladas",
-    "tags": [
-      "frango",
-      "rapido",
-      "refogado"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "bife-cavalo-com-arroz-e-ovo-frito-na-air-93542a",
-    "titulo": "Bife à Cavalo com Arroz e Ovo Frito na Airfryer",
-    "tags": [
-      "carne_vermelha",
-      "airfryer",
-      "rapido"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "salada-caprese-4a024c",
-    "titulo": "Salada Caprese",
-    "tags": [
-      "vegetariano",
-      "salada",
-      "rapido"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "bolo-de-caneca-de-chocolate-no-micro-ond-5a8a57",
-    "titulo": "Bolo de Caneca de Chocolate no Micro-ondas",
-    "tags": [
-      "vegetariano",
-      "rapido",
-      "sobremesa"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "torta-de-frango-cremosa-de-liquidificado-4d5d8f",
-    "titulo": "Torta de Frango Cremosa de Liquidificador (Assada)",
-    "tags": [
-      "frango",
-      "forno",
-      "rende_sobra"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "picadinho-de-carne-com-pur-de-ab-bora-13b584",
-    "titulo": "Picadinho de Carne com Purê de Abóbora",
-    "tags": [
-      "carne_vermelha",
-      "refogado",
-      "equilibrado"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "salada-de-gr-o-de-bico-com-atum-5d24d1",
-    "titulo": "Salada de Grão de Bico com Atum",
-    "tags": [
-      "vegetariano",
-      "salada",
-      "rapido"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "fil-mignon-com-molho-de-mostarda-e-arroz-e7539a",
-    "titulo": "Filé Mignon com Molho de Mostarda e Arroz Branco",
-    "tags": [
-      "carne_vermelha",
-      "rapido",
-      "grelhado"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "carne-mo-da-com-molho-cremoso-de-queijo-e6727b",
-    "titulo": "Carne Moída com Molho Cremoso de Queijo",
-    "tags": [
-      "carne_vermelha",
-      "rapido",
-      "refogado"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "frango-grelhado-com-abobrinha-e-tomate-c-c89c3c",
-    "titulo": "Frango Grelhado com Abobrinha e Tomate Cereja",
-    "tags": [
-      "frango",
-      "grelhado",
-      "low_carb"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "mini-quiches-de-queijo-e-presunto-massa--be84ae",
-    "titulo": "Mini Quiches de Queijo e Presunto (massa pronta)",
-    "tags": [
-      "rapido",
-      "forno",
-      "porco"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "mousse-de-chocolate-com-gua-panelinha-ad0728",
-    "titulo": "Mousse de Chocolate com Água (Panelinha)",
-    "tags": [
-      "vegetariano",
-      "rapido",
-      "sobremesa"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "churrasco-misto-na-airfryer-carne-frango-9cc28a",
-    "titulo": "Churrasco Misto na Airfryer (carne, frango e linguiça)",
-    "tags": [
-      "carne_vermelha",
-      "frango",
-      "porco",
-      "airfryer"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "til-pia-assada-com-legumes-coloridos-no--39824b",
-    "titulo": "Tilápia Assada com Legumes Coloridos no Forno",
-    "tags": [
-      "peixe",
-      "forno",
-      "equilibrado"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "carne-de-panela-com-mandioca-b76346",
-    "titulo": "Carne de Panela com Mandioca",
-    "tags": [
-      "carne_vermelha",
-      "panela_pressao",
-      "rende_sobra"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "bolinho-de-arroz-assado-na-airfryer-7e93fe",
-    "titulo": "Bolinho de Arroz Assado na Airfryer",
-    "tags": [
-      "vegetariano",
-      "airfryer",
-      "rapido"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "bolo-de-cenoura-com-cobertura-de-chocola-3c8454",
-    "titulo": "Bolo de Cenoura com Cobertura de Chocolate Rápida",
-    "tags": [
-      "vegetariano",
-      "forno",
-      "sobremesa"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "frango-com-quiabo-a4b76e",
-    "titulo": "Frango com Quiabo",
-    "tags": [
-      "frango",
-      "refogado",
-      "equilibrado"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "lombo-de-porco-recheado-com-provolone-e--2dbf8d",
-    "titulo": "Lombo de Porco Recheado com Provolone e Bacon (Forno)",
-    "tags": [
-      "porco",
-      "forno",
-      "rende_sobra"
-    ],
-    "data": "23/08/2026"
-  },
-  {
     "id": "macarr-o-com-carne-mo-da-gratinado-no-fo-35b48a",
     "titulo": "Macarrão com Carne Moída Gratinado no Forno",
     "tags": [
@@ -5080,5 +4879,197 @@
       "equilibrio"
     ],
     "data": "06/12/2026"
+  },
+  {
+    "id": "salada-de-folhas-verdes-com-tomate-cerej-a43ce9",
+    "titulo": "Salada de Folhas Verdes com Tomate-Cereja e Molho de Mostarda e Mel",
+    "tags": [
+      "salada",
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "ragu-de-frigideira-com-carne-mo-da-e-pim-f3785b",
+    "titulo": "Ragu de Frigideira com Carne Moída e Pimentões",
+    "tags": [
+      "carne_vermelha",
+      "rapido"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "tirinhas-de-carne-aceboladas-com-piment--2265f9",
+    "titulo": "Tirinhas de Carne Aceboladas com Pimentão",
+    "tags": [
+      "carne_vermelha",
+      "grelhado",
+      "rapido"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "creme-de-abacate-com-cacau-e-gotas-de-li-5d28b1",
+    "titulo": "Creme de Abacate com Cacau e Gotas de Limão",
+    "tags": [
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "abobrinha-italiana-grelhada-com-hortel-e-74cc90",
+    "titulo": "Abobrinha Italiana Grelhada com Hortelã e Azeite",
+    "tags": [
+      "vegetariano",
+      "rapido",
+      "grelhado"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "picadinho-de-carne-com-legumes-e-caldo-e-65b8fe",
+    "titulo": "Picadinho de Carne com Legumes e Caldo Encorpado",
+    "tags": [
+      "carne_vermelha",
+      "rapido"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "fil-de-frango-grelhado-com-p-prica-e-leg-1ec291",
+    "titulo": "Filé de Frango Grelhado com Páprica e Legumes Salteados",
+    "tags": [
+      "frango",
+      "grelhado",
+      "rapido"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "banana-caramelizada-na-frigideira-com-ca-b57eb4",
+    "titulo": "Banana Caramelizada na Frigideira com Canela",
+    "tags": [
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "salada-r-pida-de-pepino-com-iogurte-e-li-94d230",
+    "titulo": "Salada Rápida de Pepino com Iogurte e Limão",
+    "tags": [
+      "salada",
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "alm-ndegas-ao-forno-com-molho-de-tomate--2250a1",
+    "titulo": "Almôndegas ao Forno com Molho de Tomate Rápido",
+    "tags": [
+      "carne_vermelha",
+      "forno"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "papilote-de-frango-com-tomates-e-tomilho-103552",
+    "titulo": "Papilote de Frango com Tomates e Tomilho",
+    "tags": [
+      "frango",
+      "forno",
+      "low_carb"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "frutas-vermelhas-com-iogurte-grego-e-mel-376bc7",
+    "titulo": "Frutas Vermelhas com Iogurte Grego e Mel",
+    "tags": [
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "cestinha-de-tomates-assados-com-alho-e-m-f702a6",
+    "titulo": "Cestinha de Tomates Assados com Alho e Manjericão",
+    "tags": [
+      "forno",
+      "vegetariano",
+      "rapido"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "lombo-su-no-assado-com-ervas-e-mostarda-c82f21",
+    "titulo": "Lombo Suíno Assado com Ervas e Mostarda",
+    "tags": [
+      "porco",
+      "forno"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "sobrecoxas-de-frango-assadas-com-laranja-bcde3e",
+    "titulo": "Sobrecoxas de Frango Assadas com Laranja e Alecrim",
+    "tags": [
+      "frango",
+      "forno"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "p-ra-assada-com-canela-e-queijo-cottage-107970",
+    "titulo": "Pêra Assada com Canela e Queijo Cottage",
+    "tags": [
+      "forno",
+      "vegetariano",
+      "rapido"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "cenouras-r-sticas-assadas-com-cominho-b3e166",
+    "titulo": "Cenouras Rústicas Assadas com Cominho",
+    "tags": [
+      "forno",
+      "vegetariano",
+      "rapido"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "hamb-rguer-caseiro-na-airfryer-com-queij-061439",
+    "titulo": "Hambúrguer Caseiro na Airfryer com Queijo",
+    "tags": [
+      "carne_vermelha",
+      "airfryer",
+      "rapido"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "salada-de-frutas-c-tricas-com-folhas-de--d5c30a",
+    "titulo": "Salada de Frutas Cítricas com Folhas de Hortelã",
+    "tags": [
+      "rapido",
+      "vegetariano",
+      "salada"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "fil-de-peixe-assado-com-crosta-de-ervas-b1e7ab",
+    "titulo": "Filé de Peixe Assado com Crosta de Ervas",
+    "tags": [
+      "peixe",
+      "forno",
+      "low_carb"
+    ],
+    "data": "07/12/2026"
   }
 ]
