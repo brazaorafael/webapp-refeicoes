@@ -2,114 +2,140 @@
   "gerado_em": "07/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "06/12/2026",
-    "dia_semana": "domingo",
+    "data": "07/12/2026",
+    "dia_semana": "segunda",
     "pratos": [
       {
-        "nome": "Ragú de Frigideira com Carne Moída",
+        "nome": "Carne moída acebolada com pimenta síria",
         "curso": "principal",
-        "tempo": "20 min",
-        "url": "https://www.panelinha.com.br/receita/ragu-de-frigideira",
-        "porque": "Prato de carne vermelha rico em proteína, rápido e perfeito para render sobras saborosas.",
+        "tempo": "25 min",
+        "url": "https://www.panelinha.com.br/receita/carne-moida-acebolada",
+        "porque": "Atende perfeitamente à preferência do casal por carne vermelha com preparo rápido e prático para a rotina.",
         "tags": [
           "carne_vermelha",
-          "rapido",
-          "grelhado"
+          "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
           "500g de patinho moído",
-          "1 lata de tomate pelado em cubos",
-          "1/2 cebola e 2 dentes de alho",
-          "3 colheres (sopa) de azeite e manjericão fresco"
+          "1 cebola grande em rodelas",
+          "2 colheres de sopa de azeite",
+          "1 colher de chá de pimenta síria",
+          "Sal a gosto"
         ],
         "preparo": [
-          "Deixe a carne em temperatura ambiente. Pique fino a cebola e o alho.",
-          "Aqueça uma frigideira grande com azeite e doure a carne moída em etapas, sem mexer muito para não juntar água.",
-          "Retire a carne, refogue a cebola e o alho na mesma frigideira até murchar.",
-          "Junte o tomate pelado, a água e devolva a carne à frigideira, misturando bem.",
-          "Deixe apurar por alguns minutos em fogo médio, acerte o sal e finalize com folhas de manjericão."
+          "Aqueça metade do azeite numa frigideira grande em fogo alto e doure a carne moída, mexendo para soltar.",
+          "Retire a carne da frigideira e reserve em um prato.",
+          "Na mesma frigideira, adicione o restante do azeite e refogue a cebola até ficar macia e levemente dourada.",
+          "Volte a carne para a frigideira, tempere com a pimenta síria e o sal, misturando bem.",
+          "Deixe refogar por mais 3 minutos para apurar os sabores e sirva em seguida."
         ],
-        "id": "rag-de-frigideira-com-carne-mo-da-96575c"
+        "id": "carne-mo-da-acebolada-com-pimenta-s-ria-d54bc8"
       },
       {
-        "nome": "Sobrecoxas Assadas com Páprica e Ervas",
+        "nome": "Picadinho rápido de carne vermelha com legumes",
         "curso": "principal",
-        "tempo": "40 min",
-        "url": "https://www.panelinha.com.br/receita/sobrecoxas-assadas-com-paprica-e-ervas",
-        "porque": "Garante uma proteína suculenta no forno sem exigir trabalho, gerando excelente sobra para o dia seguinte.",
+        "tempo": "35 min",
+        "url": "https://redeglobo.globo.com/",
+        "porque": "Combina a carne vermelha favorita do casal com legumes variados, garantindo um prato equilibrado e reconfortante.",
         "tags": [
-          "frango",
-          "forno",
-          "equilibrio"
+          "carne_vermelha",
+          "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "4 sobrecoxas de frango com pele",
-          "1 colher (sopa) de páprica doce",
-          "2 dentes de alho amassados",
-          "Suco de 1 limão, azeite, sal e ervas secas a gosto"
+          "500g de alcatra em cubos pequenos",
+          "1 cebola picada",
+          "2 tomates picados sem sementes",
+          "1 cenoura em cubos pequenos",
+          "2 xícaras de caldo de carne caseiro"
         ],
         "preparo": [
-          "Preaqueça o forno a 200 ºC. Tempere as sobrecoxas com o limão, o alho, o sal, a páprica e as ervas.",
-          "Massageie bem os temperos sobre e sob a pele do frango.",
-          "Disponha as sobrecoxas numa assadeira com a pele virada para cima e regue com um fio de azeite.",
-          "Leve ao forno por cerca de 30 a 35 minutos, até dourar e assar por completo.",
-          "Retire e sirva quente com os acompanhamentos de sua preferência."
+          "Em uma panela com um fio de azeite, doure a carne em cubos em fogo alto para selar.",
+          "Adicione a cebola e o alho, refogando até murchar.",
+          "Acrescente os tomates e a cenoura picada, misturando bem.",
+          "Despeje o caldo de carne, abaixe o fogo, tampe e deixe cozinhar por 20 minutos até os legumes amaciarem.",
+          "Ajuste o sal e sirva quente."
         ],
-        "id": "sobrecoxas-assadas-com-p-prica-e-ervas-b33281"
+        "id": "picadinho-r-pido-de-carne-vermelha-com-l-994be7"
       },
       {
-        "nome": "Bruschetta Desconstruída no Copo",
+        "nome": "Escondidinho de carne moída com purê de mandioca",
+        "curso": "principal",
+        "tempo": "45 min",
+        "url": "https://www.tudogostoso.com.br/",
+        "porque": "União perfeita de carne vermelha com um carboidrato reconfortante, ideal para gratinar no forno.",
+        "tags": [
+          "carne_vermelha",
+          "forno"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "400g de carne moída refogada",
+          "600g de mandioca cozida e espremida",
+          "1/2 xícara de leite",
+          "2 colheres de sopa de manteiga",
+          "100g de queijo ralado para gratinar"
+        ],
+        "preparo": [
+          "Amasse a mandioca cozida com o leite e a manteiga até formar um purê liso e homogêneo.",
+          "Em um refratário untado, faça uma primeira camada com metade do purê de mandioca.",
+          "Distribua a carne moída refogada uniformemente por cima do purê.",
+          "Cubra com o restante do purê e polvilhe o queijo ralado por cima.",
+          "Leve ao forno preaquecido a 200°C por cerca de 15 minutos ou até dourar o queijo."
+        ],
+        "id": "escondidinho-de-carne-mo-da-com-pur-de-m-18e098"
+      },
+      {
+        "nome": "Salada de folhas verdes com tomate cereja e queijo minas",
         "curso": "entrada",
-        "tempo": "15 min",
-        "url": "https://www.panelinha.com.br/receita/bruschetta-desconstruida-no-copo",
-        "porque": "Entrada fresca, charmosa e sem fritura para abrir o apetite de forma leve.",
+        "tempo": "10 min",
+        "url": "https://www.panelinha.com.br/receita/salada-de-folhas-verdes",
+        "porque": "Uma entrada leve, fresca e muito rápida para abrir o apetite com fibras e vegetais.",
         "tags": [
-          "vegetariano",
+          "salada",
           "rapido",
-          "salada"
+          "vegetariano"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "3 tomates maduros picados",
-          "1/2 xícara de azeitonas picadas",
-          "Folhas de manjericão fresco e azeite",
-          "1 fatia grossa de pão tostado em cubinhos (croûtons)"
+          "1 maço de mix de folhas verdes higienizadas",
+          "1 xícara de tomates-cereja cortados ao meio",
+          "150g de queijo minas frescal em cubos",
+          "2 colheres de sopa de azeite",
+          "1 colher de sopa de suco de limão e sal a gosto"
         ],
         "preparo": [
-          "Lave e pique os tomates em cubos pequenos, descartando o excesso de sementes.",
-          "Misture os tomates com as azeitonas picadas, azeite e sal em uma tigela.",
-          "Corte o pão em cubinhos e toste rapidamente na frigideira seca até ficarem crocantes.",
-          "Monte em copinhos individuais intercalando a mistura de tomate e os cubinhos de pão.",
-          "Finalize com folhas de manjericão fresco por cima e sirva imediatamente."
+          "Disponha as folhas verdes rasgadas em uma travessa ou saladeira.",
+          "Distribua os tomates-cereja e os cubos de queijo minas por cima das folhas.",
+          "Em uma tigelinha, emulsione o azeite, o suco de limão e o sal com um garfo.",
+          "Regue a salada com o molho momentos antes de servir."
         ],
-        "id": "bruschetta-desconstru-da-no-copo-6c08ff"
+        "id": "salada-de-folhas-verdes-com-tomate-cerej-bad5d4"
       },
       {
-        "nome": "Iogurte Temperado com Frutas Vermelhas no Copinho",
+        "nome": "Sobremesa de creme de maracujá em taças",
         "curso": "sobremesa",
-        "tempo": "5 min",
-        "url": "https://www.panelinha.com.br/receita/iogurte-temperado-com-frutas-vermelhas-no-copinho",
-        "porque": "Sobremesa rápida, refrescante e sem fogão, equilibrando perfeitamente a refeição.",
+        "tempo": "15 min",
+        "url": "https://www.tudogostoso.com.br/",
+        "porque": "Sobremesa rápida de liquidificador, refrescante e servida em porções individuais na medida certa.",
         "tags": [
           "rapido",
-          "vegetariano",
-          "equilibrio"
+          "vegetariano"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 pote de iogurte natural integral",
-          "1 colher (chá) de mel ou essência de baunilha",
-          "1/2 xícara de frutas vermelhas frescas ou congeladas"
+          "1 lata de leite condensado",
+          "1 lata de creme de leite",
+          "1/2 lata de suco concentrado de maracujá"
         ],
         "preparo": [
-          "Em uma tigela pequena, misture o iogurte natural com o mel ou a essência de baunilha.",
-          "Distribua o iogurte temperado em dois copinhos ou potinhos individuais.",
-          "Cubra com as frutas vermelhas por cima.",
-          "Sirva em seguida ou mantenha refrigerado até a hora da sobremesa."
+          "No liquidificador, coloque o leite condensado, o creme de leite e o suco concentrado de maracujá.",
+          "Bata em velocidade média por cerca de 3 minutos até obter um creme homogêneo e encorpado.",
+          "Distribua o creme em taças ou copinhos individuais.",
+          "Leve à geladeira por pelo menos 1 hora antes de servir."
         ],
-        "id": "iogurte-temperado-com-frutas-vermelhas-n-1ce26a"
+        "id": "sobremesa-de-creme-de-maracuj-em-ta-as-45b786"
       }
     ]
   },

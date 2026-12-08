@@ -1,55 +1,5 @@
 [
   {
-    "id": "macarr-o-com-carne-mo-da-gratinado-no-fo-35b48a",
-    "titulo": "Macarrão com Carne Moída Gratinado no Forno",
-    "tags": [
-      "carne_vermelha",
-      "massa",
-      "forno"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "salada-de-gr-o-de-bico-com-tomate-e-pepi-6516ed",
-    "titulo": "Salada de Grão de Bico com Tomate e Pepino",
-    "tags": [
-      "vegetariano",
-      "salada",
-      "rapido"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "pudim-de-leite-condensado-tradicional-no-c0bf2d",
-    "titulo": "Pudim de Leite Condensado (tradicional no forno em banho-maria)",
-    "tags": [
-      "vegetariano",
-      "forno",
-      "sobremesa"
-    ],
-    "data": "23/08/2026"
-  },
-  {
-    "id": "peito-de-frango-com-molho-de-mel-e-shoyu-3a5a8e",
-    "titulo": "Peito de Frango com Molho de Mel e Shoyu",
-    "tags": [
-      "frango",
-      "rapido",
-      "grelhado"
-    ],
-    "data": "24/08/2026"
-  },
-  {
-    "id": "salada-grega-1e425d",
-    "titulo": "Salada Grega",
-    "tags": [
-      "salada",
-      "vegetariano",
-      "rapido"
-    ],
-    "data": "24/08/2026"
-  },
-  {
     "id": "mousse-de-lim-o-e0dc3b",
     "titulo": "Mousse de Limão",
     "tags": [
@@ -5069,6 +5019,52 @@
       "peixe",
       "forno",
       "low_carb"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "carne-mo-da-acebolada-com-pimenta-s-ria-d54bc8",
+    "titulo": "Carne moída acebolada com pimenta síria",
+    "tags": [
+      "carne_vermelha",
+      "rapido"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "picadinho-r-pido-de-carne-vermelha-com-l-994be7",
+    "titulo": "Picadinho rápido de carne vermelha com legumes",
+    "tags": [
+      "carne_vermelha",
+      "rapido"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "escondidinho-de-carne-mo-da-com-pur-de-m-18e098",
+    "titulo": "Escondidinho de carne moída com purê de mandioca",
+    "tags": [
+      "carne_vermelha",
+      "forno"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "salada-de-folhas-verdes-com-tomate-cerej-bad5d4",
+    "titulo": "Salada de folhas verdes com tomate cereja e queijo minas",
+    "tags": [
+      "salada",
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "07/12/2026"
+  },
+  {
+    "id": "sobremesa-de-creme-de-maracuj-em-ta-as-45b786",
+    "titulo": "Sobremesa de creme de maracujá em taças",
+    "tags": [
+      "rapido",
+      "vegetariano"
     ],
     "data": "07/12/2026"
   }
