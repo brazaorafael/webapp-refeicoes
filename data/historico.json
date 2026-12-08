@@ -1,35 +1,5 @@
 [
   {
-    "id": "mousse-de-lim-o-e0dc3b",
-    "titulo": "Mousse de Limão",
-    "tags": [
-      "sobremesa",
-      "rapido",
-      "sem_forno"
-    ],
-    "data": "24/08/2026"
-  },
-  {
-    "id": "picanha-assada-com-sal-grosso-686788",
-    "titulo": "Picanha Assada com Sal Grosso",
-    "tags": [
-      "carne_vermelha",
-      "forno",
-      "equilibrado"
-    ],
-    "data": "25/08/2026"
-  },
-  {
-    "id": "frango-com-mel-e-especiarias-na-air-frye-4e186e",
-    "titulo": "Frango com Mel e Especiarias na Air Fryer",
-    "tags": [
-      "frango",
-      "airfryer",
-      "rapido"
-    ],
-    "data": "25/08/2026"
-  },
-  {
     "id": "salada-de-tomate-com-azeite-crocante-bdb7a1",
     "titulo": "Salada de Tomate com Azeite Crocante",
     "tags": [
@@ -5067,5 +5037,33 @@
       "vegetariano"
     ],
     "data": "07/12/2026"
+  },
+  {
+    "id": "carne-de-panela-com-batatas-e-cenoura-08ac87",
+    "titulo": "Carne de Panela com Batatas e Cenoura",
+    "tags": [
+      "carne_vermelha",
+      "rapido"
+    ],
+    "data": "08/12/2026"
+  },
+  {
+    "id": "salada-caprese-cl-ssica-fac9bb",
+    "titulo": "Salada Caprese Clássica",
+    "tags": [
+      "vegetariano",
+      "salada",
+      "rapido"
+    ],
+    "data": "08/12/2026"
+  },
+  {
+    "id": "doce-de-copinho-de-banana-com-canela-52d897",
+    "titulo": "Doce de Copinho de Banana com Canela",
+    "tags": [
+      "vegetariano",
+      "rapido"
+    ],
+    "data": "08/12/2026"
   }
 ]

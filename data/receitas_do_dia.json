@@ -1,141 +1,121 @@
 {
-  "gerado_em": "07/12/2026",
+  "gerado_em": "08/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "07/12/2026",
-    "dia_semana": "segunda",
+    "data": "08/12/2026",
+    "dia_semana": "terça",
     "pratos": [
       {
-        "nome": "Carne moída acebolada com pimenta síria",
+        "nome": "Carne de Panela com Batatas e Cenoura",
         "curso": "principal",
-        "tempo": "25 min",
-        "url": "https://www.panelinha.com.br/receita/carne-moida-acebolada",
-        "porque": "Atende perfeitamente à preferência do casal por carne vermelha com preparo rápido e prático para a rotina.",
+        "tempo": "45 min",
+        "url": "https://www.panelinha.com.br/receita/carne-de-panela-com-batatas-e-cenoura",
+        "porque": "Clássico de conforto à base de carne vermelha que rende sobras excelentes para o dia seguinte.",
         "tags": [
           "carne_vermelha",
+          "rapido"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "800g de acém em cubos",
+          "3 batatas médias cortadas em pedaços",
+          "2 cenouras em rodelas grossas",
+          "1 cebola picada",
+          "2 dentes de alho picados",
+          "2 xícaras de caldo de carne caseiro"
+        ],
+        "preparo": [
+          "Em uma panela de pressão, doure os cubos de carne temperados com sal e pimenta em um fio de azeite.",
+          "Acrescente a cebola e o alho, refogando até murchar.",
+          "Adicione o caldo de carne, feche a panela e cozinhe por 25 minutos após pegar pressão.",
+          "Abra a panela, junte as batatas e as cenouras, e deixe cozinhar sem pressão até que os legumes fiquem macios.",
+          "Ajuste o sal e sirva quente."
+        ],
+        "id": "carne-de-panela-com-batatas-e-cenoura-08ac87"
+      },
+      {
+        "nome": "Escondidinho de Carne Moída",
+        "curso": "principal",
+        "tempo": "40 min",
+        "url": "https://www.tudogostoso.com.br/receita/96052-escondidinho-de-carne-moida.html",
+        "porque": "Combina carne vermelha bem temperada com um purê cremoso gratinado sem óleo.",
+        "tags": [
+          "carne_vermelha",
+          "forno",
           "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
           "500g de patinho moído",
-          "1 cebola grande em rodelas",
-          "2 colheres de sopa de azeite",
-          "1 colher de chá de pimenta síria",
-          "Sal a gosto"
+          "6 batatas grandes cozidas e espremidas",
+          "1 cebola picada e 2 dentes de alho",
+          "1 xícara de molho de tomate",
+          "100g de queijo muçarela ralado",
+          "2 colheres de sopa de manteiga"
         ],
         "preparo": [
-          "Aqueça metade do azeite numa frigideira grande em fogo alto e doure a carne moída, mexendo para soltar.",
-          "Retire a carne da frigideira e reserve em um prato.",
-          "Na mesma frigideira, adicione o restante do azeite e refogue a cebola até ficar macia e levemente dourada.",
-          "Volte a carne para a frigideira, tempere com a pimenta síria e o sal, misturando bem.",
-          "Deixe refogar por mais 3 minutos para apurar os sabores e sirva em seguida."
+          "Refogue a cebola e o alho, adicione a carne moída e cozinhe até secar. Acrescente o molho de tomate e acerte o sal.",
+          "Misture as batatas espremidas com a manteiga e um pouco de leite para formar um purê cremoso.",
+          "Em um refratário, faça uma camada com metade do purê, adicione todo o recheio de carne moída por cima.",
+          "Cubra com o restante do purê e polvilhe o queijo muçarela.",
+          "Leve ao forno preaquecido a 200°C por 15 minutos apenas para gratinar."
         ],
-        "id": "carne-mo-da-acebolada-com-pimenta-s-ria-d54bc8"
+        "id": "escondidinho-de-carne-mo-da-177454"
       },
       {
-        "nome": "Picadinho rápido de carne vermelha com legumes",
-        "curso": "principal",
-        "tempo": "35 min",
-        "url": "https://redeglobo.globo.com/",
-        "porque": "Combina a carne vermelha favorita do casal com legumes variados, garantindo um prato equilibrado e reconfortante.",
-        "tags": [
-          "carne_vermelha",
-          "rapido"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "500g de alcatra em cubos pequenos",
-          "1 cebola picada",
-          "2 tomates picados sem sementes",
-          "1 cenoura em cubos pequenos",
-          "2 xícaras de caldo de carne caseiro"
-        ],
-        "preparo": [
-          "Em uma panela com um fio de azeite, doure a carne em cubos em fogo alto para selar.",
-          "Adicione a cebola e o alho, refogando até murchar.",
-          "Acrescente os tomates e a cenoura picada, misturando bem.",
-          "Despeje o caldo de carne, abaixe o fogo, tampe e deixe cozinhar por 20 minutos até os legumes amaciarem.",
-          "Ajuste o sal e sirva quente."
-        ],
-        "id": "picadinho-r-pido-de-carne-vermelha-com-l-994be7"
-      },
-      {
-        "nome": "Escondidinho de carne moída com purê de mandioca",
-        "curso": "principal",
-        "tempo": "45 min",
-        "url": "https://www.tudogostoso.com.br/",
-        "porque": "União perfeita de carne vermelha com um carboidrato reconfortante, ideal para gratinar no forno.",
-        "tags": [
-          "carne_vermelha",
-          "forno"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "400g de carne moída refogada",
-          "600g de mandioca cozida e espremida",
-          "1/2 xícara de leite",
-          "2 colheres de sopa de manteiga",
-          "100g de queijo ralado para gratinar"
-        ],
-        "preparo": [
-          "Amasse a mandioca cozida com o leite e a manteiga até formar um purê liso e homogêneo.",
-          "Em um refratário untado, faça uma primeira camada com metade do purê de mandioca.",
-          "Distribua a carne moída refogada uniformemente por cima do purê.",
-          "Cubra com o restante do purê e polvilhe o queijo ralado por cima.",
-          "Leve ao forno preaquecido a 200°C por cerca de 15 minutos ou até dourar o queijo."
-        ],
-        "id": "escondidinho-de-carne-mo-da-com-pur-de-m-18e098"
-      },
-      {
-        "nome": "Salada de folhas verdes com tomate cereja e queijo minas",
+        "nome": "Salada Caprese Clássica",
         "curso": "entrada",
         "tempo": "10 min",
-        "url": "https://www.panelinha.com.br/receita/salada-de-folhas-verdes",
-        "porque": "Uma entrada leve, fresca e muito rápida para abrir o apetite com fibras e vegetais.",
+        "url": "https://www.panelinha.com.br/receita/salada-caprese-classica",
+        "porque": "Entrada extremamente rápida, fresca e sem cozimento para abrir o apetite sem pesar.",
         "tags": [
+          "vegetariano",
           "salada",
-          "rapido",
-          "vegetariano"
+          "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 maço de mix de folhas verdes higienizadas",
-          "1 xícara de tomates-cereja cortados ao meio",
-          "150g de queijo minas frescal em cubos",
-          "2 colheres de sopa de azeite",
-          "1 colher de sopa de suco de limão e sal a gosto"
+          "3 tomates maduros firmes",
+          "3 bolas de muçarela de búfala",
+          "Folhas de manjericão fresco a gosto",
+          "Azeite de oliva extra virgem",
+          "Sal e pimenta-do-reino moída na hora"
         ],
         "preparo": [
-          "Disponha as folhas verdes rasgadas em uma travessa ou saladeira.",
-          "Distribua os tomates-cereja e os cubos de queijo minas por cima das folhas.",
-          "Em uma tigelinha, emulsione o azeite, o suco de limão e o sal com um garfo.",
-          "Regue a salada com o molho momentos antes de servir."
+          "Lave bem os tomates e corte-os em rodelas ou gomos uniformes.",
+          "Corte as bolas de muçarela de búfala em rodelas da mesma espessura.",
+          "Disponha os tomates e a muçarela intercalados em uma travessa.",
+          "Distribua as folhas de manjericão fresco por cima dos ingredientes.",
+          "Tempere com sal, pimenta-do-reino e regue generosamente com azeite antes de servir."
         ],
-        "id": "salada-de-folhas-verdes-com-tomate-cerej-bad5d4"
+        "id": "salada-caprese-cl-ssica-fac9bb"
       },
       {
-        "nome": "Sobremesa de creme de maracujá em taças",
+        "nome": "Doce de Copinho de Banana com Canela",
         "curso": "sobremesa",
         "tempo": "15 min",
-        "url": "https://www.tudogostoso.com.br/",
-        "porque": "Sobremesa rápida de liquidificador, refrescante e servida em porções individuais na medida certa.",
+        "url": "https://www.receitaskids.com.br/doce-de-banana-com-canela-e-iogurte/",
+        "porque": "Sobremesa descomplicada e rápida que utiliza frutas, equilibrando o fechamento do jantar.",
         "tags": [
-          "rapido",
-          "vegetariano"
+          "vegetariano",
+          "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 lata de leite condensado",
-          "1 lata de creme de leite",
-          "1/2 lata de suco concentrado de maracujá"
+          "3 bananas nanicas maduras em rodelas",
+          "1 colher de sopa de açúcar mascavo",
+          "1 colher de chá de canela em pó",
+          "1 pote de iogurte natural cremoso",
+          "1 gota de essência de baunilha"
         ],
         "preparo": [
-          "No liquidificador, coloque o leite condensado, o creme de leite e o suco concentrado de maracujá.",
-          "Bata em velocidade média por cerca de 3 minutos até obter um creme homogêneo e encorpado.",
-          "Distribua o creme em taças ou copinhos individuais.",
-          "Leve à geladeira por pelo menos 1 hora antes de servir."
+          "Em uma frigideira antiaderente, coloque as rodelas de banana, o açúcar mascavo e a canela.",
+          "Leve ao fogo baixo mexendo delicadamente por cerca de 5 minutos até que a banana amacie e crie uma calda leve.",
+          "Retire do fogo e espere esfriar um pouco.",
+          "Misture a baunilha ao iogurte natural.",
+          "Monte em taças intercalando camadas de creme de iogurte com as bananas quentinhas e sirva."
         ],
-        "id": "sobremesa-de-creme-de-maracuj-em-ta-as-45b786"
+        "id": "doce-de-copinho-de-banana-com-canela-52d897"
       }
     ]
   },
