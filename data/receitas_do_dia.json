@@ -1,121 +1,117 @@
 {
-  "gerado_em": "08/12/2026",
+  "gerado_em": "09/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "08/12/2026",
-    "dia_semana": "terça",
+    "data": "09/12/2026",
+    "dia_semana": "quarta",
     "pratos": [
       {
-        "nome": "Carne de Panela com Batatas e Cenoura",
+        "nome": "Carne de panela com batata e cenoura na pressão",
         "curso": "principal",
         "tempo": "45 min",
-        "url": "https://www.panelinha.com.br/receita/carne-de-panela-com-batatas-e-cenoura",
-        "porque": "Clássico de conforto à base de carne vermelha que rende sobras excelentes para o dia seguinte.",
+        "url": "https://www.panelinha.com.br/receita/carne-de-panela-com-batata-e-cenoura-na-pressao",
+        "porque": "Carne vermelha prática na pressão, equilibrada com legumes e excelente para sobras.",
         "tags": [
           "carne_vermelha",
-          "rapido"
+          "rapido",
+          "forno"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "800g de acém em cubos",
-          "3 batatas médias cortadas em pedaços",
-          "2 cenouras em rodelas grossas",
-          "1 cebola picada",
-          "2 dentes de alho picados",
-          "2 xícaras de caldo de carne caseiro"
+          "1 kg de acém em cubos",
+          "400 g de batata-bolinha",
+          "2 cenouras em rodelas",
+          "1 cebola e 2 dentes de alho picados",
+          "1 colher (sopa) de extrato de tomate e 1 litro de água fervente",
+          "Azeite, sal, cominho e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Em uma panela de pressão, doure os cubos de carne temperados com sal e pimenta em um fio de azeite.",
-          "Acrescente a cebola e o alho, refogando até murchar.",
-          "Adicione o caldo de carne, feche a panela e cozinhe por 25 minutos após pegar pressão.",
-          "Abra a panela, junte as batatas e as cenouras, e deixe cozinhar sem pressão até que os legumes fiquem macios.",
-          "Ajuste o sal e sirva quente."
+          "Tempere os cubos de carne com sal, cominho e pimenta-do-reino.",
+          "Refogue a cebola e o alho em uma panela de pressão com azeite até dourarem.",
+          "Adicione a carne, o extrato de tomate e a água fervente, misturando bem.",
+          "Tampe a panela e deixe cozinhar por 25 minutos após pegar pressão.",
+          "Abra, junte as batatas e as cenouras, e cozinhe por mais 10 minutos sem pressão até macia."
         ],
-        "id": "carne-de-panela-com-batatas-e-cenoura-08ac87"
+        "id": "carne-de-panela-com-batata-e-cenoura-na--ca6ffd"
       },
       {
-        "nome": "Escondidinho de Carne Moída",
+        "nome": "Frango com mel e especiarias na Airfryer",
         "curso": "principal",
-        "tempo": "40 min",
-        "url": "https://www.tudogostoso.com.br/receita/96052-escondidinho-de-carne-moida.html",
-        "porque": "Combina carne vermelha bem temperada com um purê cremoso gratinado sem óleo.",
+        "tempo": "30 min",
+        "url": "https://www.panelinha.com.br/receita/frango-com-mel-e-especiarias-na-airfryer",
+        "porque": "Garante proteína magra e saborosa com preparo rápido na Airfryer sem fritura.",
         "tags": [
-          "carne_vermelha",
-          "forno",
+          "frango",
+          "airfryer",
           "rapido"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "500g de peito de frango em cubos ou filés",
+          "1 colher (sopa) de mel",
+          "1 colher (sopa) de azeite",
+          "Páprica, sal e pimenta-do-reino a gosto",
+          "Suco de meio limão"
+        ],
+        "preparo": [
+          "Em uma tigela, misture o azeite, o mel, o suco de limão, a páprica, o sal e a pimenta.",
+          "Envolva bem os pedaços de frango nessa marinada rápida.",
+          "Transfira o frango para o cesto da Airfryer previamente aquecida.",
+          "Programe a 200°C por cerca de 15 a 20 minutos, chacoalhando na metade do tempo."
+        ],
+        "id": "frango-com-mel-e-especiarias-na-airfryer-a4f504"
+      },
+      {
+        "nome": "Salada de agrião com tomate e molho cítrico",
+        "curso": "entrada",
+        "tempo": "15 min",
+        "url": "https://www.panelinha.com.br/receita/salada-de-agriao",
+        "porque": "Entrada fresca, leve e cheia de nutrientes para balancear as proteínas.",
+        "tags": [
+          "salada",
+          "rapido",
+          "vegetariano"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "1 maço de agrião fresco higienizado",
+          "2 tomates maduros em cubos",
+          "2 colheres (sopa) de azeite",
+          "1 colher (sopa) de suco de limão",
+          "Sal a gosto"
+        ],
+        "preparo": [
+          "Lave bem as folhas de agrião e seque-as com cuidado.",
+          "Corte os tomates em cubos médios retirando o excesso de sementes se preferir.",
+          "Em uma saladeira, disponha o agrião e espalhe os cubos de tomate por cima.",
+          "Tempere com o azeite, o suco de limão e o sal momentos antes de servir."
+        ],
+        "id": "salada-de-agri-o-com-tomate-e-molho-c-tr-4e9b66"
+      },
+      {
+        "nome": "Mousse cítrica de limão no copinho",
+        "curso": "sobremesa",
+        "tempo": "20 min",
+        "url": "https://www.tudogostoso.com.br/receita/1884-mousse-de-limao-simples.html",
+        "porque": "Sobremesa gelada, prática e fracionada em copinhos sem uso de forno.",
+        "tags": [
+          "rapido",
+          "vegetariano"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "500g de patinho moído",
-          "6 batatas grandes cozidas e espremidas",
-          "1 cebola picada e 2 dentes de alho",
-          "1 xícara de molho de tomate",
-          "100g de queijo muçarela ralado",
-          "2 colheres de sopa de manteiga"
+          "1 lata de leite condensado",
+          "1 caixinha de creme de leite",
+          "Suco de 3 limões espremidos",
+          "Raspas de limão para decorar"
         ],
         "preparo": [
-          "Refogue a cebola e o alho, adicione a carne moída e cozinhe até secar. Acrescente o molho de tomate e acerte o sal.",
-          "Misture as batatas espremidas com a manteiga e um pouco de leite para formar um purê cremoso.",
-          "Em um refratário, faça uma camada com metade do purê, adicione todo o recheio de carne moída por cima.",
-          "Cubra com o restante do purê e polvilhe o queijo muçarela.",
-          "Leve ao forno preaquecido a 200°C por 15 minutos apenas para gratinar."
+          "No liquidificador, coloque o leite condensado e o creme de leite.",
+          "Adicione o suco de limão aos poucos, batendo continuamente até encorpar.",
+          "Distribua a mousse cremosa em copinhos individuais.",
+          "Leve à geladeira por pelo menos 2 horas antes de servir decorado com raspas."
         ],
-        "id": "escondidinho-de-carne-mo-da-177454"
-      },
-      {
-        "nome": "Salada Caprese Clássica",
-        "curso": "entrada",
-        "tempo": "10 min",
-        "url": "https://www.panelinha.com.br/receita/salada-caprese-classica",
-        "porque": "Entrada extremamente rápida, fresca e sem cozimento para abrir o apetite sem pesar.",
-        "tags": [
-          "vegetariano",
-          "salada",
-          "rapido"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "3 tomates maduros firmes",
-          "3 bolas de muçarela de búfala",
-          "Folhas de manjericão fresco a gosto",
-          "Azeite de oliva extra virgem",
-          "Sal e pimenta-do-reino moída na hora"
-        ],
-        "preparo": [
-          "Lave bem os tomates e corte-os em rodelas ou gomos uniformes.",
-          "Corte as bolas de muçarela de búfala em rodelas da mesma espessura.",
-          "Disponha os tomates e a muçarela intercalados em uma travessa.",
-          "Distribua as folhas de manjericão fresco por cima dos ingredientes.",
-          "Tempere com sal, pimenta-do-reino e regue generosamente com azeite antes de servir."
-        ],
-        "id": "salada-caprese-cl-ssica-fac9bb"
-      },
-      {
-        "nome": "Doce de Copinho de Banana com Canela",
-        "curso": "sobremesa",
-        "tempo": "15 min",
-        "url": "https://www.receitaskids.com.br/doce-de-banana-com-canela-e-iogurte/",
-        "porque": "Sobremesa descomplicada e rápida que utiliza frutas, equilibrando o fechamento do jantar.",
-        "tags": [
-          "vegetariano",
-          "rapido"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "3 bananas nanicas maduras em rodelas",
-          "1 colher de sopa de açúcar mascavo",
-          "1 colher de chá de canela em pó",
-          "1 pote de iogurte natural cremoso",
-          "1 gota de essência de baunilha"
-        ],
-        "preparo": [
-          "Em uma frigideira antiaderente, coloque as rodelas de banana, o açúcar mascavo e a canela.",
-          "Leve ao fogo baixo mexendo delicadamente por cerca de 5 minutos até que a banana amacie e crie uma calda leve.",
-          "Retire do fogo e espere esfriar um pouco.",
-          "Misture a baunilha ao iogurte natural.",
-          "Monte em taças intercalando camadas de creme de iogurte com as bananas quentinhas e sirva."
-        ],
-        "id": "doce-de-copinho-de-banana-com-canela-52d897"
+        "id": "mousse-c-trica-de-lim-o-no-copinho-a4ea6e"
       }
     ]
   },

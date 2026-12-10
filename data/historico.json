@@ -1,45 +1,5 @@
 [
   {
-    "id": "salada-de-tomate-com-azeite-crocante-bdb7a1",
-    "titulo": "Salada de Tomate com Azeite Crocante",
-    "tags": [
-      "vegetariano",
-      "salada",
-      "rapido"
-    ],
-    "data": "25/08/2026"
-  },
-  {
-    "id": "brigadeiro-de-colher-com-chocolate-amarg-0adc04",
-    "titulo": "Brigadeiro de Colher com Chocolate Amargo",
-    "tags": [
-      "doce",
-      "rapido",
-      "sobremesa"
-    ],
-    "data": "25/08/2026"
-  },
-  {
-    "id": "bife-ancho-grelhado-com-arroz-e-br-colis-63f675",
-    "titulo": "Bife Ancho Grelhado com Arroz e Brócolis no Vapor",
-    "tags": [
-      "carne_vermelha",
-      "grelhado",
-      "rapido"
-    ],
-    "data": "26/08/2026"
-  },
-  {
-    "id": "bruschetta-de-tomate-e-manjeric-o-assada-a4143a",
-    "titulo": "Bruschetta de Tomate e Manjericão (assada)",
-    "tags": [
-      "vegetariano",
-      "rapido",
-      "forno"
-    ],
-    "data": "26/08/2026"
-  },
-  {
     "id": "mousse-de-maracuj-03a12c",
     "titulo": "Mousse de Maracujá",
     "tags": [
@@ -5065,5 +5025,44 @@
       "rapido"
     ],
     "data": "08/12/2026"
+  },
+  {
+    "id": "carne-de-panela-com-batata-e-cenoura-na--ca6ffd",
+    "titulo": "Carne de panela com batata e cenoura na pressão",
+    "tags": [
+      "carne_vermelha",
+      "rapido",
+      "forno"
+    ],
+    "data": "09/12/2026"
+  },
+  {
+    "id": "frango-com-mel-e-especiarias-na-airfryer-a4f504",
+    "titulo": "Frango com mel e especiarias na Airfryer",
+    "tags": [
+      "frango",
+      "airfryer",
+      "rapido"
+    ],
+    "data": "09/12/2026"
+  },
+  {
+    "id": "salada-de-agri-o-com-tomate-e-molho-c-tr-4e9b66",
+    "titulo": "Salada de agrião com tomate e molho cítrico",
+    "tags": [
+      "salada",
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "09/12/2026"
+  },
+  {
+    "id": "mousse-c-trica-de-lim-o-no-copinho-a4ea6e",
+    "titulo": "Mousse cítrica de limão no copinho",
+    "tags": [
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "09/12/2026"
   }
 ]
