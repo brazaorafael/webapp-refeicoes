@@ -1,44 +1,5 @@
 [
   {
-    "id": "mousse-de-maracuj-03a12c",
-    "titulo": "Mousse de Maracujá",
-    "tags": [
-      "sobremesa",
-      "rapido"
-    ],
-    "data": "26/08/2026"
-  },
-  {
-    "id": "bife-completo-na-press-o-b6090a",
-    "titulo": "Bife Completo na Pressão",
-    "tags": [
-      "carne_vermelha",
-      "rapido",
-      "equilibrado"
-    ],
-    "data": "28/08/2026"
-  },
-  {
-    "id": "queijo-brie-aperitivo-na-air-fryer-f9b408",
-    "titulo": "Queijo Brie Aperitivo na Air Fryer",
-    "tags": [
-      "vegetariano",
-      "airfryer",
-      "rapido"
-    ],
-    "data": "28/08/2026"
-  },
-  {
-    "id": "brigadeiro-de-micro-ondas-be57f7",
-    "titulo": "Brigadeiro de Micro-ondas",
-    "tags": [
-      "doce",
-      "rapido",
-      "micro-ondas"
-    ],
-    "data": "28/08/2026"
-  },
-  {
     "id": "bife-grelhado-com-salada-completa-de-leg-b1043c",
     "titulo": "Bife Grelhado com Salada Completa de Legumes",
     "tags": [
@@ -5064,5 +5025,45 @@
       "vegetariano"
     ],
     "data": "09/12/2026"
+  },
+  {
+    "id": "salada-r-pida-de-gr-o-de-bico-dfce3e",
+    "titulo": "Salada rápida de grão-de-bico",
+    "tags": [
+      "vegetariano",
+      "rapido",
+      "salada"
+    ],
+    "data": "11/12/2026"
+  },
+  {
+    "id": "tiras-de-carne-acebolada-com-legumes-no--92bd16",
+    "titulo": "Tiras de carne acebolada com legumes no forno",
+    "tags": [
+      "carne_vermelha",
+      "forno",
+      "rapido"
+    ],
+    "data": "11/12/2026"
+  },
+  {
+    "id": "ragu-de-frigideira-com-polenta-mole-3629ed",
+    "titulo": "Ragu de frigideira com polenta mole",
+    "tags": [
+      "carne_vermelha",
+      "rapido",
+      "massa"
+    ],
+    "data": "11/12/2026"
+  },
+  {
+    "id": "ma-assada-r-pida-com-especiarias-de180c",
+    "titulo": "Maçã assada rápida com especiarias",
+    "tags": [
+      "vegetariano",
+      "forno",
+      "rapido"
+    ],
+    "data": "11/12/2026"
   }
 ]

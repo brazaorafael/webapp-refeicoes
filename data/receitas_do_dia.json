@@ -1,117 +1,119 @@
 {
-  "gerado_em": "09/12/2026",
+  "gerado_em": "11/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "09/12/2026",
-    "dia_semana": "quarta",
+    "data": "11/12/2026",
+    "dia_semana": "sexta",
     "pratos": [
       {
-        "nome": "Carne de panela com batata e cenoura na pressão",
+        "nome": "Salada rápida de grão-de-bico",
+        "curso": "entrada",
+        "tempo": "10 min",
+        "url": "https://www.panelinha.com.br/receita/salada-rapida-de-grao-de-bico",
+        "porque": "Usa grão-de-bico em conserva para trazer fibras e frescor imediato de forma muito prática.",
+        "tags": [
+          "vegetariano",
+          "rapido",
+          "salada"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "1 lata de grão-de-bico em conserva (~240g drenado)",
+          "2 colheres de sopa de azeite",
+          "Suco de 1/2 limão",
+          "Folhas de manjericão fresco a gosto",
+          "Sal e pimenta-do-reino a gosto"
+        ],
+        "preparo": [
+          "Lave e escorra bem o grão-de-bico em conserva.",
+          "Em uma tigela, misture o azeite e o suco de limão.",
+          "Adicione o grão-de-bico e tempere com sal e pimenta-do-reino.",
+          "Incorpore as folhas de manjericão rasgadas, misture delicadamente e sirva."
+        ],
+        "id": "salada-r-pida-de-gr-o-de-bico-dfce3e"
+      },
+      {
+        "nome": "Tiras de carne acebolada com legumes no forno",
         "curso": "principal",
-        "tempo": "45 min",
-        "url": "https://www.panelinha.com.br/receita/carne-de-panela-com-batata-e-cenoura-na-pressao",
-        "porque": "Carne vermelha prática na pressão, equilibrada com legumes e excelente para sobras.",
+        "tempo": "40 min",
+        "url": "https://www.tudogostoso.com.br/receita/tiras-de-carne-acebolada-com-legumes",
+        "porque": "Dispensa fogão complexo assando carne vermelha magra e legumes juntos na assadeira, gerando sobras.",
         "tags": [
           "carne_vermelha",
-          "rapido",
-          "forno"
+          "forno",
+          "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "1 kg de acém em cubos",
-          "400 g de batata-bolinha",
-          "2 cenouras em rodelas",
-          "1 cebola e 2 dentes de alho picados",
-          "1 colher (sopa) de extrato de tomate e 1 litro de água fervente",
-          "Azeite, sal, cominho e pimenta-do-reino a gosto"
+          "500g de alcatra ou contrafilé em tiras",
+          "1 batata-doce média em cubos",
+          "1 abobrinha em rodelas",
+          "1 cebola grande em meias-luas",
+          "2 colheres de sopa de azeite",
+          "Sal, alecrim e pimenta a gosto"
         ],
         "preparo": [
-          "Tempere os cubos de carne com sal, cominho e pimenta-do-reino.",
-          "Refogue a cebola e o alho em uma panela de pressão com azeite até dourarem.",
-          "Adicione a carne, o extrato de tomate e a água fervente, misturando bem.",
-          "Tampe a panela e deixe cozinhar por 25 minutos após pegar pressão.",
-          "Abra, junte as batatas e as cenouras, e cozinhe por mais 10 minutos sem pressão até macia."
+          "Pré-aqueça o forno a 200°C.",
+          "Em uma assadeira grande, espalhe as tiras de carne e os legumes picados.",
+          "Regue tudo uniformemente com o azeite e tempere com sal, pimenta e alecrim.",
+          "Leve ao forno por cerca de 30 a 35 minutos, mexendo na metade do tempo, até dourar."
         ],
-        "id": "carne-de-panela-com-batata-e-cenoura-na--ca6ffd"
+        "id": "tiras-de-carne-acebolada-com-legumes-no--92bd16"
       },
       {
-        "nome": "Frango com mel e especiarias na Airfryer",
+        "nome": "Ragu de frigideira com polenta mole",
         "curso": "principal",
-        "tempo": "30 min",
-        "url": "https://www.panelinha.com.br/receita/frango-com-mel-e-especiarias-na-airfryer",
-        "porque": "Garante proteína magra e saborosa com preparo rápido na Airfryer sem fritura.",
+        "tempo": "25 min",
+        "url": "https://www.panelinha.com.br/receita/ragu-de-frigideira",
+        "porque": "Prato robusto de carne vermelha com carboidrato aconchegante, pronto rapidamente e ideal para a sexta.",
         "tags": [
-          "frango",
-          "airfryer",
+          "carne_vermelha",
+          "rapido",
+          "massa"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "400g de carne moída (patinho ou acém)",
+          "1 xícara de extrato de tomate",
+          "1 cebola picada",
+          "2 dentes de alho picados",
+          "1 xícara de fubá",
+          "3 xícaras de caldo de carne caseiro"
+        ],
+        "preparo": [
+          "Refogue a cebola e o alho em uma frigideira funda com um fio de azeite.",
+          "Adicione a carne moída e mexa até dourar completamente.",
+          "Junte o extrato de tomate, reduza o fogo e deixe apurar por 10 minutos.",
+          "Em uma panela separada, dissolva o fubá no caldo de carne e cozinhe em fogo baixo até engrossar, formando a polenta mole.",
+          "Sirva o ragu quente por cima da polenta cremosa."
+        ],
+        "id": "ragu-de-frigideira-com-polenta-mole-3629ed"
+      },
+      {
+        "nome": "Maçã assada rápida com especiarias",
+        "curso": "sobremesa",
+        "tempo": "20 min",
+        "url": "https://www.panelinha.com.br/receita/maca-assada-rapida",
+        "porque": "Zero trabalho de preparo, trazendo aroma aconchegante com toque de especiarias e leveza.",
+        "tags": [
+          "vegetariano",
+          "forno",
           "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "500g de peito de frango em cubos ou filés",
-          "1 colher (sopa) de mel",
-          "1 colher (sopa) de azeite",
-          "Páprica, sal e pimenta-do-reino a gosto",
-          "Suco de meio limão"
+          "2 maçãs inteiras",
+          "1 colher de chá de canela em pó",
+          "2 cravos-da-índia",
+          "1 colher de sopa de açúcar mascavo ou mel"
         ],
         "preparo": [
-          "Em uma tigela, misture o azeite, o mel, o suco de limão, a páprica, o sal e a pimenta.",
-          "Envolva bem os pedaços de frango nessa marinada rápida.",
-          "Transfira o frango para o cesto da Airfryer previamente aquecida.",
-          "Programe a 200°C por cerca de 15 a 20 minutos, chacoalhando na metade do tempo."
+          "Pré-aqueça o forno a 180°C.",
+          "Lave bem as maçãs e retire o núcleo central com cuidado, sem furar o fundo.",
+          "Preencha o espaço interno de cada maçã com o açúcar mascavo (ou mel), a canela e coloque um cravo no topo.",
+          "Coloque em uma pequena assadeira e leve ao forno por 15 a 20 minutos até que fiquem macias."
         ],
-        "id": "frango-com-mel-e-especiarias-na-airfryer-a4f504"
-      },
-      {
-        "nome": "Salada de agrião com tomate e molho cítrico",
-        "curso": "entrada",
-        "tempo": "15 min",
-        "url": "https://www.panelinha.com.br/receita/salada-de-agriao",
-        "porque": "Entrada fresca, leve e cheia de nutrientes para balancear as proteínas.",
-        "tags": [
-          "salada",
-          "rapido",
-          "vegetariano"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "1 maço de agrião fresco higienizado",
-          "2 tomates maduros em cubos",
-          "2 colheres (sopa) de azeite",
-          "1 colher (sopa) de suco de limão",
-          "Sal a gosto"
-        ],
-        "preparo": [
-          "Lave bem as folhas de agrião e seque-as com cuidado.",
-          "Corte os tomates em cubos médios retirando o excesso de sementes se preferir.",
-          "Em uma saladeira, disponha o agrião e espalhe os cubos de tomate por cima.",
-          "Tempere com o azeite, o suco de limão e o sal momentos antes de servir."
-        ],
-        "id": "salada-de-agri-o-com-tomate-e-molho-c-tr-4e9b66"
-      },
-      {
-        "nome": "Mousse cítrica de limão no copinho",
-        "curso": "sobremesa",
-        "tempo": "20 min",
-        "url": "https://www.tudogostoso.com.br/receita/1884-mousse-de-limao-simples.html",
-        "porque": "Sobremesa gelada, prática e fracionada em copinhos sem uso de forno.",
-        "tags": [
-          "rapido",
-          "vegetariano"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "1 lata de leite condensado",
-          "1 caixinha de creme de leite",
-          "Suco de 3 limões espremidos",
-          "Raspas de limão para decorar"
-        ],
-        "preparo": [
-          "No liquidificador, coloque o leite condensado e o creme de leite.",
-          "Adicione o suco de limão aos poucos, batendo continuamente até encorpar.",
-          "Distribua a mousse cremosa em copinhos individuais.",
-          "Leve à geladeira por pelo menos 2 horas antes de servir decorado com raspas."
-        ],
-        "id": "mousse-c-trica-de-lim-o-no-copinho-a4ea6e"
+        "id": "ma-assada-r-pida-com-especiarias-de180c"
       }
     ]
   },
