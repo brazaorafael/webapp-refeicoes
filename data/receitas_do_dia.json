@@ -1,100 +1,75 @@
 {
-  "gerado_em": "11/12/2026",
+  "gerado_em": "12/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "11/12/2026",
-    "dia_semana": "sexta",
+    "data": "12/12/2026",
+    "dia_semana": "sábado",
     "pratos": [
       {
-        "nome": "Salada rápida de grão-de-bico",
-        "curso": "entrada",
-        "tempo": "10 min",
-        "url": "https://www.panelinha.com.br/receita/salada-rapida-de-grao-de-bico",
-        "porque": "Usa grão-de-bico em conserva para trazer fibras e frescor imediato de forma muito prática.",
-        "tags": [
-          "vegetariano",
-          "rapido",
-          "salada"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "1 lata de grão-de-bico em conserva (~240g drenado)",
-          "2 colheres de sopa de azeite",
-          "Suco de 1/2 limão",
-          "Folhas de manjericão fresco a gosto",
-          "Sal e pimenta-do-reino a gosto"
-        ],
-        "preparo": [
-          "Lave e escorra bem o grão-de-bico em conserva.",
-          "Em uma tigela, misture o azeite e o suco de limão.",
-          "Adicione o grão-de-bico e tempere com sal e pimenta-do-reino.",
-          "Incorpore as folhas de manjericão rasgadas, misture delicadamente e sirva."
-        ],
-        "id": "salada-r-pida-de-gr-o-de-bico-dfce3e"
-      },
-      {
-        "nome": "Tiras de carne acebolada com legumes no forno",
-        "curso": "principal",
-        "tempo": "40 min",
-        "url": "https://www.tudogostoso.com.br/receita/tiras-de-carne-acebolada-com-legumes",
-        "porque": "Dispensa fogão complexo assando carne vermelha magra e legumes juntos na assadeira, gerando sobras.",
-        "tags": [
-          "carne_vermelha",
-          "forno",
-          "rapido"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "500g de alcatra ou contrafilé em tiras",
-          "1 batata-doce média em cubos",
-          "1 abobrinha em rodelas",
-          "1 cebola grande em meias-luas",
-          "2 colheres de sopa de azeite",
-          "Sal, alecrim e pimenta a gosto"
-        ],
-        "preparo": [
-          "Pré-aqueça o forno a 200°C.",
-          "Em uma assadeira grande, espalhe as tiras de carne e os legumes picados.",
-          "Regue tudo uniformemente com o azeite e tempere com sal, pimenta e alecrim.",
-          "Leve ao forno por cerca de 30 a 35 minutos, mexendo na metade do tempo, até dourar."
-        ],
-        "id": "tiras-de-carne-acebolada-com-legumes-no--92bd16"
-      },
-      {
-        "nome": "Ragu de frigideira com polenta mole",
+        "nome": "Carne Moída Acebolada com Pimenta Síria",
         "curso": "principal",
         "tempo": "25 min",
-        "url": "https://www.panelinha.com.br/receita/ragu-de-frigideira",
-        "porque": "Prato robusto de carne vermelha com carboidrato aconchegante, pronto rapidamente e ideal para a sexta.",
+        "url": "https://www.panelinha.com.br/receita/carne-moida-acebolada-com-pimenta-siria",
+        "porque": "Clássico afetivo com carne vermelha magra de alta proteína e praticidade ideal para sobras.",
         "tags": [
           "carne_vermelha",
           "rapido",
-          "massa"
+          "grelhado"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "400g de carne moída (patinho ou acém)",
-          "1 xícara de extrato de tomate",
-          "1 cebola picada",
-          "2 dentes de alho picados",
-          "1 xícara de fubá",
-          "3 xícaras de caldo de carne caseiro"
+          "500g de patinho moído",
+          "2 cebolas grandes em meias-luas",
+          "2 colheres de sopa de azeite",
+          "1 colher de chá de pimenta síria",
+          "Sal a gosto"
         ],
         "preparo": [
-          "Refogue a cebola e o alho em uma frigideira funda com um fio de azeite.",
-          "Adicione a carne moída e mexa até dourar completamente.",
-          "Junte o extrato de tomate, reduza o fogo e deixe apurar por 10 minutos.",
-          "Em uma panela separada, dissolva o fubá no caldo de carne e cozinhe em fogo baixo até engrossar, formando a polenta mole.",
-          "Sirva o ragu quente por cima da polenta cremosa."
+          "Aqueça metade do azeite em uma frigideira grande em fogo médio.",
+          "Adicione a cebola, tempere com uma pitada de sal e refogue até caramelizar levemente.",
+          "Retire a cebola da frigideira e reserve em um prato.",
+          "Na mesma frigideira, adicione o restante do azeite e doure a carne moída, soltando com uma colher.",
+          "Incorpore a cebola reservada à carne, tempere com a pimenta síria e ajuste o sal.",
+          "Misture bem por mais 2 minutos em fogo alto e sirva em seguida."
         ],
-        "id": "ragu-de-frigideira-com-polenta-mole-3629ed"
+        "id": "carne-mo-da-acebolada-com-pimenta-s-ria-ac712a"
       },
       {
-        "nome": "Maçã assada rápida com especiarias",
-        "curso": "sobremesa",
+        "nome": "Tiras de Carne com Pimentões e Cebola Salteados",
+        "curso": "principal",
         "tempo": "20 min",
-        "url": "https://www.panelinha.com.br/receita/maca-assada-rapida",
-        "porque": "Zero trabalho de preparo, trazendo aroma aconchegante com toque de especiarias e leveza.",
+        "url": "https://www.tudogostoso.com.br/receita/190333-tiras-de-carne-com-pimentoes.html",
+        "porque": "Prato de frigideira rápido, rico em carne vermelha e repleto de vegetais coloridos e nutritivos.",
+        "tags": [
+          "carne_vermelha",
+          "rapido",
+          "grelhado"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "400g de alcatra em tiras",
+          "1 pimentão vermelho em tiras",
+          "1 pimentão amarelo em tiras",
+          "1 cebola grande fatiada",
+          "2 colheres de sopa de molho de soja light",
+          "2 colheres de sopa de azeite"
+        ],
+        "preparo": [
+          "Tempere as tiras de carne vermelha com metade do molho de soja.",
+          "Aqueça uma frigideira grande ou wok com o azeite em fogo alto.",
+          "Doure as tiras de carne rapidamente por cerca de 4 minutos e retire-as para um recipiente.",
+          "Na mesma frigideira, junte os pimentões e a cebola, salteando por 5 minutos até ficarem macios.",
+          "Devolva a carne à frigideira, misture bem com os legumes e o restante do molho de soja.",
+          "Deixe aquecer por mais 1 minuto e sirva imediatamente."
+        ],
+        "id": "tiras-de-carne-com-piment-es-e-cebola-sa-bf637b"
+      },
+      {
+        "nome": "Bruschetta de Tomate e Manjericão",
+        "curso": "entrada",
+        "tempo": "15 min",
+        "url": "https://receitas.globo.com/anaclarabragabr/bruschetta-de-tomate-e-mangericao.ghtml",
+        "porque": "Entrada leve, sofisticada e rápida de montar que abre o apetite sem pesar.",
         "tags": [
           "vegetariano",
           "forno",
@@ -102,18 +77,49 @@
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 maçãs inteiras",
-          "1 colher de chá de canela em pó",
-          "2 cravos-da-índia",
-          "1 colher de sopa de açúcar mascavo ou mel"
+          "4 fatias de pão italiano",
+          "2 tomates maduros picados sem sementes",
+          "1 dente de alho descascado",
+          "Folhas de manjericão fresco a gosto",
+          "Azeite de oliva e sal a gosto"
         ],
         "preparo": [
-          "Pré-aqueça o forno a 180°C.",
-          "Lave bem as maçãs e retire o núcleo central com cuidado, sem furar o fundo.",
-          "Preencha o espaço interno de cada maçã com o açúcar mascavo (ou mel), a canela e coloque um cravo no topo.",
-          "Coloque em uma pequena assadeira e leve ao forno por 15 a 20 minutos até que fiquem macias."
+          "Pré-aqueça o forno a 200 °C.",
+          "Disponha as fatias de pão em uma assadeira e leve ao forno por 5 minutos para dourarem levemente.",
+          "Esfregue o dente de alho levemente sobre a superfície de cada fatia de pão ainda quente.",
+          "Em uma tigela, misture os tomates picados com o manjericão, azeite e sal.",
+          "Distribua a mistura de tomates generosamente sobre as fatias de pão tostadas.",
+          "Regue com um fio extra de azeite e sirva logo em seguida."
         ],
-        "id": "ma-assada-r-pida-com-especiarias-de180c"
+        "id": "bruschetta-de-tomate-e-manjeric-o-8a2342"
+      },
+      {
+        "nome": "Crumble Rápido de Banana com Canela de Frigideira",
+        "curso": "sobremesa",
+        "tempo": "15 min",
+        "url": "https://www.panelinha.com.br/receita/crumble-de-banana-rapido",
+        "porque": "Sobremesa aconchegante e rápida, perfeita para saborear a dois no sábado à noite.",
+        "tags": [
+          "vegetariano",
+          "rapido"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "3 bananas maduras em rodelas",
+          "1/2 xícara de aveia em flocos",
+          "2 colheres de sopa de açúcar mascavo",
+          "1 colher de sopa de manteiga",
+          "1 colher de chá de canela em pó"
+        ],
+        "preparo": [
+          "Em uma tigela, misture a aveia, o açúcar mascavo e a canela.",
+          "Adicione a manteiga em temperatura ambiente e esfregue com os dedos até formar uma farofa úmida.",
+          "Em uma frigideira pequena antiaderente, disponha as rodelas de banana cobrindo todo o fundo.",
+          "Cubra as bananas com a farofa de aveia preparada.",
+          "Tampe a frigideira e leve ao fogo baixo por cerca de 8 a 10 minutos, até a aveia dourar e a banana amaciar.",
+          "Sirva morna."
+        ],
+        "id": "crumble-r-pido-de-banana-com-canela-de-f-080d73"
       }
     ]
   },

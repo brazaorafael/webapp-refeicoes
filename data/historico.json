@@ -1,35 +1,5 @@
 [
   {
-    "id": "bife-grelhado-com-salada-completa-de-leg-b1043c",
-    "titulo": "Bife Grelhado com Salada Completa de Legumes",
-    "tags": [
-      "carne_vermelha",
-      "grelhado",
-      "salada"
-    ],
-    "data": "29/08/2026"
-  },
-  {
-    "id": "fraldinha-assada-no-forno-com-mostarda-d9cb07",
-    "titulo": "Fraldinha Assada no Forno com Mostarda",
-    "tags": [
-      "carne_vermelha",
-      "forno",
-      "equilibrado"
-    ],
-    "data": "29/08/2026"
-  },
-  {
-    "id": "carne-mo-da-refogada-com-mix-de-legumes-f5c05d",
-    "titulo": "Carne Moída Refogada com Mix de Legumes",
-    "tags": [
-      "carne_vermelha",
-      "rapido",
-      "equilibrado"
-    ],
-    "data": "29/08/2026"
-  },
-  {
     "id": "crudit-s-de-legumes-com-molho-cremoso-de-d8b221",
     "titulo": "Crudités de Legumes com Molho Cremoso de Iogurte e Ervas",
     "tags": [
@@ -5065,5 +5035,34 @@
       "rapido"
     ],
     "data": "11/12/2026"
+  },
+  {
+    "id": "tiras-de-carne-com-piment-es-e-cebola-sa-bf637b",
+    "titulo": "Tiras de Carne com Pimentões e Cebola Salteados",
+    "tags": [
+      "carne_vermelha",
+      "rapido",
+      "grelhado"
+    ],
+    "data": "12/12/2026"
+  },
+  {
+    "id": "bruschetta-de-tomate-e-manjeric-o-8a2342",
+    "titulo": "Bruschetta de Tomate e Manjericão",
+    "tags": [
+      "vegetariano",
+      "forno",
+      "rapido"
+    ],
+    "data": "12/12/2026"
+  },
+  {
+    "id": "crumble-r-pido-de-banana-com-canela-de-f-080d73",
+    "titulo": "Crumble Rápido de Banana com Canela de Frigideira",
+    "tags": [
+      "vegetariano",
+      "rapido"
+    ],
+    "data": "12/12/2026"
   }
 ]
