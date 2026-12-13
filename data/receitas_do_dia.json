@@ -6,11 +6,11 @@
     "dia_semana": "sábado",
     "pratos": [
       {
-        "nome": "Carne Moída Acebolada com Pimenta Síria",
+        "nome": "Ragu de Frigideira com Carne Moída e Pimentões",
         "curso": "principal",
-        "tempo": "25 min",
-        "url": "https://www.panelinha.com.br/receita/carne-moida-acebolada-com-pimenta-siria",
-        "porque": "Clássico afetivo com carne vermelha magra de alta proteína e praticidade ideal para sobras.",
+        "tempo": "20 min",
+        "url": "https://panelinha.com.br/receita/ragu-de-frigideira",
+        "porque": "Valoriza a carne vermelha favorita do casal com preparo rápido e excelente rendimento para sobras.",
         "tags": [
           "carne_vermelha",
           "rapido",
@@ -19,107 +19,101 @@
         "rende_sobra": true,
         "ingredientes": [
           "500g de patinho moído",
-          "2 cebolas grandes em meias-luas",
-          "2 colheres de sopa de azeite",
-          "1 colher de chá de pimenta síria",
+          "1/2 cebola e 2 dentes de alho",
+          "1 lata de tomate pelado em cubos",
+          "1 pimentão vermelho em cubos",
+          "3 colheres (sopa) de azeite e temperos a gosto"
+        ],
+        "preparo": [
+          "Deixe a carne em temperatura ambiente e pique fino a cebola e o alho.",
+          "Doure a carne moída em montinhos em uma frigideira grande com azeite para acentuar o sabor.",
+          "Retire a carne, refogue a cebola e o pimentão na mesma frigideira até murcharem.",
+          "Junte o alho, recoloque a carne e adicione o tomate pelado com o líquido.",
+          "Misture bem, tempere com sal e deixe apurar por 5 minutos antes de servir."
+        ],
+        "id": "ragu-de-frigideira-com-carne-mo-da-e-pim-f3785b"
+      },
+      {
+        "nome": "Coxinha da Asa de Frango com Fubá na Airfryer",
+        "curso": "principal",
+        "tempo": "25 min",
+        "url": "https://panelinha.com.br/receita/coxinha-da-asa-de-frango-na-air-fryer",
+        "porque": "Opção leve de frango sem fritura em imersão, extremamente crocante e feita em poucos minutos.",
+        "tags": [
+          "frango",
+          "airfryer",
+          "rapido"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "800g de coxinhas da asa de frango",
+          "2 colheres (sopa) de azeite",
+          "1 colher (chá) de páprica e cominho",
+          "2 colheres (sopa) de fubá mimoso",
           "Sal a gosto"
         ],
         "preparo": [
-          "Aqueça metade do azeite em uma frigideira grande em fogo médio.",
-          "Adicione a cebola, tempere com uma pitada de sal e refogue até caramelizar levemente.",
-          "Retire a cebola da frigideira e reserve em um prato.",
-          "Na mesma frigideira, adicione o restante do azeite e doure a carne moída, soltando com uma colher.",
-          "Incorpore a cebola reservada à carne, tempere com a pimenta síria e ajuste o sal.",
-          "Misture bem por mais 2 minutos em fogo alto e sirva em seguida."
+          "Seque bem as coxinhas de frango e coloque-as em uma tigela grande.",
+          "Tempere com o azeite, o sal, a páprica e o cominho, misturando bem com as mãos.",
+          "Polvilhe o fubá sobre os pedaços de frango, envolvendo todos uniformemente.",
+          "Disponha asinhas na cesta da Airfryer sem amontoar.",
+          "Programe a 200 ºC por cerca de 20 minutos, chacoalhando a cesta na metade do tempo."
         ],
-        "id": "carne-mo-da-acebolada-com-pimenta-s-ria-ac712a"
+        "id": "coxinha-da-asa-de-frango-com-fub-na-airf-a863c6"
       },
       {
-        "nome": "Tiras de Carne com Pimentões e Cebola Salteados",
-        "curso": "principal",
-        "tempo": "20 min",
-        "url": "https://www.tudogostoso.com.br/receita/190333-tiras-de-carne-com-pimentoes.html",
-        "porque": "Prato de frigideira rápido, rico em carne vermelha e repleto de vegetais coloridos e nutritivos.",
-        "tags": [
-          "carne_vermelha",
-          "rapido",
-          "grelhado"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "400g de alcatra em tiras",
-          "1 pimentão vermelho em tiras",
-          "1 pimentão amarelo em tiras",
-          "1 cebola grande fatiada",
-          "2 colheres de sopa de molho de soja light",
-          "2 colheres de sopa de azeite"
-        ],
-        "preparo": [
-          "Tempere as tiras de carne vermelha com metade do molho de soja.",
-          "Aqueça uma frigideira grande ou wok com o azeite em fogo alto.",
-          "Doure as tiras de carne rapidamente por cerca de 4 minutos e retire-as para um recipiente.",
-          "Na mesma frigideira, junte os pimentões e a cebola, salteando por 5 minutos até ficarem macios.",
-          "Devolva a carne à frigideira, misture bem com os legumes e o restante do molho de soja.",
-          "Deixe aquecer por mais 1 minuto e sirva imediatamente."
-        ],
-        "id": "tiras-de-carne-com-piment-es-e-cebola-sa-bf637b"
-      },
-      {
-        "nome": "Bruschetta de Tomate e Manjericão",
+        "nome": "Salada Rápida de Grão-de-Bico",
         "curso": "entrada",
-        "tempo": "15 min",
-        "url": "https://receitas.globo.com/anaclarabragabr/bruschetta-de-tomate-e-mangericao.ghtml",
-        "porque": "Entrada leve, sofisticada e rápida de montar que abre o apetite sem pesar.",
+        "tempo": "10 min",
+        "url": "https://panelinha.com.br/receita/salada-rapida-de-grao-de-bico",
+        "porque": "Entrada fresca, rica em fibras e proteínas vegetais, pronta em minutos usando conserva.",
         "tags": [
+          "salada",
           "vegetariano",
-          "forno",
           "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "4 fatias de pão italiano",
-          "2 tomates maduros picados sem sementes",
-          "1 dente de alho descascado",
-          "Folhas de manjericão fresco a gosto",
-          "Azeite de oliva e sal a gosto"
+          "1 lata de grão-de-bico cozido",
+          "Suco de 1/2 limão",
+          "2 colheres (sopa) de azeite",
+          "10 folhas frescas de manjericão",
+          "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Pré-aqueça o forno a 200 °C.",
-          "Disponha as fatias de pão em uma assadeira e leve ao forno por 5 minutos para dourarem levemente.",
-          "Esfregue o dente de alho levemente sobre a superfície de cada fatia de pão ainda quente.",
-          "Em uma tigela, misture os tomates picados com o manjericão, azeite e sal.",
-          "Distribua a mistura de tomates generosamente sobre as fatias de pão tostadas.",
-          "Regue com um fio extra de azeite e sirva logo em seguida."
+          "Escorra e enxágue o grão-de-bico em uma peneira sob água corrente.",
+          "Em uma tigela média, misture o azeite, o suco de limão, o sal e a pimenta-do-reino.",
+          "Adicione o grão-de-bico escorridos e metade das folhas de manjericão rasgadas.",
+          "Misture delicadamente para incorporar os sabores do tempero.",
+          "Divida em pratos individuais, decore com o restante do manjericão e sirva."
         ],
-        "id": "bruschetta-de-tomate-e-manjeric-o-8a2342"
+        "id": "salada-r-pida-de-gr-o-de-bico-f4bc9a"
       },
       {
-        "nome": "Crumble Rápido de Banana com Canela de Frigideira",
+        "nome": "Banana Dourada na Frigideira com Especiarias",
         "curso": "sobremesa",
-        "tempo": "15 min",
-        "url": "https://www.panelinha.com.br/receita/crumble-de-banana-rapido",
-        "porque": "Sobremesa aconchegante e rápida, perfeita para saborear a dois no sábado à noite.",
+        "tempo": "10 min",
+        "url": "https://panelinha.com.br/receita/banana-dourada-com-merengue",
+        "porque": "Sobremesa quente, reconfortante e rápida, ideal para finalizar a refeição sem complicação.",
         "tags": [
           "vegetariano",
           "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "3 bananas maduras em rodelas",
-          "1/2 xícara de aveia em flocos",
-          "2 colheres de sopa de açúcar mascavo",
-          "1 colher de sopa de manteiga",
-          "1 colher de chá de canela em pó"
+          "2 bananas-nanicas firmes",
+          "1 colher (sopa) de manteiga",
+          "1 colher (sopa) de açúcar",
+          "Canela em pó a gosto"
         ],
         "preparo": [
-          "Em uma tigela, misture a aveia, o açúcar mascavo e a canela.",
-          "Adicione a manteiga em temperatura ambiente e esfregue com os dedos até formar uma farofa úmida.",
-          "Em uma frigideira pequena antiaderente, disponha as rodelas de banana cobrindo todo o fundo.",
-          "Cubra as bananas com a farofa de aveia preparada.",
-          "Tampe a frigideira e leve ao fogo baixo por cerca de 8 a 10 minutos, até a aveia dourar e a banana amaciar.",
-          "Sirva morna."
+          "Descasque as bananas e corte-as ao meio, no sentido do comprimento.",
+          "Leve uma frigideira antiaderente ao fogo médio para aquecer.",
+          "Derreta a manteiga na frigideira e disponha as fatias de banana.",
+          "Polvilhe o açúcar e a canela em pó sobre as bananas.",
+          "Deixe dourar por cerca de 3 minutos de cada vez até caramelizar levemente e sirva."
         ],
-        "id": "crumble-r-pido-de-banana-com-canela-de-f-080d73"
+        "id": "banana-dourada-na-frigideira-com-especia-115747"
       }
     ]
   },

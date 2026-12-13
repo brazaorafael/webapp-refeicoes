@@ -1,25 +1,5 @@
 [
   {
-    "id": "crudit-s-de-legumes-com-molho-cremoso-de-d8b221",
-    "titulo": "Crudités de Legumes com Molho Cremoso de Iogurte e Ervas",
-    "tags": [
-      "vegetariano",
-      "rapido",
-      "low_carb"
-    ],
-    "data": "29/08/2026"
-  },
-  {
-    "id": "cocada-de-forno-de-3-ingredientes-dd4c3e",
-    "titulo": "Cocada de Forno de 3 Ingredientes",
-    "tags": [
-      "sobremesa",
-      "rapido",
-      "forno"
-    ],
-    "data": "29/08/2026"
-  },
-  {
     "id": "fraldinha-grelhada-com-farofa-de-couve-e-c69f00",
     "titulo": "Fraldinha Grelhada com Farofa de Couve e Arroz Branco",
     "tags": [
@@ -5059,6 +5039,25 @@
   {
     "id": "crumble-r-pido-de-banana-com-canela-de-f-080d73",
     "titulo": "Crumble Rápido de Banana com Canela de Frigideira",
+    "tags": [
+      "vegetariano",
+      "rapido"
+    ],
+    "data": "12/12/2026"
+  },
+  {
+    "id": "coxinha-da-asa-de-frango-com-fub-na-airf-a863c6",
+    "titulo": "Coxinha da Asa de Frango com Fubá na Airfryer",
+    "tags": [
+      "frango",
+      "airfryer",
+      "rapido"
+    ],
+    "data": "12/12/2026"
+  },
+  {
+    "id": "banana-dourada-na-frigideira-com-especia-115747",
+    "titulo": "Banana Dourada na Frigideira com Especiarias",
     "tags": [
       "vegetariano",
       "rapido"
