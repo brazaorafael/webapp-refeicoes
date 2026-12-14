@@ -1,114 +1,5 @@
 [
   {
-    "id": "brownie-de-caneca-bf4b41",
-    "titulo": "Brownie de Caneca",
-    "tags": [
-      "rapido",
-      "sobremesa"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "bife-rol-com-arroz-e-pur-de-batata-0792d6",
-    "titulo": "Bife à Rolê com Arroz e Purê de Batata",
-    "tags": [
-      "carne_vermelha",
-      "rapido",
-      "refogado"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "frango-xadrez-simples-da4047",
-    "titulo": "Frango Xadrez Simples",
-    "tags": [
-      "frango",
-      "rapido",
-      "refogado"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "salada-de-pepino-com-iogurte-e-hortel-6f9e1c",
-    "titulo": "Salada de Pepino com Iogurte e Hortelã",
-    "tags": [
-      "vegetariano",
-      "salada",
-      "rapido"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "bolo-de-caneca-de-lim-o-6e023d",
-    "titulo": "Bolo de Caneca de Limão",
-    "tags": [
-      "rapido",
-      "sobremesa",
-      "microondas"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "picadinho-de-carne-com-ab-bora-e-vagem-89ba3f",
-    "titulo": "Picadinho de Carne com Abóbora e Vagem",
-    "tags": [
-      "carne_vermelha",
-      "rapido",
-      "refogado"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "frango-parmegiana-na-airfryer-5809ab",
-    "titulo": "Frango à Parmegiana na Airfryer",
-    "tags": [
-      "frango",
-      "airfryer",
-      "rapido"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "salada-de-repolho-agridoce-com-uvas-pass-f9b35f",
-    "titulo": "Salada de Repolho Agridoce com Uvas Passas",
-    "tags": [
-      "vegetariano",
-      "salada",
-      "rapido"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "pudim-de-chia-com-frutas-vermelhas-e0c28a",
-    "titulo": "Pudim de Chia com Frutas Vermelhas",
-    "tags": [
-      "low_carb",
-      "vegetariano",
-      "rapido"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "iscas-de-carne-aceboladas-com-piment-es-3d4c22",
-    "titulo": "Iscas de Carne Aceboladas com Pimentões",
-    "tags": [
-      "carne_vermelha",
-      "rapido",
-      "refogado"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "salada-de-br-colis-com-bacon-crocante-89cdb3",
-    "titulo": "Salada de Brócolis com Bacon Crocante",
-    "tags": [
-      "salada",
-      "rapido",
-      "low_carb"
-    ],
-    "data": "30/08/2026"
-  },
-  {
     "id": "manjar-de-coco-com-calda-de-ameixa-15fe31",
     "titulo": "Manjar de Coco com Calda de Ameixa",
     "tags": [
@@ -5060,5 +4951,111 @@
       "baixo_acucar"
     ],
     "data": "13/12/2026"
+  },
+  {
+    "id": "salada-de-folhas-com-tomate-cereja-e-mol-302c34",
+    "titulo": "Salada de Folhas com Tomate Cereja e Molho de Castanha",
+    "tags": [
+      "salada",
+      "vegetariano",
+      "rapido"
+    ],
+    "data": "14/12/2026"
+  },
+  {
+    "id": "salada-de-frutas-frescas-com-hortel-e-ra-6e892b",
+    "titulo": "Salada de Frutas Frescas com Hortelã e Raspas de Limão",
+    "tags": [
+      "vegetariano",
+      "rapido"
+    ],
+    "data": "14/12/2026"
+  },
+  {
+    "id": "palitos-de-legumes-assados-na-airfryer-c-513da6",
+    "titulo": "Palitos de Legumes Assados na Airfryer com Molho de Iogurte",
+    "tags": [
+      "vegetariano",
+      "airfryer",
+      "rapido"
+    ],
+    "data": "14/12/2026"
+  },
+  {
+    "id": "carne-de-panela-com-batata-e-cenoura-33b728",
+    "titulo": "Carne de Panela com Batata e Cenoura",
+    "tags": [
+      "carne_vermelha",
+      "forno",
+      "rapido"
+    ],
+    "data": "14/12/2026"
+  },
+  {
+    "id": "frango-cacciatore-5ded72",
+    "titulo": "Frango à Cacciatore",
+    "tags": [
+      "frango",
+      "forno"
+    ],
+    "data": "14/12/2026"
+  },
+  {
+    "id": "mousse-r-pido-de-iogurte-com-calda-de-fr-5724a5",
+    "titulo": "Mousse Rápido de Iogurte com Calda de Frutas Vermelhas",
+    "tags": [
+      "vegetariano",
+      "rapido"
+    ],
+    "data": "14/12/2026"
+  },
+  {
+    "id": "bruschettas-de-tomate-e-manjeric-o-no-fo-8f1d22",
+    "titulo": "Bruschettas de Tomate e Manjericão no Forno",
+    "tags": [
+      "vegetariano",
+      "forno",
+      "rapido"
+    ],
+    "data": "14/12/2026"
+  },
+  {
+    "id": "rosbife-de-lagarto-na-airfryer-571193",
+    "titulo": "Rosbife de Lagarto na Airfryer",
+    "tags": [
+      "carne_vermelha",
+      "airfryer",
+      "rapido"
+    ],
+    "data": "14/12/2026"
+  },
+  {
+    "id": "sunomono-de-pepino-91fe57",
+    "titulo": "Sunomono de Pepino",
+    "tags": [
+      "vegetariano",
+      "rapido",
+      "low_carb"
+    ],
+    "data": "14/12/2026"
+  },
+  {
+    "id": "bife-parmegiana-de-forno-f909e9",
+    "titulo": "Bife à Parmegiana de Forno",
+    "tags": [
+      "carne_vermelha",
+      "forno",
+      "rapido"
+    ],
+    "data": "14/12/2026"
+  },
+  {
+    "id": "lombo-braseado-com-ma-e-cebola-30756f",
+    "titulo": "Lombo Braseado com Maçã e Cebola",
+    "tags": [
+      "porco",
+      "forno"
+    ],
+    "data": "14/12/2026"
   }
 ]
