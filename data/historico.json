@@ -1,37 +1,5 @@
 [
   {
-    "id": "fraldinha-grelhada-com-farofa-de-couve-e-c69f00",
-    "titulo": "Fraldinha Grelhada com Farofa de Couve e Arroz Branco",
-    "tags": [
-      "carne_vermelha",
-      "grelhado",
-      "rapido",
-      "equilibrado"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "bife-de-chorizo-na-chapa-com-pur-de-bata-fd2d2b",
-    "titulo": "Bife de Chorizo na Chapa com Purê de Batata e Vinagrete",
-    "tags": [
-      "carne_vermelha",
-      "grelhado",
-      "rapido",
-      "equilibrado"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "queijo-coalho-grelhado-com-mel-c2ee31",
-    "titulo": "Queijo Coalho Grelhado com Mel",
-    "tags": [
-      "vegetariano",
-      "grelhado",
-      "rapido"
-    ],
-    "data": "30/08/2026"
-  },
-  {
     "id": "brownie-de-caneca-bf4b41",
     "titulo": "Brownie de Caneca",
     "tags": [
@@ -5063,5 +5031,34 @@
       "rapido"
     ],
     "data": "12/12/2026"
+  },
+  {
+    "id": "carne-mo-da-com-cebola-e-pimenta-s-ria-d50295",
+    "titulo": "Carne moída com cebola e pimenta síria",
+    "tags": [
+      "carne_vermelha",
+      "rapido"
+    ],
+    "data": "13/12/2026"
+  },
+  {
+    "id": "papilote-de-frango-20ba0b",
+    "titulo": "Papilote de frango",
+    "tags": [
+      "frango",
+      "forno",
+      "rapido"
+    ],
+    "data": "13/12/2026"
+  },
+  {
+    "id": "pera-cozida-no-micro-ondas-com-mel-e-can-c21ee5",
+    "titulo": "Pera cozida no micro-ondas com mel e canela",
+    "tags": [
+      "vegetariano",
+      "rapido",
+      "baixo_acucar"
+    ],
+    "data": "13/12/2026"
   }
 ]

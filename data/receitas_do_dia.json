@@ -1,119 +1,120 @@
 {
-  "gerado_em": "12/12/2026",
+  "gerado_em": "13/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "12/12/2026",
-    "dia_semana": "sábado",
+    "data": "13/12/2026",
+    "dia_semana": "domingo",
     "pratos": [
       {
-        "nome": "Ragu de Frigideira com Carne Moída e Pimentões",
+        "nome": "Carne moída com cebola e pimenta síria",
         "curso": "principal",
-        "tempo": "20 min",
-        "url": "https://panelinha.com.br/receita/ragu-de-frigideira",
-        "porque": "Valoriza a carne vermelha favorita do casal com preparo rápido e excelente rendimento para sobras.",
+        "tempo": "25 min",
+        "url": "https://www.panelinha.com.br/receita/carne-moida-cebola-pimenta-siria",
+        "porque": "Clássico prático de alta proteína com carne vermelha e preparo rápido na frigideira.",
         "tags": [
           "carne_vermelha",
-          "rapido",
-          "grelhado"
+          "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
           "500g de patinho moído",
-          "1/2 cebola e 2 dentes de alho",
-          "1 lata de tomate pelado em cubos",
-          "1 pimentão vermelho em cubos",
-          "3 colheres (sopa) de azeite e temperos a gosto"
-        ],
-        "preparo": [
-          "Deixe a carne em temperatura ambiente e pique fino a cebola e o alho.",
-          "Doure a carne moída em montinhos em uma frigideira grande com azeite para acentuar o sabor.",
-          "Retire a carne, refogue a cebola e o pimentão na mesma frigideira até murcharem.",
-          "Junte o alho, recoloque a carne e adicione o tomate pelado com o líquido.",
-          "Misture bem, tempere com sal e deixe apurar por 5 minutos antes de servir."
-        ],
-        "id": "ragu-de-frigideira-com-carne-mo-da-e-pim-f3785b"
-      },
-      {
-        "nome": "Coxinha da Asa de Frango com Fubá na Airfryer",
-        "curso": "principal",
-        "tempo": "25 min",
-        "url": "https://panelinha.com.br/receita/coxinha-da-asa-de-frango-na-air-fryer",
-        "porque": "Opção leve de frango sem fritura em imersão, extremamente crocante e feita em poucos minutos.",
-        "tags": [
-          "frango",
-          "airfryer",
-          "rapido"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "800g de coxinhas da asa de frango",
-          "2 colheres (sopa) de azeite",
-          "1 colher (chá) de páprica e cominho",
-          "2 colheres (sopa) de fubá mimoso",
-          "Sal a gosto"
-        ],
-        "preparo": [
-          "Seque bem as coxinhas de frango e coloque-as em uma tigela grande.",
-          "Tempere com o azeite, o sal, a páprica e o cominho, misturando bem com as mãos.",
-          "Polvilhe o fubá sobre os pedaços de frango, envolvendo todos uniformemente.",
-          "Disponha asinhas na cesta da Airfryer sem amontoar.",
-          "Programe a 200 ºC por cerca de 20 minutos, chacoalhando a cesta na metade do tempo."
-        ],
-        "id": "coxinha-da-asa-de-frango-com-fub-na-airf-a863c6"
-      },
-      {
-        "nome": "Salada Rápida de Grão-de-Bico",
-        "curso": "entrada",
-        "tempo": "10 min",
-        "url": "https://panelinha.com.br/receita/salada-rapida-de-grao-de-bico",
-        "porque": "Entrada fresca, rica em fibras e proteínas vegetais, pronta em minutos usando conserva.",
-        "tags": [
-          "salada",
-          "vegetariano",
-          "rapido"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "1 lata de grão-de-bico cozido",
-          "Suco de 1/2 limão",
-          "2 colheres (sopa) de azeite",
-          "10 folhas frescas de manjericão",
+          "1 cebola média",
+          "2 dentes de alho",
+          "3 colheres (sopa) de azeite",
+          "1 pitada de pimenta síria",
           "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Escorra e enxágue o grão-de-bico em uma peneira sob água corrente.",
-          "Em uma tigela média, misture o azeite, o suco de limão, o sal e a pimenta-do-reino.",
-          "Adicione o grão-de-bico escorridos e metade das folhas de manjericão rasgadas.",
-          "Misture delicadamente para incorporar os sabores do tempero.",
-          "Divida em pratos individuais, decore com o restante do manjericão e sirva."
+          "Descasque e corte a cebola em meias-luas e pique fino os dentes de alho.",
+          "Aqueça uma frigideira grande com azeite e adicione a carne moída em montinhos, deixando dourar sem mexer.",
+          "Acrescente a cebola e refogue junto com a carne até murchar e dourar bem.",
+          "Tempere com o alho, a pimenta síria, sal e pimenta-do-reino, misturando bem.",
+          "Regue com um pouco de água quente para soltar o fundinho da panela e finalize com salsinha."
         ],
-        "id": "salada-r-pida-de-gr-o-de-bico-f4bc9a"
+        "id": "carne-mo-da-com-cebola-e-pimenta-s-ria-d50295"
       },
       {
-        "nome": "Banana Dourada na Frigideira com Especiarias",
-        "curso": "sobremesa",
-        "tempo": "10 min",
-        "url": "https://panelinha.com.br/receita/banana-dourada-com-merengue",
-        "porque": "Sobremesa quente, reconfortante e rápida, ideal para finalizar a refeição sem complicação.",
+        "nome": "Papilote de frango",
+        "curso": "principal",
+        "tempo": "35 min",
+        "url": "https://www.panelinha.com.br/receita/papilote-de-frango",
+        "porque": "Garante uma proteína magra suculenta assada sem óleo e sem sujeira na cozinha.",
         "tags": [
-          "vegetariano",
+          "frango",
+          "forno",
           "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 bananas-nanicas firmes",
-          "1 colher (sopa) de manteiga",
-          "1 colher (sopa) de açúcar",
-          "Canela em pó a gosto"
+          "2 filés de peito de frango",
+          "1 cebola",
+          "8 tomates sweet grape",
+          "2 colheres (chá) de páprica",
+          "Azeite, sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Descasque as bananas e corte-as ao meio, no sentido do comprimento.",
-          "Leve uma frigideira antiaderente ao fogo médio para aquecer.",
-          "Derreta a manteiga na frigideira e disponha as fatias de banana.",
-          "Polvilhe o açúcar e a canela em pó sobre as bananas.",
-          "Deixe dourar por cerca de 3 minutos de cada vez até caramelizar levemente e sirva."
+          "Preaqueça o forno a 200ºC e corte a cebola em cubos médios.",
+          "Tempere os filés de frango com a páprica, sal e pimenta-do-reino.",
+          "Coloque cada filé no centro de uma folha de papel-alumínio, adicionando os tomates e a cebola ao lado.",
+          "Regue com azeite, feche bem as pontas do alumínio formando trouxinhas vedadas.",
+          "Leve ao forno por 20 minutos para cozinhar no próprio vapor e sirva em seguida."
         ],
-        "id": "banana-dourada-na-frigideira-com-especia-115747"
+        "id": "papilote-de-frango-20ba0b"
+      },
+      {
+        "nome": "Salada Caprese Clássica",
+        "curso": "entrada",
+        "tempo": "10 min",
+        "url": "https://www.panelinha.com.br/receita/Salada-Caprese-Classica",
+        "porque": "Entrada fresca, sofisticada e de montagem imediata sem uso de fogão.",
+        "tags": [
+          "vegetariano",
+          "rapido",
+          "salada"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "3 tomates maduros firmes",
+          "150g de muçarela de búfala",
+          "Folhas de manjericão fresco",
+          "Azeite extravirgem",
+          "Sal e pimenta-do-reino a gosto"
+        ],
+        "preparo": [
+          "Lave e seque bem os tomates e as folhas de manjericão fresco.",
+          "Corte os tomates e a muçarela de búfala em rodelas de espessura média.",
+          "Disponha as rodelas intercaladas em uma travessa rasa.",
+          "Distribua as folhas de manjericão por cima de toda a montagem.",
+          "Tempere com sal, pimenta-do-reino moída na hora e regue com azeite."
+        ],
+        "id": "salada-caprese-cl-ssica-fac9bb"
+      },
+      {
+        "nome": "Pera cozida no micro-ondas com mel e canela",
+        "curso": "sobremesa",
+        "tempo": "10 min",
+        "url": "https://www.panelinha.com.br/receita/Pera-cozida-no-micro-ondas-com-mel-e-canela",
+        "porque": "Sobremesa leve, aromática e extremamente rápida de preparar para fechar o domingo.",
+        "tags": [
+          "vegetariano",
+          "rapido",
+          "baixo_acucar"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "2 peras firmes",
+          "2 colheres (sopa) de mel",
+          "1 colher (chá) de canela em pó",
+          "2 colheres (sopa) de água"
+        ],
+        "preparo": [
+          "Lave, descasque as peras, corte-as ao meio e descarte as sementes.",
+          "Coloque as metades em um refratário próprio para micro-ondas com a cavidade para cima.",
+          "Regue cada metade com o mel e polvilhe a canela em pó uniformemente.",
+          "Adicione a água no fundo do refratário e cubra com filme plástico adequado.",
+          "Leve ao micro-ondas em potência alta por cerca de 5 minutos até macia."
+        ],
+        "id": "pera-cozida-no-micro-ondas-com-mel-e-can-c21ee5"
       }
     ]
   },
