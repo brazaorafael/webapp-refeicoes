@@ -1,120 +1,121 @@
 {
-  "gerado_em": "14/12/2026",
+  "gerado_em": "15/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "13/12/2026",
-    "dia_semana": "domingo",
+    "data": "15/12/2026",
+    "dia_semana": "terça",
     "pratos": [
       {
-        "nome": "Carne moída com cebola e pimenta síria",
+        "nome": "Maminha na Pressão com Molho Encorpado",
         "curso": "principal",
-        "tempo": "25 min",
-        "url": "https://www.panelinha.com.br/receita/carne-moida-cebola-pimenta-siria",
-        "porque": "Clássico prático de alta proteína com carne vermelha e preparo rápido na frigideira.",
+        "tempo": "40 min",
+        "url": "https://panelinha.com.br/receita/maminha-na-pressao",
+        "porque": "Carne vermelha suculenta e macia cozida na pressão de forma rápida, gerando sobras excelentes para o almoço.",
         "tags": [
           "carne_vermelha",
+          "forno",
           "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "500g de patinho moído",
-          "1 cebola média",
-          "2 dentes de alho",
-          "3 colheres (sopa) de azeite",
-          "1 pitada de pimenta síria",
+          "1 peça de maminha (~730g)",
+          "1 pimentão vermelho cortado em cubos",
+          "1 cebola em meias-luas",
+          "2 dentes de alho picados",
+          "1 colher (sopa) de extrato de tomate",
+          "1 xícara (chá) de água e temperos a gosto"
+        ],
+        "preparo": [
+          "Tempere a maminha com páprica, sal e pimenta-do-reino em ambos os lados.",
+          "Aqueça a panela de pressão em fogo médio e doure a carne de todos os lados com um fio de azeite.",
+          "Adicione a cebola, o alho e o pimentão, refogando rapidamente ao redor da carne.",
+          "Junte o extrato de tomate, o molho inglês e a água, feche a panela e cozinhe por 35 minutos após pegar pressão.",
+          "Espere a pressão sair naturalmente, abra, fatie a carne e sirva com o molho encorpado formado."
+        ],
+        "id": "maminha-na-press-o-com-molho-encorpado-7fcde8"
+      },
+      {
+        "nome": "Sobrecoxas Desossadas com Especiarias na Airfryer",
+        "curso": "principal",
+        "tempo": "30 min",
+        "url": "https://panelinha.com.br/receita/frango-indiano-na-air-fryer-oven",
+        "porque": "Alternativa de frango altamente saborosa, temperada de forma rápida e assada sem óleo na Airfryer.",
+        "tags": [
+          "frango",
+          "airfryer",
+          "rapido"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "3 sobrecoxas desossadas de frango (~400g)",
+          "2 dentes de alho picados",
+          "1 colher (chá) de gengibre ralado",
+          "2 colheres (chá) de páprica doce",
+          "2 colheres (sopa) de iogurte natural",
           "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Descasque e corte a cebola em meias-luas e pique fino os dentes de alho.",
-          "Aqueça uma frigideira grande com azeite e adicione a carne moída em montinhos, deixando dourar sem mexer.",
-          "Acrescente a cebola e refogue junto com a carne até murchar e dourar bem.",
-          "Tempere com o alho, a pimenta síria, sal e pimenta-do-reino, misturando bem.",
-          "Regue com um pouco de água quente para soltar o fundinho da panela e finalize com salsinha."
+          "Em uma tigela, misture o iogurte, o alho, o gengibre, a páprica, o sal e a pimenta.",
+          "Envolva bem as sobrecoxas desossadas nessa marinada rápida.",
+          "Disponibilize as peças na cesta da Airfryer preaquecida a 200°C.",
+          "Deixe assar por cerca de 20 a 25 minutos, virando na metade do tempo, até dourar bem por fora.",
+          "Retire, deixe descansar por 2 minutos e sirva em seguida."
         ],
-        "id": "carne-mo-da-com-cebola-e-pimenta-s-ria-d50295"
+        "id": "sobrecoxas-desossadas-com-especiarias-na-68c4b4"
       },
       {
-        "nome": "Papilote de frango",
-        "curso": "principal",
-        "tempo": "35 min",
-        "url": "https://www.panelinha.com.br/receita/papilote-de-frango",
-        "porque": "Garante uma proteína magra suculenta assada sem óleo e sem sujeira na cozinha.",
+        "nome": "Salada Caprese com Mini Frutas e Folhas Verdes",
+        "curso": "entrada",
+        "tempo": "10 min",
+        "url": "https://panelinha.com.br/receita/salada-caprese",
+        "porque": "Entrada extremamente rápida e fresca, sem fogão, que equilibra a refeição com vegetais e leve toque de queijo.",
         "tags": [
-          "frango",
-          "forno",
+          "salada",
+          "vegetariano",
           "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 filés de peito de frango",
-          "1 cebola",
-          "8 tomates sweet grape",
-          "2 colheres (chá) de páprica",
-          "Azeite, sal e pimenta-do-reino a gosto"
+          "200g de tomates-cereja cortados ao meio",
+          "150g de muçarela de búfala mini",
+          "Folhas de manjericão fresco a gosto",
+          "Azeite de oliva, sal e vinagre balsâmico a gosto"
         ],
         "preparo": [
-          "Preaqueça o forno a 200ºC e corte a cebola em cubos médios.",
-          "Tempere os filés de frango com a páprica, sal e pimenta-do-reino.",
-          "Coloque cada filé no centro de uma folha de papel-alumínio, adicionando os tomates e a cebola ao lado.",
-          "Regue com azeite, feche bem as pontas do alumínio formando trouxinhas vedadas.",
-          "Leve ao forno por 20 minutos para cozinhar no próprio vapor e sirva em seguida."
+          "Lave bem os tomates-cereja e seque as folhas de manjericão fresco.",
+          "Em uma travessa rasa, disponha os tomates cortados junto com as bolinhas de muçarela de búfala.",
+          "Espalhe as folhas de manjericão por cima dos ingredientes.",
+          "Tempere com sal a gosto, regue com azeite de oliva e finalize com gotas de vinagre balsâmico."
         ],
-        "id": "papilote-de-frango-20ba0b"
+        "id": "salada-caprese-com-mini-frutas-e-folhas--02d6cb"
       },
       {
-        "nome": "Salada Caprese Clássica",
-        "curso": "entrada",
-        "tempo": "10 min",
-        "url": "https://www.panelinha.com.br/receita/Salada-Caprese-Classica",
-        "porque": "Entrada fresca, sofisticada e de montagem imediata sem uso de fogão.",
-        "tags": [
-          "vegetariano",
-          "rapido",
-          "salada"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "3 tomates maduros firmes",
-          "150g de muçarela de búfala",
-          "Folhas de manjericão fresco",
-          "Azeite extravirgem",
-          "Sal e pimenta-do-reino a gosto"
-        ],
-        "preparo": [
-          "Lave e seque bem os tomates e as folhas de manjericão fresco.",
-          "Corte os tomates e a muçarela de búfala em rodelas de espessura média.",
-          "Disponha as rodelas intercaladas em uma travessa rasa.",
-          "Distribua as folhas de manjericão por cima de toda a montagem.",
-          "Tempere com sal, pimenta-do-reino moída na hora e regue com azeite."
-        ],
-        "id": "salada-caprese-cl-ssica-fac9bb"
-      },
-      {
-        "nome": "Pera cozida no micro-ondas com mel e canela",
+        "nome": "Creme de Abacate com Cacau e Banana",
         "curso": "sobremesa",
         "tempo": "10 min",
-        "url": "https://www.panelinha.com.br/receita/Pera-cozida-no-micro-ondas-com-mel-e-canela",
-        "porque": "Sobremesa leve, aromática e extremamente rápida de preparar para fechar o domingo.",
+        "url": "https://panelinha.com.br/receita/creme-de-abacate-com-cacau",
+        "porque": "Sobremesa rápida feita no liquidificador, cremosa, saciadora e sem uso de fogo ou forno.",
         "tags": [
           "vegetariano",
           "rapido",
-          "baixo_acucar"
+          "low_carb"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 peras firmes",
-          "2 colheres (sopa) de mel",
-          "1 colher (chá) de canela em pó",
-          "2 colheres (sopa) de água"
+          "1 abacate maduro pequeno",
+          "2 bananas congeladas em rodelas",
+          "2 colheres (sopa) de cacau em pó sem açúcar",
+          "1 colher (sopa) de mel ou adoçante natural",
+          "3 colheres (sopa) de leite ou água se necessário"
         ],
         "preparo": [
-          "Lave, descasque as peras, corte-as ao meio e descarte as sementes.",
-          "Coloque as metades em um refratário próprio para micro-ondas com a cavidade para cima.",
-          "Regue cada metade com o mel e polvilhe a canela em pó uniformemente.",
-          "Adicione a água no fundo do refratário e cubra com filme plástico adequado.",
-          "Leve ao micro-ondas em potência alta por cerca de 5 minutos até macia."
+          "Coloque a polpa do abacate e as rodelas de banana congelada no copo do liquidificador.",
+          "Adicione o cacau em pó e o mel para adoçar levemente.",
+          "Bata em velocidade média, pausando para empurrar os ingredientes, adicionando um pingo de leite se precisar ajudar a lâmina.",
+          "Bata até obter um creme homogêneo, aveludado e com textura de mousse.",
+          "Distribua em duas taxinhas e sirva gelado."
         ],
-        "id": "pera-cozida-no-micro-ondas-com-mel-e-can-c21ee5"
+        "id": "creme-de-abacate-com-cacau-e-banana-6a7c8d"
       }
     ]
   },

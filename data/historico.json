@@ -1,34 +1,5 @@
 [
   {
-    "id": "manjar-de-coco-com-calda-de-ameixa-15fe31",
-    "titulo": "Manjar de Coco com Calda de Ameixa",
-    "tags": [
-      "sobremesa",
-      "rapido"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "bife-grelhado-com-arroz-e-br-colis-ef713d",
-    "titulo": "Bife Grelhado com Arroz e Brócolis",
-    "tags": [
-      "carne_vermelha",
-      "grelhado",
-      "rapido"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "frango-com-creme-de-milho-gratinado-forn-175a99",
-    "titulo": "Frango com Creme de Milho Gratinado (Forno)",
-    "tags": [
-      "frango",
-      "forno",
-      "equilibrado"
-    ],
-    "data": "30/08/2026"
-  },
-  {
     "id": "brigadeiro-de-panela-simples-63a6b5",
     "titulo": "Brigadeiro de Panela Simples",
     "tags": [
@@ -5057,5 +5028,35 @@
       "forno"
     ],
     "data": "14/12/2026"
+  },
+  {
+    "id": "sobrecoxas-desossadas-com-especiarias-na-68c4b4",
+    "titulo": "Sobrecoxas Desossadas com Especiarias na Airfryer",
+    "tags": [
+      "frango",
+      "airfryer",
+      "rapido"
+    ],
+    "data": "15/12/2026"
+  },
+  {
+    "id": "salada-caprese-com-mini-frutas-e-folhas--02d6cb",
+    "titulo": "Salada Caprese com Mini Frutas e Folhas Verdes",
+    "tags": [
+      "salada",
+      "vegetariano",
+      "rapido"
+    ],
+    "data": "15/12/2026"
+  },
+  {
+    "id": "creme-de-abacate-com-cacau-e-banana-6a7c8d",
+    "titulo": "Creme de Abacate com Cacau e Banana",
+    "tags": [
+      "vegetariano",
+      "rapido",
+      "low_carb"
+    ],
+    "data": "15/12/2026"
   }
 ]
