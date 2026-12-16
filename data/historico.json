@@ -1,34 +1,5 @@
 [
   {
-    "id": "torta-de-lim-o-r-pida-no-copinho-ab5cfd",
-    "titulo": "Torta de Limão Rápida no Copinho",
-    "tags": [
-      "rapido",
-      "sobremesa"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "alm-ndegas-de-carne-ao-molho-sugo-refoga-a453ec",
-    "titulo": "Almôndegas de Carne ao Molho Sugo (Refogadas)",
-    "tags": [
-      "carne_vermelha",
-      "massa",
-      "refogado"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "espetinhos-de-frango-com-legumes-na-grel-91997a",
-    "titulo": "Espetinhos de Frango com Legumes na Grelha",
-    "tags": [
-      "frango",
-      "grelhado",
-      "rapido"
-    ],
-    "data": "30/08/2026"
-  },
-  {
     "id": "mini-sandu-ches-naturais-de-frango-com-c-1eeabb",
     "titulo": "Mini Sanduíches Naturais de Frango com Cenoura",
     "tags": [
@@ -5055,6 +5026,36 @@
     "tags": [
       "rapido",
       "vegetariano"
+    ],
+    "data": "16/12/2026"
+  },
+  {
+    "id": "papilote-de-frango-com-tomates-e-legumes-696313",
+    "titulo": "Papilote de Frango com Tomates e Legumes no Forno",
+    "tags": [
+      "frango",
+      "forno",
+      "equilibrado"
+    ],
+    "data": "16/12/2026"
+  },
+  {
+    "id": "bruschettas-r-pidas-de-tomate-e-manjeric-227b45",
+    "titulo": "Bruschettas Rápidas de Tomate e Manjericão",
+    "tags": [
+      "vegetariano",
+      "forno",
+      "rapido"
+    ],
+    "data": "16/12/2026"
+  },
+  {
+    "id": "sobremesa-r-pida-de-frutas-vermelhas-com-0f1906",
+    "titulo": "Sobremesa Rápida de Frutas Vermelhas com Iogurte e Mel",
+    "tags": [
+      "vegetariano",
+      "rapido",
+      "equilibrado"
     ],
     "data": "16/12/2026"
   }

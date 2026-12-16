@@ -6,111 +6,116 @@
     "dia_semana": "quarta",
     "pratos": [
       {
-        "nome": "Ragu de Frigideira com Carne Moída e Polenta",
+        "nome": "Fraldinha Assada na Airfryer com Legumes",
         "curso": "principal",
         "tempo": "25 min",
-        "url": "https://panelinha.com.br/receita/ragu-de-frigideira",
-        "porque": "Prato aconchegante de carne vermelha que fica pronto rápido e rende excelentes sobras para o almoço do dia seguinte.",
+        "url": "https://www.panelinha.com.br/receita/fraldinha-assada-na-air-fryer",
+        "porque": "Carne vermelha suculenta feita de forma prática na Airfryer com excelente aproveitamento de sobras.",
         "tags": [
           "carne_vermelha",
+          "airfryer",
           "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "500g de patinho moído",
-          "1 lata de tomate pelado em cubos",
-          "1/2 cebola e 2 dentes de alho",
-          "1 xícara (chá) de fubá para a polenta",
-          "3 colheres (sopa) de azeite e sal a gosto"
+          "1 kg de peça de fraldinha",
+          "2 colheres (sopa) de azeite",
+          "Sal grosso a gosto",
+          "Pimenta-do-reino moída na hora a gosto"
         ],
         "preparo": [
-          "Doure a carne moída em etapas na frigideira quente com azeite para não acumular água.",
-          "Retire a carne, refogue a cebola e o alho picados e adicione o tomate pelado.",
-          "Volte a carne para a frigideira, tempere com sal e deixe o molho encorpar levemente.",
-          "Prepare a polenta instantânea em uma panela com água fervente e sal até crestar.",
-          "Sirva o ragu quente por cima da polenta cremosa."
+          "Preaqueça a Airfryer a 200 ºC por 5 minutos.",
+          "Tempere a peça de fraldinha com o azeite, o sal grosso e pimenta-do-reino de ambos os lados.",
+          "Coloque a carne no cesto da Airfryer com a capa de gordura virada para cima.",
+          "Programe para assar por 20 minutos, virando na metade do tempo se desejar o ponto uniforme.",
+          "Retire, deixe descansar por 5 minutos antes de fatiar contra as fibras e servir."
         ],
-        "id": "ragu-de-frigideira-com-carne-mo-da-e-pol-009734"
+        "id": "fraldinha-assada-na-airfryer-com-legumes-c67258"
       },
       {
-        "nome": "Carne Moída com Molho de Cerveja Preta",
+        "nome": "Papilote de Frango com Tomates e Legumes no Forno",
         "curso": "principal",
-        "tempo": "35 min",
-        "url": "https://panelinha.com.br/receita/carne-moida-com-molho-de-cerveja",
-        "porque": "Eleva a carne vermelha do dia a dia com um molho encorpado espetacular e ótimo rendimento para marmita.",
+        "tempo": "30 min",
+        "url": "https://www.panelinha.com.br/receita/papilote-de-frango",
+        "porque": "Garante uma proteína leve e extremamente úmida assada no forno sem nenhuma fritura e com zero sujeira.",
         "tags": [
-          "carne_vermelha",
-          "rapido",
-          "forno"
+          "frango",
+          "forno",
+          "equilibrado"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "500g de patinho moído",
-          "1 lata de cerveja preta",
-          "1 pimentão vermelho em tiras",
-          "1 cebola e 2 dentes de alho",
-          "2 colheres (sopa) de extrato de tomate e azeite"
+          "4 filés de peito de frango",
+          "2 cebolas cortadas em cubos",
+          "16 tomates sweet grape",
+          "1/2 xícara (chá) de vinho branco",
+          "2 colheres (chá) de páprica doce",
+          "1/4 de xícara (chá) de azeite",
+          "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Refogue a cebola, o alho e o pimentão picado em uma panela com azeite até murchar.",
-          "Adicione a carne moída e mexa até perder o tom rosado.",
-          "Incorpore o extrato de tomate e despeje a cerveja preta.",
-          "Deixe cozinhar em fogo médio até o molho reduzir e engrossar bem.",
-          "Ajuste o sal e sirva quente acompanhado de legumes ou arroz."
+          "Preaqueça o forno a 200 ºC e corte 4 folhas grandes de papel-alumínio.",
+          "Tempere os filés de frango com a páprica, sal e pimenta-do-reino, esfregando bem.",
+          "No centro de cada folha de alumínio, disponha um filé de frango, cebola, tomates, um fio de azeite e o vinho branco.",
+          "Feche bem as pontas do papel-alumínio formando trouxinhas vedadas para reter o vapor.",
+          "Leve ao forno por 20 minutos, abra com cuidado e sirva com o molho formado."
         ],
-        "id": "carne-mo-da-com-molho-de-cerveja-preta-616486"
+        "id": "papilote-de-frango-com-tomates-e-legumes-696313"
       },
       {
-        "nome": "Salada de Pepino com Molho de Iogurte e Hortelã",
+        "nome": "Bruschettas Rápidas de Tomate e Manjericão",
         "curso": "entrada",
-        "tempo": "10 min",
-        "url": "https://panelinha.com.br/receita/salada-de-pepino-com-iogurte-e-hortela",
-        "porque": "Entrada leve, refrescante e muito rápida de montar para equilibrar a refeição rica em proteínas.",
+        "tempo": "15 min",
+        "url": "https://www.panelinha.com.br/receita/bruschetta-de-tomate-e-mancericao",
+        "porque": "Entrada clássica, super rápida de forno e com ingredientes frescos que abrem o apetite com leveza.",
         "tags": [
-          "salada",
-          "rapido",
-          "vegetariano"
+          "vegetariano",
+          "forno",
+          "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 pepinos japoneses",
-          "1 pote (170g) de iogurte natural",
-          "Folhas de hortelã fresca a gosto",
-          "1 colher (sopa) de azeite e sal a gosto"
+          "4 fatias de pão italiano",
+          "2 tomates maduros picados",
+          "1 dente de alho cortado ao meio",
+          "Folhas de manjericão fresco a gosto",
+          "2 colheres (sopa) de azeite",
+          "Sal a gosto"
         ],
         "preparo": [
-          "Lave e rale os pepinos japoneses na parte grossa do ralador.",
-          "Pressione o pepino ralado para retirar o excesso de água.",
-          "Pique finamente as folhas de hortelã.",
-          "Misture o pepino, o iogurte natural e a hortelã em uma tigela.",
-          "Tempere com azeite e sal, misture delicadamente e sirva em seguida."
+          "Preaqueça o forno em temperatura média.",
+          "Disponha as fatias de pão numa assadeira e leve ao forno por 5 minutos para dourarem levemente.",
+          "Esfregue o dente de alho cortado sobre a superfície das fatias de pão ainda quentes.",
+          "Misture os tomates picados com o azeite, o sal e as folhas de manjericão rasgadas.",
+          "Distribua a mistura de tomates sobre as fatias de pão e sirva imediatamente."
         ],
-        "id": "salada-de-pepino-com-molho-de-iogurte-e--19120a"
+        "id": "bruschettas-r-pidas-de-tomate-e-manjeric-227b45"
       },
       {
-        "nome": "Mousse Rápida de Iogurte com Leite em Pó",
+        "nome": "Sobremesa Rápida de Frutas Vermelhas com Iogurte e Mel",
         "curso": "sobremesa",
-        "tempo": "15 min",
-        "url": "https://panelinha.com.br/receita/mousse-rapido-de-iogurte",
-        "porque": "Sobremesa prática no estilo misturou e gelou, ideal para finalizar o jantar a dois com poucos ingredientes.",
+        "tempo": "10 min",
+        "url": "https://www.tudogostoso.com.br/receita/190886-sobremesa-fit-de-frutas-vermelhas-com-iogurte.html",
+        "porque": "Uma opção leve, refrescante e sem excessos de açúcar para finalizar o jantar perfeitamente.",
         "tags": [
+          "vegetariano",
           "rapido",
-          "vegetariano"
+          "equilibrado"
         ],
-        "rende_sobra": true,
+        "rende_sobra": false,
         "ingredientes": [
-          "1 pote de iogurte natural",
-          "1 xícara de leite em pó",
-          "1/2 lata de leite condensado",
-          "Gotas de limão (opcional)"
+          "1 xícara (chá) de frutas vermelhas frescas ou congeladas",
+          "1 pote (170g) de iogurte natural desnatado ou grego",
+          "1 colher (sopa) de mel",
+          "Folhas de hortelã para decorar"
         ],
         "preparo": [
-          "Coloque o iogurte natural, o leite em pó e o leite condensado no liquidificador.",
-          "Bata por cerca de 2 minutos até obter uma mistura homogênea e cremosa.",
-          "Divida o creme em duas taças individuais.",
-          "Leve à geladeira por pelo menos 1 hora antes de servir."
+          "Em taças individuais, distribua metade do iogurte natural no fundo.",
+          "Acrescente uma camada com metade das frutas vermelhas.",
+          "Adicione o restante do iogurte e finalize cobrindo com o restante das frutas por cima.",
+          "Regue com um fio de mel e decore com folhinhas de hortelã antes de servir."
         ],
-        "id": "mousse-r-pida-de-iogurte-com-leite-em-p-8297a3"
+        "id": "sobremesa-r-pida-de-frutas-vermelhas-com-0f1906"
       }
     ]
   },
