@@ -1,121 +1,116 @@
 {
-  "gerado_em": "15/12/2026",
+  "gerado_em": "16/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "15/12/2026",
-    "dia_semana": "terça",
+    "data": "16/12/2026",
+    "dia_semana": "quarta",
     "pratos": [
       {
-        "nome": "Maminha na Pressão com Molho Encorpado",
+        "nome": "Ragu de Frigideira com Carne Moída e Polenta",
         "curso": "principal",
-        "tempo": "40 min",
-        "url": "https://panelinha.com.br/receita/maminha-na-pressao",
-        "porque": "Carne vermelha suculenta e macia cozida na pressão de forma rápida, gerando sobras excelentes para o almoço.",
+        "tempo": "25 min",
+        "url": "https://panelinha.com.br/receita/ragu-de-frigideira",
+        "porque": "Prato aconchegante de carne vermelha que fica pronto rápido e rende excelentes sobras para o almoço do dia seguinte.",
         "tags": [
           "carne_vermelha",
-          "forno",
           "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "1 peça de maminha (~730g)",
-          "1 pimentão vermelho cortado em cubos",
-          "1 cebola em meias-luas",
-          "2 dentes de alho picados",
-          "1 colher (sopa) de extrato de tomate",
-          "1 xícara (chá) de água e temperos a gosto"
+          "500g de patinho moído",
+          "1 lata de tomate pelado em cubos",
+          "1/2 cebola e 2 dentes de alho",
+          "1 xícara (chá) de fubá para a polenta",
+          "3 colheres (sopa) de azeite e sal a gosto"
         ],
         "preparo": [
-          "Tempere a maminha com páprica, sal e pimenta-do-reino em ambos os lados.",
-          "Aqueça a panela de pressão em fogo médio e doure a carne de todos os lados com um fio de azeite.",
-          "Adicione a cebola, o alho e o pimentão, refogando rapidamente ao redor da carne.",
-          "Junte o extrato de tomate, o molho inglês e a água, feche a panela e cozinhe por 35 minutos após pegar pressão.",
-          "Espere a pressão sair naturalmente, abra, fatie a carne e sirva com o molho encorpado formado."
+          "Doure a carne moída em etapas na frigideira quente com azeite para não acumular água.",
+          "Retire a carne, refogue a cebola e o alho picados e adicione o tomate pelado.",
+          "Volte a carne para a frigideira, tempere com sal e deixe o molho encorpar levemente.",
+          "Prepare a polenta instantânea em uma panela com água fervente e sal até crestar.",
+          "Sirva o ragu quente por cima da polenta cremosa."
         ],
-        "id": "maminha-na-press-o-com-molho-encorpado-7fcde8"
+        "id": "ragu-de-frigideira-com-carne-mo-da-e-pol-009734"
       },
       {
-        "nome": "Sobrecoxas Desossadas com Especiarias na Airfryer",
+        "nome": "Carne Moída com Molho de Cerveja Preta",
         "curso": "principal",
-        "tempo": "30 min",
-        "url": "https://panelinha.com.br/receita/frango-indiano-na-air-fryer-oven",
-        "porque": "Alternativa de frango altamente saborosa, temperada de forma rápida e assada sem óleo na Airfryer.",
+        "tempo": "35 min",
+        "url": "https://panelinha.com.br/receita/carne-moida-com-molho-de-cerveja",
+        "porque": "Eleva a carne vermelha do dia a dia com um molho encorpado espetacular e ótimo rendimento para marmita.",
         "tags": [
-          "frango",
-          "airfryer",
-          "rapido"
+          "carne_vermelha",
+          "rapido",
+          "forno"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "3 sobrecoxas desossadas de frango (~400g)",
-          "2 dentes de alho picados",
-          "1 colher (chá) de gengibre ralado",
-          "2 colheres (chá) de páprica doce",
-          "2 colheres (sopa) de iogurte natural",
-          "Sal e pimenta-do-reino a gosto"
+          "500g de patinho moído",
+          "1 lata de cerveja preta",
+          "1 pimentão vermelho em tiras",
+          "1 cebola e 2 dentes de alho",
+          "2 colheres (sopa) de extrato de tomate e azeite"
         ],
         "preparo": [
-          "Em uma tigela, misture o iogurte, o alho, o gengibre, a páprica, o sal e a pimenta.",
-          "Envolva bem as sobrecoxas desossadas nessa marinada rápida.",
-          "Disponibilize as peças na cesta da Airfryer preaquecida a 200°C.",
-          "Deixe assar por cerca de 20 a 25 minutos, virando na metade do tempo, até dourar bem por fora.",
-          "Retire, deixe descansar por 2 minutos e sirva em seguida."
+          "Refogue a cebola, o alho e o pimentão picado em uma panela com azeite até murchar.",
+          "Adicione a carne moída e mexa até perder o tom rosado.",
+          "Incorpore o extrato de tomate e despeje a cerveja preta.",
+          "Deixe cozinhar em fogo médio até o molho reduzir e engrossar bem.",
+          "Ajuste o sal e sirva quente acompanhado de legumes ou arroz."
         ],
-        "id": "sobrecoxas-desossadas-com-especiarias-na-68c4b4"
+        "id": "carne-mo-da-com-molho-de-cerveja-preta-616486"
       },
       {
-        "nome": "Salada Caprese com Mini Frutas e Folhas Verdes",
+        "nome": "Salada de Pepino com Molho de Iogurte e Hortelã",
         "curso": "entrada",
         "tempo": "10 min",
-        "url": "https://panelinha.com.br/receita/salada-caprese",
-        "porque": "Entrada extremamente rápida e fresca, sem fogão, que equilibra a refeição com vegetais e leve toque de queijo.",
+        "url": "https://panelinha.com.br/receita/salada-de-pepino-com-iogurte-e-hortela",
+        "porque": "Entrada leve, refrescante e muito rápida de montar para equilibrar a refeição rica em proteínas.",
         "tags": [
           "salada",
-          "vegetariano",
-          "rapido"
+          "rapido",
+          "vegetariano"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "200g de tomates-cereja cortados ao meio",
-          "150g de muçarela de búfala mini",
-          "Folhas de manjericão fresco a gosto",
-          "Azeite de oliva, sal e vinagre balsâmico a gosto"
+          "2 pepinos japoneses",
+          "1 pote (170g) de iogurte natural",
+          "Folhas de hortelã fresca a gosto",
+          "1 colher (sopa) de azeite e sal a gosto"
         ],
         "preparo": [
-          "Lave bem os tomates-cereja e seque as folhas de manjericão fresco.",
-          "Em uma travessa rasa, disponha os tomates cortados junto com as bolinhas de muçarela de búfala.",
-          "Espalhe as folhas de manjericão por cima dos ingredientes.",
-          "Tempere com sal a gosto, regue com azeite de oliva e finalize com gotas de vinagre balsâmico."
+          "Lave e rale os pepinos japoneses na parte grossa do ralador.",
+          "Pressione o pepino ralado para retirar o excesso de água.",
+          "Pique finamente as folhas de hortelã.",
+          "Misture o pepino, o iogurte natural e a hortelã em uma tigela.",
+          "Tempere com azeite e sal, misture delicadamente e sirva em seguida."
         ],
-        "id": "salada-caprese-com-mini-frutas-e-folhas--02d6cb"
+        "id": "salada-de-pepino-com-molho-de-iogurte-e--19120a"
       },
       {
-        "nome": "Creme de Abacate com Cacau e Banana",
+        "nome": "Mousse Rápida de Iogurte com Leite em Pó",
         "curso": "sobremesa",
-        "tempo": "10 min",
-        "url": "https://panelinha.com.br/receita/creme-de-abacate-com-cacau",
-        "porque": "Sobremesa rápida feita no liquidificador, cremosa, saciadora e sem uso de fogo ou forno.",
+        "tempo": "15 min",
+        "url": "https://panelinha.com.br/receita/mousse-rapido-de-iogurte",
+        "porque": "Sobremesa prática no estilo misturou e gelou, ideal para finalizar o jantar a dois com poucos ingredientes.",
         "tags": [
-          "vegetariano",
           "rapido",
-          "low_carb"
+          "vegetariano"
         ],
-        "rende_sobra": false,
+        "rende_sobra": true,
         "ingredientes": [
-          "1 abacate maduro pequeno",
-          "2 bananas congeladas em rodelas",
-          "2 colheres (sopa) de cacau em pó sem açúcar",
-          "1 colher (sopa) de mel ou adoçante natural",
-          "3 colheres (sopa) de leite ou água se necessário"
+          "1 pote de iogurte natural",
+          "1 xícara de leite em pó",
+          "1/2 lata de leite condensado",
+          "Gotas de limão (opcional)"
         ],
         "preparo": [
-          "Coloque a polpa do abacate e as rodelas de banana congelada no copo do liquidificador.",
-          "Adicione o cacau em pó e o mel para adoçar levemente.",
-          "Bata em velocidade média, pausando para empurrar os ingredientes, adicionando um pingo de leite se precisar ajudar a lâmina.",
-          "Bata até obter um creme homogêneo, aveludado e com textura de mousse.",
-          "Distribua em duas taxinhas e sirva gelado."
+          "Coloque o iogurte natural, o leite em pó e o leite condensado no liquidificador.",
+          "Bata por cerca de 2 minutos até obter uma mistura homogênea e cremosa.",
+          "Divida o creme em duas taças individuais.",
+          "Leve à geladeira por pelo menos 1 hora antes de servir."
         ],
-        "id": "creme-de-abacate-com-cacau-e-banana-6a7c8d"
+        "id": "mousse-r-pida-de-iogurte-com-leite-em-p-8297a3"
       }
     ]
   },

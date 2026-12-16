@@ -1,34 +1,5 @@
 [
   {
-    "id": "brigadeiro-de-panela-simples-63a6b5",
-    "titulo": "Brigadeiro de Panela Simples",
-    "tags": [
-      "rapido",
-      "sobremesa"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "alcatra-grelhada-com-legumes-salteados-57ec15",
-    "titulo": "Alcatra Grelhada com Legumes Salteados",
-    "tags": [
-      "carne_vermelha",
-      "grelhado",
-      "low_carb"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "pescada-branca-assada-com-batatas-e-pime-12b0b7",
-    "titulo": "Pescada Branca Assada com Batatas e Pimentões",
-    "tags": [
-      "peixe",
-      "forno",
-      "equilibrado"
-    ],
-    "data": "30/08/2026"
-  },
-  {
     "id": "torta-de-lim-o-r-pida-no-copinho-ab5cfd",
     "titulo": "Torta de Limão Rápida no Copinho",
     "tags": [
@@ -5058,5 +5029,33 @@
       "low_carb"
     ],
     "data": "15/12/2026"
+  },
+  {
+    "id": "ragu-de-frigideira-com-carne-mo-da-e-pol-009734",
+    "titulo": "Ragu de Frigideira com Carne Moída e Polenta",
+    "tags": [
+      "carne_vermelha",
+      "rapido"
+    ],
+    "data": "16/12/2026"
+  },
+  {
+    "id": "salada-de-pepino-com-molho-de-iogurte-e--19120a",
+    "titulo": "Salada de Pepino com Molho de Iogurte e Hortelã",
+    "tags": [
+      "salada",
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "16/12/2026"
+  },
+  {
+    "id": "mousse-r-pida-de-iogurte-com-leite-em-p-8297a3",
+    "titulo": "Mousse Rápida de Iogurte com Leite em Pó",
+    "tags": [
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "16/12/2026"
   }
 ]
