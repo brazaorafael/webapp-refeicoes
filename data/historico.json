@@ -1,34 +1,5 @@
 [
   {
-    "id": "mini-sandu-ches-naturais-de-frango-com-c-1eeabb",
-    "titulo": "Mini Sanduíches Naturais de Frango com Cenoura",
-    "tags": [
-      "rapido",
-      "salada",
-      "frango"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "gelatina-colorida-em-camadas-1c9662",
-    "titulo": "Gelatina Colorida em Camadas",
-    "tags": [
-      "rapido",
-      "sobremesa"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "churrasco-misto-na-grelha-carne-frango-l-ddd349",
-    "titulo": "Churrasco Misto na Grelha (Carne, Frango, Linguiça)",
-    "tags": [
-      "carne_vermelha",
-      "frango",
-      "grelhado"
-    ],
-    "data": "30/08/2026"
-  },
-  {
     "id": "p-o-de-alho-caseiro-assado-no-forno-3aff76",
     "titulo": "Pão de Alho Caseiro Assado no Forno",
     "tags": [
@@ -5058,5 +5029,34 @@
       "equilibrado"
     ],
     "data": "16/12/2026"
+  },
+  {
+    "id": "bruschetta-r-stica-de-tomate-e-alho-ao-f-063e8e",
+    "titulo": "Bruschetta rústica de tomate e alho ao forno",
+    "tags": [
+      "vegetariano",
+      "forno",
+      "rapido"
+    ],
+    "data": "17/12/2026"
+  },
+  {
+    "id": "fraldinha-assada-na-air-fryer-962d41",
+    "titulo": "Fraldinha assada na Air Fryer",
+    "tags": [
+      "carne_vermelha",
+      "airfryer",
+      "grelhado"
+    ],
+    "data": "17/12/2026"
+  },
+  {
+    "id": "creme-de-papaya-com-cassis-expresso-f30e04",
+    "titulo": "Creme de papaya com cassis expresso",
+    "tags": [
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "17/12/2026"
   }
 ]

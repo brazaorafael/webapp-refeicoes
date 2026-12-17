@@ -1,121 +1,118 @@
 {
-  "gerado_em": "16/12/2026",
+  "gerado_em": "17/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "16/12/2026",
-    "dia_semana": "quarta",
+    "data": "17/12/2026",
+    "dia_semana": "quinta",
     "pratos": [
       {
-        "nome": "Fraldinha Assada na Airfryer com Legumes",
+        "nome": "Bruschetta rústica de tomate e alho ao forno",
+        "curso": "entrada",
+        "tempo": "15 min",
+        "url": "https://www.tudogostoso.com.br",
+        "porque": "Entrada rápida e descomplicada feita no forno, usando ingredientes básicos da despensa.",
+        "tags": [
+          "vegetariano",
+          "forno",
+          "rapido"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "4 fatias de pão italiano ou francês",
+          "2 tomates maduros picados",
+          "1 dente de alho descascado",
+          "Azeite de oliva a gosto",
+          "Folhas de manjericão fresco e sal"
+        ],
+        "preparo": [
+          "Preaqueça o forno a 200°C.",
+          "Disseque as fatias de pão em uma assadeira e regue com um fio de azeite.",
+          "Leve ao forno por cerca de 5 minutos até dourarem levemente.",
+          "Esfregue o dente de alho cortado nas fatias de pão ainda quentes.",
+          "Cubra com os tomates picados temperados com sal, azeite e folhas de manjericão fresco."
+        ],
+        "id": "bruschetta-r-stica-de-tomate-e-alho-ao-f-063e8e"
+      },
+      {
+        "nome": "Carne de panela com batata e cenoura na pressão",
         "curso": "principal",
-        "tempo": "25 min",
-        "url": "https://www.panelinha.com.br/receita/fraldinha-assada-na-air-fryer",
-        "porque": "Carne vermelha suculenta feita de forma prática na Airfryer com excelente aproveitamento de sobras.",
+        "tempo": "45 min",
+        "url": "https://panelinha.com.br",
+        "porque": "Clássico reconfortante com carne vermelha macia, prático e que rende sobras perfeitas.",
+        "tags": [
+          "carne_vermelha",
+          "rapido",
+          "forno"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "800g de acém em cubos",
+          "2 batatas médias cortadas em pedaços",
+          "2 cenouras em rodelas grossas",
+          "1 cebola picada e 2 dentes de alho picados",
+          "2 colheres de sopa de extrato de tomate e água",
+          "Sal, pimenta-do-reino e azeite a gosto"
+        ],
+        "preparo": [
+          "Aqueça o azeite na panela de pressão e doure os cubos de acém de todos os lados.",
+          "Adicione a cebola e o alho, refogando até murcharem.",
+          "Acrescente o extrato de tomate, a água até cobrir a carne, o sal e a pimenta.",
+          "Tampe a panela e cozinhe por 25 minutos após pegar pressão.",
+          "Abra a panela, adicione as batatas e as cenouras, e cozinhe sem pressão por mais 15 minutos até os legumes ficarem macios."
+        ],
+        "id": "carne-de-panela-com-batata-e-cenoura-na--ca6ffd"
+      },
+      {
+        "nome": "Fraldinha assada na Air Fryer",
+        "curso": "principal",
+        "tempo": "30 min",
+        "url": "https://panelinha.com.br/home/cozinha-pratica",
+        "porque": "Garante carne vermelha suculenta e de alta qualidade sem sujeira no fogão e sem óleo.",
         "tags": [
           "carne_vermelha",
           "airfryer",
-          "rapido"
+          "grelhado"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "1 kg de peça de fraldinha",
-          "2 colheres (sopa) de azeite",
-          "Sal grosso a gosto",
-          "Pimenta-do-reino moída na hora a gosto"
+          "1 peça de fraldinha (cerca de 800g)",
+          "2 dentes de alho esmagados",
+          "1 colher de chá de cebola em pó",
+          "Azeite de oliva, sal grosso batido e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Preaqueça a Airfryer a 200 ºC por 5 minutos.",
-          "Tempere a peça de fraldinha com o azeite, o sal grosso e pimenta-do-reino de ambos os lados.",
-          "Coloque a carne no cesto da Airfryer com a capa de gordura virada para cima.",
-          "Programe para assar por 20 minutos, virando na metade do tempo se desejar o ponto uniforme.",
-          "Retire, deixe descansar por 5 minutos antes de fatiar contra as fibras e servir."
+          "Tempere a peça de fraldinha com o alho, a cebola em pó, a pimenta-do-reino e um fio de azeite.",
+          "Espalhe o sal grosso batido por toda a superfície da carne.",
+          "Preaqueça a Air Fryer a 200°C por 5 minutos.",
+          "Coloque a fraldinha na cesta e asse por cerca de 20 a 25 minutos, virando na metade do tempo.",
+          "Retire, deixe descansar por 5 minutos antes de fatiar para preservar os sucos."
         ],
-        "id": "fraldinha-assada-na-airfryer-com-legumes-c67258"
+        "id": "fraldinha-assada-na-air-fryer-962d41"
       },
       {
-        "nome": "Papilote de Frango com Tomates e Legumes no Forno",
-        "curso": "principal",
-        "tempo": "30 min",
-        "url": "https://www.panelinha.com.br/receita/papilote-de-frango",
-        "porque": "Garante uma proteína leve e extremamente úmida assada no forno sem nenhuma fritura e com zero sujeira.",
-        "tags": [
-          "frango",
-          "forno",
-          "equilibrado"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "4 filés de peito de frango",
-          "2 cebolas cortadas em cubos",
-          "16 tomates sweet grape",
-          "1/2 xícara (chá) de vinho branco",
-          "2 colheres (chá) de páprica doce",
-          "1/4 de xícara (chá) de azeite",
-          "Sal e pimenta-do-reino a gosto"
-        ],
-        "preparo": [
-          "Preaqueça o forno a 200 ºC e corte 4 folhas grandes de papel-alumínio.",
-          "Tempere os filés de frango com a páprica, sal e pimenta-do-reino, esfregando bem.",
-          "No centro de cada folha de alumínio, disponha um filé de frango, cebola, tomates, um fio de azeite e o vinho branco.",
-          "Feche bem as pontas do papel-alumínio formando trouxinhas vedadas para reter o vapor.",
-          "Leve ao forno por 20 minutos, abra com cuidado e sirva com o molho formado."
-        ],
-        "id": "papilote-de-frango-com-tomates-e-legumes-696313"
-      },
-      {
-        "nome": "Bruschettas Rápidas de Tomate e Manjericão",
-        "curso": "entrada",
-        "tempo": "15 min",
-        "url": "https://www.panelinha.com.br/receita/bruschetta-de-tomate-e-mancericao",
-        "porque": "Entrada clássica, super rápida de forno e com ingredientes frescos que abrem o apetite com leveza.",
-        "tags": [
-          "vegetariano",
-          "forno",
-          "rapido"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "4 fatias de pão italiano",
-          "2 tomates maduros picados",
-          "1 dente de alho cortado ao meio",
-          "Folhas de manjericão fresco a gosto",
-          "2 colheres (sopa) de azeite",
-          "Sal a gosto"
-        ],
-        "preparo": [
-          "Preaqueça o forno em temperatura média.",
-          "Disponha as fatias de pão numa assadeira e leve ao forno por 5 minutos para dourarem levemente.",
-          "Esfregue o dente de alho cortado sobre a superfície das fatias de pão ainda quentes.",
-          "Misture os tomates picados com o azeite, o sal e as folhas de manjericão rasgadas.",
-          "Distribua a mistura de tomates sobre as fatias de pão e sirva imediatamente."
-        ],
-        "id": "bruschettas-r-pidas-de-tomate-e-manjeric-227b45"
-      },
-      {
-        "nome": "Sobremesa Rápida de Frutas Vermelhas com Iogurte e Mel",
+        "nome": "Creme de papaya com cassis expresso",
         "curso": "sobremesa",
         "tempo": "10 min",
-        "url": "https://www.tudogostoso.com.br/receita/190886-sobremesa-fit-de-frutas-vermelhas-com-iogurte.html",
-        "porque": "Uma opção leve, refrescante e sem excessos de açúcar para finalizar o jantar perfeitamente.",
+        "url": "https://receitas.globo.com/ana-maria-braga/",
+        "porque": "Sobremesa clássica brasileira extremamente rápida, sem fogão e muito fácil de preparar.",
         "tags": [
-          "vegetariano",
           "rapido",
-          "equilibrado"
+          "vegetariano"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 xícara (chá) de frutas vermelhas frescas ou congeladas",
-          "1 pote (170g) de iogurte natural desnatado ou grego",
-          "1 colher (sopa) de mel",
-          "Folhas de hortelã para decorar"
+          "1 metade de mamão papaia maduro sem sementes",
+          "3 bolas grandes de sorvete de creme",
+          "2 colheres de sopa de licor de cassis"
         ],
         "preparo": [
-          "Em taças individuais, distribua metade do iogurte natural no fundo.",
-          "Acrescente uma camada com metade das frutas vermelhas.",
-          "Adicione o restante do iogurte e finalize cobrindo com o restante das frutas por cima.",
-          "Regue com um fio de mel e decore com folhinhas de hortelã antes de servir."
+          "Retire a polpa do mamão papaia e coloque no copo do liquidificador.",
+          "Adicione as bolas de sorvete de creme junto com o mamão.",
+          "Bata em velocidade média até obter um creme homogêneo e fofo.",
+          "Distribua o creme em taças individuais.",
+          "Despeje o licor de cassis por cima no momento de servir."
         ],
-        "id": "sobremesa-r-pida-de-frutas-vermelhas-com-0f1906"
+        "id": "creme-de-papaya-com-cassis-expresso-f30e04"
       }
     ]
   },
