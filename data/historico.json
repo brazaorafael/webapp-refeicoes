@@ -1,24 +1,5 @@
 [
   {
-    "id": "p-o-de-alho-caseiro-assado-no-forno-3aff76",
-    "titulo": "Pão de Alho Caseiro Assado no Forno",
-    "tags": [
-      "rapido",
-      "forno",
-      "vegetariano"
-    ],
-    "data": "30/08/2026"
-  },
-  {
-    "id": "bolo-de-cenoura-com-cobertura-de-chocola-591fc2",
-    "titulo": "Bolo de Cenoura com Cobertura de Chocolate Simples",
-    "tags": [
-      "sobremesa",
-      "forno"
-    ],
-    "data": "30/08/2026"
-  },
-  {
     "id": "estrogonofe-de-carne-f31d88",
     "titulo": "Estrogonofe de Carne",
     "tags": [
@@ -5058,5 +5039,27 @@
       "vegetariano"
     ],
     "data": "17/12/2026"
+  },
+  {
+    "id": "bife-de-patinho-grelhado-com-legumes-ass-256617",
+    "titulo": "Bife de Patinho Grelhado com Legumes Assados na Airfryer",
+    "tags": [
+      "carne_vermelha",
+      "grelhado",
+      "airfryer",
+      "rapido",
+      "low_carb"
+    ],
+    "data": "18/12/2026"
+  },
+  {
+    "id": "sobremesa-r-pida-de-iogurte-com-frutas-v-9c650a",
+    "titulo": "Sobremesa Rápida de Iogurte com Frutas Vermelhas e Mel",
+    "tags": [
+      "vegetariano",
+      "rapido",
+      "baixo_acucar"
+    ],
+    "data": "18/12/2026"
   }
 ]

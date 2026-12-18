@@ -1,118 +1,120 @@
 {
-  "gerado_em": "17/12/2026",
+  "gerado_em": "18/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "17/12/2026",
-    "dia_semana": "quinta",
+    "data": "18/12/2026",
+    "dia_semana": "sexta",
     "pratos": [
       {
-        "nome": "Bruschetta rústica de tomate e alho ao forno",
+        "nome": "Bife de Patinho Grelhado com Legumes Assados na Airfryer",
+        "curso": "principal",
+        "tempo": "30 min",
+        "url": "https://panelinha.com.br",
+        "porque": "Focado em carne vermelha magra e alta proteína, com legumes práticos feitos na Airfryer sem óleo e ótimas sobras para o almoço.",
+        "tags": [
+          "carne_vermelha",
+          "grelhado",
+          "airfryer",
+          "rapido",
+          "low_carb"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "4 bifes de patinho (~150g cada)",
+          "1 abobrinha italiana cortada em cubos grandes",
+          "2 cenouras cortadas em rodelas grossas",
+          "2 colheres de sopa de azeite",
+          "Alecrim fresco, sal e pimenta-do-reino a gosto"
+        ],
+        "preparo": [
+          "Pré-aqueça a Airfryer a 200°C por 5 minutos.",
+          "Misture a abobrinha e a cenoura com metade do azeite, sal e o alecrim, e leve para assar na Airfryer por cerca de 15 minutos.",
+          "Enquanto os legumes assam, tempere os bifes de patinho com sal e pimenta-do-reino.",
+          "Aqueça bem uma frigideira grelhadora com o restante do azeite e grelhe os bifes por 3 minutos de cada lado para o ponto desejado.",
+          "Sirva imediatamente os bifes acompanhados dos legumes assados."
+        ],
+        "id": "bife-de-patinho-grelhado-com-legumes-ass-256617"
+      },
+      {
+        "nome": "Ragu de Frigideira com Carne Moída e Polenta",
+        "curso": "principal",
+        "tempo": "25 min",
+        "url": "https://panelinha.com.br",
+        "porque": "Prato rápido à base de carne vermelha, muito saboroso e com excelente rendimento para reaproveitar no dia seguinte.",
+        "tags": [
+          "carne_vermelha",
+          "rapido"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "500g de patinho moído",
+          "1 cebola picada",
+          "2 dentes de alho picados",
+          "1 lata de tomates pelados ou molho de tomate caseiro",
+          "1 xícara de fubá pré-cozido para a polenta",
+          "Azeite, sal, pimenta síria e cheiro-verde a gosto"
+        ],
+        "preparo": [
+          "Aqueça um fio de azeite em uma frigideira grande e doure a carne moída em montinhos para criar crostinha sem soltar muita água.",
+          "Acrescente a cebola e o alho, refogando até murchar e misturando bem com a carne.",
+          "Adicione os tomates pelados amassados, tempere com sal, pimenta síria e deixe apurar em fogo baixo por 10 minutos.",
+          "Em paralelo, prepare a polenta cremosa seguindo as instruções da embalagem do fubá com água ou caldo.",
+          "Sirva o ragu de carne bem quente sobre uma porção generosa de polenta."
+        ],
+        "id": "ragu-de-frigideira-com-carne-mo-da-e-pol-009734"
+      },
+      {
+        "nome": "Salada Rápida de Grão-de-Bico",
         "curso": "entrada",
-        "tempo": "15 min",
-        "url": "https://www.tudogostoso.com.br",
-        "porque": "Entrada rápida e descomplicada feita no forno, usando ingredientes básicos da despensa.",
+        "tempo": "10 min",
+        "url": "https://panelinha.com.br",
+        "porque": "Utiliza grão-de-bico em conserva para garantir uma entrada fresca, rica em fibras e pronta em minutos.",
         "tags": [
           "vegetariano",
-          "forno",
+          "salada",
           "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "4 fatias de pão italiano ou francês",
-          "2 tomates maduros picados",
-          "1 dente de alho descascado",
-          "Azeite de oliva a gosto",
-          "Folhas de manjericão fresco e sal"
+          "1 lata de grão-de-bico cozido",
+          "1 tomate maduro picado em cubos",
+          "Suco de 1/2 limão",
+          "2 colheres de sopa de azeite",
+          "Folhas de manjericão fresco, sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Preaqueça o forno a 200°C.",
-          "Disseque as fatias de pão em uma assadeira e regue com um fio de azeite.",
-          "Leve ao forno por cerca de 5 minutos até dourarem levemente.",
-          "Esfregue o dente de alho cortado nas fatias de pão ainda quentes.",
-          "Cubra com os tomates picados temperados com sal, azeite e folhas de manjericão fresco."
+          "Lave o grão-de-bico em conserva sob água corrente e escorra bem.",
+          "Em uma tigela, coloque o grão-de-bico escorrido e junte o tomate picado.",
+          "Tempere com o azeite, o suco de limão, sal e pimenta-do-reino a gosto.",
+          "Misture delicadamente e finalize com as folhas de manjericão fresco rasgadas antes de servir."
         ],
-        "id": "bruschetta-r-stica-de-tomate-e-alho-ao-f-063e8e"
+        "id": "salada-r-pida-de-gr-o-de-bico-f4bc9a"
       },
       {
-        "nome": "Carne de panela com batata e cenoura na pressão",
-        "curso": "principal",
-        "tempo": "45 min",
-        "url": "https://panelinha.com.br",
-        "porque": "Clássico reconfortante com carne vermelha macia, prático e que rende sobras perfeitas.",
-        "tags": [
-          "carne_vermelha",
-          "rapido",
-          "forno"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "800g de acém em cubos",
-          "2 batatas médias cortadas em pedaços",
-          "2 cenouras em rodelas grossas",
-          "1 cebola picada e 2 dentes de alho picados",
-          "2 colheres de sopa de extrato de tomate e água",
-          "Sal, pimenta-do-reino e azeite a gosto"
-        ],
-        "preparo": [
-          "Aqueça o azeite na panela de pressão e doure os cubos de acém de todos os lados.",
-          "Adicione a cebola e o alho, refogando até murcharem.",
-          "Acrescente o extrato de tomate, a água até cobrir a carne, o sal e a pimenta.",
-          "Tampe a panela e cozinhe por 25 minutos após pegar pressão.",
-          "Abra a panela, adicione as batatas e as cenouras, e cozinhe sem pressão por mais 15 minutos até os legumes ficarem macios."
-        ],
-        "id": "carne-de-panela-com-batata-e-cenoura-na--ca6ffd"
-      },
-      {
-        "nome": "Fraldinha assada na Air Fryer",
-        "curso": "principal",
-        "tempo": "30 min",
-        "url": "https://panelinha.com.br/home/cozinha-pratica",
-        "porque": "Garante carne vermelha suculenta e de alta qualidade sem sujeira no fogão e sem óleo.",
-        "tags": [
-          "carne_vermelha",
-          "airfryer",
-          "grelhado"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "1 peça de fraldinha (cerca de 800g)",
-          "2 dentes de alho esmagados",
-          "1 colher de chá de cebola em pó",
-          "Azeite de oliva, sal grosso batido e pimenta-do-reino a gosto"
-        ],
-        "preparo": [
-          "Tempere a peça de fraldinha com o alho, a cebola em pó, a pimenta-do-reino e um fio de azeite.",
-          "Espalhe o sal grosso batido por toda a superfície da carne.",
-          "Preaqueça a Air Fryer a 200°C por 5 minutos.",
-          "Coloque a fraldinha na cesta e asse por cerca de 20 a 25 minutos, virando na metade do tempo.",
-          "Retire, deixe descansar por 5 minutos antes de fatiar para preservar os sucos."
-        ],
-        "id": "fraldinha-assada-na-air-fryer-962d41"
-      },
-      {
-        "nome": "Creme de papaya com cassis expresso",
+        "nome": "Sobremesa Rápida de Iogurte com Frutas Vermelhas e Mel",
         "curso": "sobremesa",
-        "tempo": "10 min",
-        "url": "https://receitas.globo.com/ana-maria-braga/",
-        "porque": "Sobremesa clássica brasileira extremamente rápida, sem fogão e muito fácil de preparar.",
+        "tempo": "5 min",
+        "url": "https://panelinha.com.br",
+        "porque": "Opção leve, sem fogão, que combina a proteína do iogurte com frutas e um toque de mel para finalizar o jantar de forma equilibrada.",
         "tags": [
+          "vegetariano",
           "rapido",
-          "vegetariano"
+          "baixo_acucar"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 metade de mamão papaia maduro sem sementes",
-          "3 bolas grandes de sorvete de creme",
-          "2 colheres de sopa de licor de cassis"
+          "1 pote de iogurte natural integral",
+          "1/2 xícara de frutas vermelhas (frescas ou descongeladas)",
+          "1 colher de sopa de mel",
+          "1 colher de sopa de castanhas picadas para dar crocância"
         ],
         "preparo": [
-          "Retire a polpa do mamão papaia e coloque no copo do liquidificador.",
-          "Adicione as bolas de sorvete de creme junto com o mamão.",
-          "Bata em velocidade média até obter um creme homogêneo e fofo.",
-          "Distribua o creme em taças individuais.",
-          "Despeje o licor de cassis por cima no momento de servir."
+          "Distribua o iogurte natural em taças individuais.",
+          "Disponha as frutas vermelhas por cima ou ao lado do iogurte.",
+          "Regue com o mel na quantidade desejada.",
+          "Finalize salpicando as castanhas picadas e sirva em seguida."
         ],
-        "id": "creme-de-papaya-com-cassis-expresso-f30e04"
+        "id": "sobremesa-r-pida-de-iogurte-com-frutas-v-9c650a"
       }
     ]
   },
