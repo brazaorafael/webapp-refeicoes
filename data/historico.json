@@ -1,35 +1,5 @@
 [
   {
-    "id": "estrogonofe-de-carne-f31d88",
-    "titulo": "Estrogonofe de Carne",
-    "tags": [
-      "carne_vermelha",
-      "rapido",
-      "refogado"
-    ],
-    "data": "31/08/2026"
-  },
-  {
-    "id": "bife-grelhado-com-vinagrete-0cfa78",
-    "titulo": "Bife Grelhado com Vinagrete",
-    "tags": [
-      "carne_vermelha",
-      "grelhado",
-      "rapido"
-    ],
-    "data": "31/08/2026"
-  },
-  {
-    "id": "gr-o-de-bico-assado-com-especiarias-0189ee",
-    "titulo": "Grão-de-bico Assado com Especiarias",
-    "tags": [
-      "vegetariano",
-      "forno",
-      "rapido"
-    ],
-    "data": "31/08/2026"
-  },
-  {
     "id": "alm-ndegas-assadas-ao-molho-de-tomate-a557f0",
     "titulo": "Almôndegas Assadas ao Molho de Tomate",
     "tags": [
@@ -5061,5 +5031,34 @@
       "baixo_acucar"
     ],
     "data": "18/12/2026"
+  },
+  {
+    "id": "frango-crocante-na-airfryer-com-mel-e-es-6004ff",
+    "titulo": "Frango Crocante na Airfryer com Mel e Especiarias",
+    "tags": [
+      "frango",
+      "airfryer",
+      "rapido"
+    ],
+    "data": "19/12/2026"
+  },
+  {
+    "id": "bruschettas-de-tomate-fresco-e-manjeric--e2d574",
+    "titulo": "Bruschettas de Tomate Fresco e Manjericão",
+    "tags": [
+      "vegetariano",
+      "forno",
+      "rapido"
+    ],
+    "data": "19/12/2026"
+  },
+  {
+    "id": "creme-de-papaya-com-cassis-expresso-03ca62",
+    "titulo": "Creme de Papaya com Cassis Expresso",
+    "tags": [
+      "vegetariano",
+      "rapido"
+    ],
+    "data": "19/12/2026"
   }
 ]
