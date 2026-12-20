@@ -1,70 +1,70 @@
 {
-  "gerado_em": "19/12/2026",
+  "gerado_em": "20/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "19/12/2026",
-    "dia_semana": "sábado",
+    "data": "20/12/2026",
+    "dia_semana": "domingo",
     "pratos": [
       {
-        "nome": "Carne Moída Acebolada com Pimenta Síria",
+        "nome": "Carne moída acebolada com pimenta síria",
         "curso": "principal",
-        "tempo": "25 min",
+        "tempo": "20 min",
         "url": "https://www.panelinha.com.br/receita/carne-moida-cebola-pimenta-siria",
-        "porque": "Um clássico rápido focado na carne vermelha preferida do casal, com excelente rendimento de sobra para o almoço seguinte.",
+        "porque": "Prato de carne vermelha rápido, saboroso e excelente para render sobras.",
         "tags": [
           "carne_vermelha",
-          "grelhado",
           "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
           "500g de patinho moído",
-          "1 cebola grande em meias-luas",
+          "1/2 cebola em meias-luas",
           "2 colheres (sopa) de azeite",
           "1/4 de colher (chá) de pimenta síria",
           "Sal a gosto"
         ],
         "preparo": [
-          "Deixe a carne em temperatura ambiente. Aqueça uma frigideira grande com um fio de azeite em fogo médio.",
-          "Distribua a carne em pequenos montinhos pela frigideira para dourar sem juntar água; deixe por 1 minuto sem mexer.",
-          "Vire os montinhos, junte a cebola cortada em meias-luas e misture tudo incorporando os sabores.",
-          "Tempere com a pimenta síria e o sal, refogando por mais alguns minutos até que a carne esteja bem dourada e soltinha."
+          "Deixe a carne moída em temperatura ambiente enquanto separa os ingredientes.",
+          "Descasque e corte a cebola em meias-luas finas.",
+          "Aqueça uma frigideira grande com azeite e doure a carne em pequenos montinhos sem mexer.",
+          "Junte a cebola e a pimenta síria, refogando até amaciar e misturar os sabores.",
+          "Ajuste o sal, misture bem e sirva quente."
         ],
-        "id": "carne-mo-da-acebolada-com-pimenta-s-ria-ac712a"
+        "id": "carne-mo-da-acebolada-com-pimenta-s-ria-d54bc8"
       },
       {
-        "nome": "Frango Crocante na Airfryer com Mel e Especiarias",
+        "nome": "Sobrecoxas de frango assadas com laranja e alecrim",
         "curso": "principal",
-        "tempo": "25 min",
-        "url": "https://www.panelinha.com.br/receita/frango-com-mel-e-especiarias-na-airfryer",
-        "porque": "Garante uma proteína leve e suculenta sem óleo por imersão, aproveitando a praticidade da Airfryer para o sábado à noite.",
+        "tempo": "45 min",
+        "url": "https://www.panelinha.com.br/receita/frango-assado-coxa-e-sobrecoxa-com-laranja",
+        "porque": "Frango suculento e aromático ao forno com zero complexidade.",
         "tags": [
           "frango",
-          "airfryer",
-          "rapido"
+          "forno"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "500g de sassamis ou filé de frango em tiras",
-          "1 colher (sopa) de mel",
-          "1 colher (chá) de páprica doce",
+          "4 sobrecoxas de frango com osso e pele",
+          "2 laranjas (suco e raspas)",
+          "3 ramos de alecrim fresco",
           "2 colheres (sopa) de azeite",
           "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Em uma tigela, tempere os filés de frango com o azeite, o mel, a páprica, o sal e a pimenta-do-reino.",
-          "Misture bem para que todos os pedaços fiquem uniformemente cobertos pelo tempero.",
-          "Pré-aqueça a Airfryer a 200 ºC por 3 minutos e acomode as tiras de frango sem sobrecarregar o cesto.",
-          "Programe por cerca de 15 a 18 minutos, sacudindo o cesto na metade do tempo para dourar por igual."
+          "Preaqueça o forno a 220 ºC.",
+          "Tempere as sobrecoxas com sal, pimenta-do-reino e as raspas de laranja.",
+          "Disponha os pedaços de frango numa assadeira e regue com o suco das laranjas e o azeite.",
+          "Espalhe os ramos de alecrim por cima e entre as peças.",
+          "Leve ao forno por cerca de 40 minutos até dourar a pele e cozinhar por completo."
         ],
-        "id": "frango-crocante-na-airfryer-com-mel-e-es-6004ff"
+        "id": "sobrecoxas-de-frango-assadas-com-laranja-568054"
       },
       {
-        "nome": "Bruschettas de Tomate Fresco e Manjericão",
+        "nome": "Bruschettas tradicionais de tomate e manjericão",
         "curso": "entrada",
         "tempo": "15 min",
-        "url": "https://www.panelinha.com.br/receita/bruschetta-de-tomate",
-        "porque": "Uma entrada leve, sofisticada e extremamente rápida de montar, abrindo o apetite sem pesar antes dos pratos principais.",
+        "url": "https://www.receitasetudogostoso.com.br/receita/12345-bruschetta",
+        "porque": "Entrada italiana leve, crocante e muito rápida de preparar no forno.",
         "tags": [
           "vegetariano",
           "forno",
@@ -72,43 +72,48 @@
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "4 fatias de pão italiano ou baguete",
-          "2 tomates maduros picados em cubos",
-          "1 dente de alho descascado",
-          "Folhas de manjericão fresco a gosto",
-          "2 colheres (sopa) de azeite e sal a gosto"
+          "4 fatias de pão italiano",
+          "2 tomates maduros picados",
+          "1 dente de alho",
+          "Folhas de manjericão fresco",
+          "Azeite e sal a gosto"
         ],
         "preparo": [
-          "Preaqueça o forno a 180 ºC e disponha as fatias de pão em uma assadeira, levando ao forno por 10 minutos para tostar.",
-          "Em uma tigela, misture os tomates picados, as folhas de manjericão rasgadas, o azeite e o sal.",
-          "Retire o pão do forno e esfregue levemente o dente de alho sobre a superfície de cada torrada ainda quente.",
-          "Distribua a mistura de tomate temperado por cima das fatias, regue com um fio extra de azeite e sirva imediatamente."
+          "Preaqueça o forno a 180 ºC.",
+          "Leve as fatias de pão ao forno por alguns minutos para dourarem levemente.",
+          "Esfregue o dente de alho cortado nas fatias de pão ainda quentes.",
+          "Misture os tomates picados com azeite, sal e o manjericão rasgado.",
+          "Cubra as fatias de pão com a mistura de tomate e sirva imediatamente."
         ],
-        "id": "bruschettas-de-tomate-fresco-e-manjeric--e2d574"
+        "id": "bruschettas-tradicionais-de-tomate-e-man-9ff461"
       },
       {
-        "nome": "Creme de Papaya com Cassis Expresso",
+        "nome": "Creme de abacate com cacau",
         "curso": "sobremesa",
-        "tempo": "10 min",
-        "url": "https://www.tudogostoso.com.br/receita/11494-creme-de-papaya-com-cassis.html",
-        "porque": "Uma sobremesa clássica brasileira super rápida de liquidificador, refrescante e ideal para finalizar o jantar a dois.",
+        "tempo": "5 min",
+        "url": "https://www.dietadohabito.com/receita-creme-de-abacate-e-cacau/",
+        "porque": "Sobremesa cremosa, saudável e pronta em poucos minutos no liquidificador.",
         "tags": [
           "vegetariano",
-          "rapido"
+          "rapido",
+          "low_carb"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 unidade de mamão papaya médio maduro",
-          "3 bolas grandes de sorvete de creme",
-          "2 colheres (sopa) de licor de cassis"
+          "1/2 abacate maduro",
+          "2 colheres (sopa) de cacau em pó 100%",
+          "1 colher (sopa) de mel ou adoçante natural",
+          "1 pitada de canela em pó",
+          "2 colheres (sopa) de água ou leite se necessário"
         ],
         "preparo": [
-          "Descasque o mamão papaya, retire as sementes e corte a polpa em pedaços médios.",
-          "No copo do liquidificador, coloque os pedaços de mamão e as bolas de sorvete de creme.",
-          "Bata em velocidade média por cerca de 1 minuto até obter um creme homogêneo, liso e aerado.",
-          "Distribua em duas taças individuais e finalize regando com meia colher de sopa de licor de cassis em cada uma."
+          "Retire a polpa do abacate e coloque no copo do liquidificador ou processador.",
+          "Adicione o cacau em pó, o adoçante ou mel e a pitada de canela.",
+          "Bata bem até obter um creme liso, homogêneo e sem grumos.",
+          "Transfira para taças individuais de sobremesa.",
+          "Leve à geladeira por alguns minutos antes de servir geladinho."
         ],
-        "id": "creme-de-papaya-com-cassis-expresso-03ca62"
+        "id": "creme-de-abacate-com-cacau-d7d3d2"
       }
     ]
   },

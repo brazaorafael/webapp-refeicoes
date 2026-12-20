@@ -1,35 +1,5 @@
 [
   {
-    "id": "alm-ndegas-assadas-ao-molho-de-tomate-a557f0",
-    "titulo": "Almôndegas Assadas ao Molho de Tomate",
-    "tags": [
-      "carne_vermelha",
-      "forno",
-      "equilibrado"
-    ],
-    "data": "01/09/2026"
-  },
-  {
-    "id": "bife-parmegiana-assado-sem-fritura-094f79",
-    "titulo": "Bife à Parmegiana Assado (sem fritura)",
-    "tags": [
-      "carne_vermelha",
-      "forno",
-      "rapido"
-    ],
-    "data": "01/09/2026"
-  },
-  {
-    "id": "frango-assado-com-batatas-e-ervas-056666",
-    "titulo": "Frango Assado com Batatas e Ervas",
-    "tags": [
-      "frango",
-      "forno",
-      "equilibrado"
-    ],
-    "data": "01/09/2026"
-  },
-  {
     "id": "pat-de-atum-com-maionese-caseira-e-horte-cdb7d9",
     "titulo": "Patê de Atum com Maionese Caseira e Hortelã",
     "tags": [
@@ -5060,5 +5030,34 @@
       "rapido"
     ],
     "data": "19/12/2026"
+  },
+  {
+    "id": "sobrecoxas-de-frango-assadas-com-laranja-568054",
+    "titulo": "Sobrecoxas de frango assadas com laranja e alecrim",
+    "tags": [
+      "frango",
+      "forno"
+    ],
+    "data": "20/12/2026"
+  },
+  {
+    "id": "bruschettas-tradicionais-de-tomate-e-man-9ff461",
+    "titulo": "Bruschettas tradicionais de tomate e manjericão",
+    "tags": [
+      "vegetariano",
+      "forno",
+      "rapido"
+    ],
+    "data": "20/12/2026"
+  },
+  {
+    "id": "creme-de-abacate-com-cacau-d7d3d2",
+    "titulo": "Creme de abacate com cacau",
+    "tags": [
+      "vegetariano",
+      "rapido",
+      "low_carb"
+    ],
+    "data": "20/12/2026"
   }
 ]
