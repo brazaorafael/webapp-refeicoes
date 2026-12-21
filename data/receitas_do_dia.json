@@ -1,119 +1,147 @@
 {
-  "gerado_em": "20/12/2026",
+  "gerado_em": "21/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "20/12/2026",
-    "dia_semana": "domingo",
+    "data": "21/12/2026",
+    "dia_semana": "segunda",
     "pratos": [
       {
-        "nome": "Carne moída acebolada com pimenta síria",
+        "nome": "Fraldinha assada na Air Fryer",
         "curso": "principal",
-        "tempo": "20 min",
-        "url": "https://www.panelinha.com.br/receita/carne-moida-cebola-pimenta-siria",
-        "porque": "Prato de carne vermelha rápido, saboroso e excelente para render sobras.",
+        "tempo": "25 min",
+        "url": "https://panelinha.com.br/receita/fraldinha-assada-na-air-fryer",
+        "porque": "Atende perfeitamente à preferência do casal por carne vermelha com preparo rápido na Air Fryer e excelente sobra para o dia seguinte.",
         "tags": [
           "carne_vermelha",
+          "airfryer",
           "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "500g de patinho moído",
-          "1/2 cebola em meias-luas",
-          "2 colheres (sopa) de azeite",
-          "1/4 de colher (chá) de pimenta síria",
-          "Sal a gosto"
+          "1 peça de fraldinha (~800g)",
+          "1 colher (sopa) de sal grosso",
+          "1 colher (sopa) de azeite",
+          "Pimenta-do-reino moída na hora a gosto"
         ],
         "preparo": [
-          "Deixe a carne moída em temperatura ambiente enquanto separa os ingredientes.",
-          "Descasque e corte a cebola em meias-luas finas.",
-          "Aqueça uma frigideira grande com azeite e doure a carne em pequenos montinhos sem mexer.",
-          "Junte a cebola e a pimenta síria, refogando até amaciar e misturar os sabores.",
-          "Ajuste o sal, misture bem e sirva quente."
+          "Seque bem a peça de fraldinha com papel-toalha para garantir que o tempero grude.",
+          "Tempere a carne de todos os lados com o azeite, a pimenta-do-reino e o sal grosso.",
+          "Preaqueça a Air Fryer a 200 ºC por cerca de 5 minutos.",
+          "Coloque a fraldinha no cesto e programe para assar por 20 minutos para o ponto ideal.",
+          "Retire a carne, deixe descansar por 5 minutos antes de fatiar contra as fibras para servir."
         ],
-        "id": "carne-mo-da-acebolada-com-pimenta-s-ria-d54bc8"
+        "id": "fraldinha-assada-na-air-fryer-962d41"
       },
       {
-        "nome": "Sobrecoxas de frango assadas com laranja e alecrim",
+        "nome": "Hambúrguer com brócolis na Air Fryer",
         "curso": "principal",
-        "tempo": "45 min",
-        "url": "https://www.panelinha.com.br/receita/frango-assado-coxa-e-sobrecoxa-com-laranja",
-        "porque": "Frango suculento e aromático ao forno com zero complexidade.",
+        "tempo": "20 min",
+        "url": "https://panelinha.com.br/receita/hamburguer-com-brocolis-na-air-fryer",
+        "porque": "Prático, sem fumaça na cozinha e une carne vermelha suculenta com brócolis equilibrado em minutos.",
         "tags": [
-          "frango",
-          "forno"
+          "carne_vermelha",
+          "airfryer",
+          "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "4 sobrecoxas de frango com osso e pele",
-          "2 laranjas (suco e raspas)",
-          "3 ramos de alecrim fresco",
-          "2 colheres (sopa) de azeite",
+          "360g de carne moída (acém ou fraldinha)",
+          "1 xícara de floretes de brócolis",
+          "1 colher (chá) de azeite",
           "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Preaqueça o forno a 220 ºC.",
-          "Tempere as sobrecoxas com sal, pimenta-do-reino e as raspas de laranja.",
-          "Disponha os pedaços de frango numa assadeira e regue com o suco das laranjas e o azeite.",
-          "Espalhe os ramos de alecrim por cima e entre as peças.",
-          "Leve ao forno por cerca de 40 minutos até dourar a pele e cozinhar por completo."
+          "Modele a carne moída em discos altos e firmes, fazendo uma leve marca no centro de cada um.",
+          "Lave e seque bem os floretes de brócolis, envolvendo-os com o azeite, sal e pimenta.",
+          "Coloque os hambúrgueres e o brócolis no cesto da Air Fryer pré-aquecida a 200 ºC.",
+          "Programe por cerca de 10 a 12 minutos, abrindo na metade do tempo para virar o hambúrguer.",
+          "Retire quando a carne estiver dourada por fora e suculenta por dentro."
         ],
-        "id": "sobrecoxas-de-frango-assadas-com-laranja-568054"
+        "id": "hamb-rguer-com-br-colis-na-air-fryer-a1fca4"
       },
       {
-        "nome": "Bruschettas tradicionais de tomate e manjericão",
-        "curso": "entrada",
-        "tempo": "15 min",
-        "url": "https://www.receitasetudogostoso.com.br/receita/12345-bruschetta",
-        "porque": "Entrada italiana leve, crocante e muito rápida de preparar no forno.",
+        "nome": "Frango Xadrez rápido",
+        "curso": "principal",
+        "tempo": "25 min",
+        "url": "https://panelinha.com.br/receita/frango-xadrez",
+        "porque": "Refogado ágil de frigideira que traz frango magro combinado com legumes frescos e excelente rendimento.",
         "tags": [
+          "frango",
+          "rapido",
+          "equilibrado"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "400g de peito de frango em cubos",
+          "1 pimentão vermelho em cubos",
+          "1 cebola pequena picada",
+          "3 colheres (sopa) de molho shoyu",
+          "1 colher (sopa) de óleo"
+        ],
+        "preparo": [
+          "Tempere os cubos de frango com uma pitada de sal e pimenta-do-reino.",
+          "Aqueça uma frigideira grande ou wok com o óleo em fogo alto.",
+          "Refogue a cebola e o pimentão por 2 minutos até ficarem levemente macios.",
+          "Acrescente os cubos de frango e cozinhe por mais 5 minutos mexendo até dourarem.",
+          "Adicione o molho shoyu, misture bem para incorporar os sabores e sirva quente."
+        ],
+        "id": "frango-xadrez-r-pido-87ab6a"
+      },
+      {
+        "nome": "Mix de folhas verdes com tomate sweet grape e molho de iogurte",
+        "curso": "entrada",
+        "tempo": "10 min",
+        "url": "https://panelinha.com.br/receita/mix-de-folhas-verdes-com-tomate-sweet-grape-e-molho-de-iogurte",
+        "porque": "Entrada leve, refrescante e ultra-rápida de montar, ideal para abrir o apetite sem pesar.",
+        "tags": [
+          "salada",
           "vegetariano",
-          "forno",
           "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "4 fatias de pão italiano",
-          "2 tomates maduros picados",
-          "1 dente de alho",
-          "Folhas de manjericão fresco",
-          "Azeite e sal a gosto"
+          "2 xícaras de mix de folhas verdes higienizadas",
+          "1 xícara de tomates sweet grape cortados ao meio",
+          "2 colheres (sopa) de iogurte natural",
+          "1 colher (chá) de azeite",
+          "Suco de meio limão e sal a gosto"
         ],
         "preparo": [
-          "Preaqueça o forno a 180 ºC.",
-          "Leve as fatias de pão ao forno por alguns minutos para dourarem levemente.",
-          "Esfregue o dente de alho cortado nas fatias de pão ainda quentes.",
-          "Misture os tomates picados com azeite, sal e o manjericão rasgado.",
-          "Cubra as fatias de pão com a mistura de tomate e sirva imediatamente."
+          "Disponha o mix de folhas verdes e os tomates sweet grape em uma tigela de salada.",
+          "Em uma tigelinha auxiliar, misture o iogurte natural, o azeite, o suco de limão e o sal.",
+          "Bata levemente com um garfo até emulsionar o molho.",
+          "Despeje o molho sobre as folhas apenas na hora de servir para manter a crocância."
         ],
-        "id": "bruschettas-tradicionais-de-tomate-e-man-9ff461"
+        "id": "mix-de-folhas-verdes-com-tomate-sweet-gr-780178"
       },
       {
-        "nome": "Creme de abacate com cacau",
+        "nome": "Bolo de copinho de micro-ondas",
         "curso": "sobremesa",
         "tempo": "5 min",
-        "url": "https://www.dietadohabito.com/receita-creme-de-abacate-e-cacau/",
-        "porque": "Sobremesa cremosa, saudável e pronta em poucos minutos no liquidificador.",
+        "url": "https://panelinha.com.br/receita/bolo-de-caneca",
+        "porque": "Sobremesa expressa em porção exata para o casal, sem sobras na geladeira e feita em minutos.",
         "tags": [
-          "vegetariano",
           "rapido",
-          "low_carb"
+          "vegetariano",
+          "doce"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1/2 abacate maduro",
-          "2 colheres (sopa) de cacau em pó 100%",
-          "1 colher (sopa) de mel ou adoçante natural",
-          "1 pitada de canela em pó",
-          "2 colheres (sopa) de água ou leite se necessário"
+          "4 colheres (sopa) de farinha de trigo",
+          "3 colheres (sopa) de açúcar",
+          "2 colheres (sopa) de cacau em pó",
+          "3 colheres (sopa) de leite",
+          "2 colheres (sopa) de óleo",
+          "1 colher (café) de fermento em pó"
         ],
         "preparo": [
-          "Retire a polpa do abacate e coloque no copo do liquidificador ou processador.",
-          "Adicione o cacau em pó, o adoçante ou mel e a pitada de canela.",
-          "Bata bem até obter um creme liso, homogêneo e sem grumos.",
-          "Transfira para taças individuais de sobremesa.",
-          "Leve à geladeira por alguns minutos antes de servir geladinho."
+          "Em uma tigela pequena ou caneca própria para micro-ondas, coloque os ingredientes secos e misture bem.",
+          "Adicione o leite e o óleo, mexendo com um garfo até obter uma massa lisa e homogênea.",
+          "Incorpore o fermento delicadamente por último.",
+          "Leve ao micro-ondas em potência alta por cerca de 2 minutos a 2 minutos e meio.",
+          "Retire com cuidado e sirva morno."
         ],
-        "id": "creme-de-abacate-com-cacau-d7d3d2"
+        "id": "bolo-de-copinho-de-micro-ondas-bb2649"
       }
     ]
   },
