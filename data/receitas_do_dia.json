@@ -125,11 +125,11 @@
         "dia": "Segunda",
         "pratos": [
           {
-            "nome": "Salada de Folhas com Tomate Cereja e Molho de Castanha",
+            "nome": "Salada de Tomate Rústica com Manjericão e Azeite",
             "curso": "entrada",
-            "tempo": "10 min",
+            "tempo": "5 min",
             "url": "https://www.panelinha.com.br",
-            "porque": "Leve, refrescante e com preparo rápido para abrir o apetite sem pesar.",
+            "porque": "Leva menos de 5 minutos para cortar e refresca o paladar antes de pratos quentes.",
             "tags": [
               "salada",
               "vegetariano",
@@ -137,28 +137,52 @@
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "1 maço de mix de folhas verdes higienizadas",
-              "1 xícara de tomates-cereja cortados ao meio",
-              "1/4 de xícara de castanhas picadas",
-              "2 colheres de sopa de azeite",
-              "1 colher de sopa de suco de limão",
-              "Sal e pimenta-do-reino a gosto"
+              "3 tomates maduros",
+              "1 maço de manjericão fresco",
+              "2 colheres de sopa de azeite de oliva",
+              "Sal a gosto"
             ],
             "preparo": [
-              "Lave e seque bem as folhas verdes, rasgando-as se necessário.",
-              "Disponha as folhas em uma tigela grande ou travessa.",
-              "Espalhe os tomates-cereja cortados por cima das folhas.",
-              "Em uma tigelinha, emulsione o azeite com o suco de limão, sal e pimenta.",
-              "Regue a salada com o molho e finalize salpicando as castanhas picadas."
+              "Lave bem os tomates e corte-os em gomos rústicos.",
+              "Lave e separe as folhas de manjericão fresco.",
+              "Distribua os tomates em uma travessa e espalhe as folhas por cima.",
+              "Tempere com sal e regue generosamente com azeite de oliva antes de servir."
             ],
-            "id": "salada-de-folhas-com-tomate-cereja-e-mol-302c34"
+            "id": "salada-de-tomate-r-stica-com-manjeric-o--76572f"
           },
           {
-            "nome": "Maminha na Pressão com Molho Encorpado",
+            "nome": "Fraldinha Assada na Airfryer",
             "curso": "principal",
-            "tempo": "45 min",
+            "tempo": "25 min",
             "url": "https://www.panelinha.com.br",
-            "porque": "Cozinha rapidamente na pressão, dispensa fritura e rende fatias suculentas.",
+            "porque": "Carne vermelha suculenta, rica em proteínas e rende sobras perfeitas para o almoço.",
+            "tags": [
+              "carne_vermelha",
+              "airfryer",
+              "rapido"
+            ],
+            "rende_sobra": true,
+            "ingredientes": [
+              "1 kg de peça de fraldinha",
+              "1 colher de sopa de azeite",
+              "Sal grosso a gosto",
+              "Pimenta-do-reino moída na hora a gosto"
+            ],
+            "preparo": [
+              "Retire a fraldinha da geladeira 15 minutos antes de assar.",
+              "Pincele o azeite em toda a peça e tempere com o sal grosso e a pimenta-do-reino.",
+              "Preaqueça a Airfryer a 200°C por 5 minutos.",
+              "Coloque a fraldinha na cesta e asse por cerca de 20 minutos para o ponto ao ponto.",
+              "Retire, deixe descansar por 5 minutos antes de fatiar contra as fibras."
+            ],
+            "id": "fraldinha-assada-na-airfryer-64bb09"
+          },
+          {
+            "nome": "Escondidinho de Mandioca com Carne Moída",
+            "curso": "principal",
+            "tempo": "40 min",
+            "url": "https://www.tudogostoso.com.br",
+            "porque": "Une carne vermelha rica em proteínas com o carboidrato reconfortante da mandioca.",
             "tags": [
               "carne_vermelha",
               "forno",
@@ -166,81 +190,46 @@
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "1 peça de maminha (cerca de 1kg)",
-              "1 cebola grande cortada em rodelas",
-              "1 pimentão vermelho em tiras",
-              "2 dentes de alho picados",
-              "1/2 xícara de extrato de tomate",
-              "2 colheres de sopa de molho inglês",
-              "1 xícara de água"
+              "600g de mandioca cozida",
+              "400g de carne moída refogada",
+              "1/2 xícara de leite",
+              "1 colher de sopa de manteiga",
+              "100g de queijo muçarela ralado"
             ],
             "preparo": [
-              "Tempere a maminha com sal e pimenta-do-reino de ambos os lados.",
-              "Na panela de pressão, aqueça um fio de azeite e doure a peça de maminha por todos os lados.",
-              "Adicione a cebola, o alho e o pimentão ao redor da carne.",
-              "Misture o extrato de tomate, o molho inglês e a água, despejando sobre a carne.",
-              "Tampe a panela e cozinhe por 35 minutos após pegar pressão.",
-              "Espere a pressão sair, fatie a carne e sirva com o molho encorpado."
+              "Amasse a mandioca cozida ainda quente e misture com a manteiga e o leite até formar um purê liso.",
+              "Em uma travessa pequena, faça uma camada com metade do purê.",
+              "Espalhe a carne moída refogada uniformemente por cima.",
+              "Cubra com o restante do purê e polvilhe a muçarela ralada.",
+              "Leve ao forno preaquecido a 200°C por 15 minutos apenas para gratinar."
             ],
-            "id": "maminha-na-press-o-com-molho-encorpado-7fcde8"
+            "id": "escondidinho-de-mandioca-com-carne-mo-da-2dc1f1"
           },
           {
-            "nome": "Frango Xadrez Prático",
-            "curso": "principal",
-            "tempo": "25 min",
-            "url": "https://www.panelinha.com.br",
-            "porque": "Perfeito para uma noite em velocidade pá-pum na frigideira com vegetais.",
-            "tags": [
-              "frango",
-              "rapido",
-              "grelhado"
-            ],
-            "rende_sobra": false,
-            "ingredientes": [
-              "500g de filé de frango em cubos",
-              "1 pimentão verde em cubos",
-              "1 pimentão vermelho em cubos",
-              "1 cebola média em cubos",
-              "4 colheres de sopa de molho shoyu",
-              "2 colheres de sopa de amendoim torrado",
-              "1 fio de azeite"
-            ],
-            "preparo": [
-              "Tempere os cubos de frango com um pouco de sal e shoyu.",
-              "Aqueça uma frigideira grande ou wok com um fio de azeite em fogo alto.",
-              "Doure os cubos de frango mexendo de vez em quando até cozinharem.",
-              "Adicione a cebola e os pimentões, refogando por cerca de 3 minutos até ficarem macios mas crocantes.",
-              "Despeje o restante do shoyu, misture bem e finalize salpicando o amendoim torrado."
-            ],
-            "id": "frango-xadrez-pr-tico-58beed"
-          },
-          {
-            "nome": "Salada de Frutas Frescas com Hortelã e Raspas de Limão",
+            "nome": "Abacaxi Assado com Mel e Hortelã na Airfryer",
             "curso": "sobremesa",
-            "tempo": "15 min",
+            "tempo": "12 min",
             "url": "https://www.panelinha.com.br",
-            "porque": "Leve, refrescante para o calor de dezembro e muito rápida de montar.",
+            "porque": "Fatia-se o abacaxi, pincela mel e joga na Airfryer para uma sobremesa digestiva e leve.",
             "tags": [
-              "vegetariano",
-              "rapido"
+              "airfryer",
+              "rapido",
+              "vegetariano"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "1 xícara de abacaxi picado",
-              "1 manga em cubos",
-              "1 xícara de morangos picados",
-              "Folhas de hortelã a gosto",
-              "Raspas de 1 limão",
-              "1 colher de sopa de suco de limão"
+              "4 rodelas grossas de abacaxi",
+              "2 colheres de sopa de mel",
+              "Folhas de hortelã fresca a gosto"
             ],
             "preparo": [
-              "Lave bem todas as frutas e higienize as folhas de hortelã.",
-              "Corte o abacaxi, a manga e os morangos em pedaços uniformes.",
-              "Misture delicadamente todas as frutas em uma tigela.",
-              "Tempere com o suco de limão e as raspas para dar frescor.",
-              "Decore com as folhas de hortelã rasgadas na hora de servir."
+              "Descasque o abacaxi e corte em rodelas grossas, retirando o miolo duro.",
+              "Pincele o mel de ambos os lados de cada rodela.",
+              "Disponha na cesta da Airfryer preaquecida a 180°C.",
+              "Asse por cerca de 10 minutos até dourar levemente.",
+              "Finalize picando folhas de hortelã fresca por cima antes de servir."
             ],
-            "id": "salada-de-frutas-frescas-com-hortel-e-ra-6e892b"
+            "id": "abacaxi-assado-com-mel-e-hortel-na-airfr-255089"
           }
         ]
       },
@@ -248,117 +237,111 @@
         "dia": "Terça",
         "pratos": [
           {
-            "nome": "Palitos de Legumes Assados na Airfryer com Molho de Iogurte",
+            "nome": "Palitos de Pepino e Cenoura com Molho de Iogurte",
             "curso": "entrada",
-            "tempo": "20 min",
+            "tempo": "10 min",
             "url": "https://www.panelinha.com.br",
-            "porque": "Crocante, saudável, sem fritura em óleo e com preparo passivo na Airfryer.",
+            "porque": "Crocante, fresco e rico em fibras para equilibrar o jantar à base de carne.",
             "tags": [
+              "salada",
               "vegetariano",
-              "airfryer",
-              "rapido"
+              "rapido",
+              "low_carb"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "1 cenoura cortada em palitos",
-              "1 abobrinha cortada em palitos",
-              "1 colher de sopa de azeite",
-              "Sal e páprica a gosto",
-              "1/2 copo de iogurte natural",
-              "Ervas finas picadas"
+              "1 cenoura média",
+              "1 pepino japonês",
+              "1 pote de iogurte natural desnatado",
+              "1 dente de alho picado",
+              "Hortelã picada e sal a gosto"
             ],
             "preparo": [
-              "Corte a cenoura e a abobrinha em formato de palitos uniformes.",
-              "Tempere os palitos com azeite, sal e páprica, misturando bem.",
-              "Coloque na cesta da Airfryer a 200°C por cerca de 12 a 15 minutos, chacoalhando na metade do tempo.",
-              "Em uma tigelinha, misture o iogurte natural com as ervas finas e uma pitada de sal.",
-              "Sirva os palitos quentes acompanhados do molho de iogurte."
+              "Descasque a cenoura e corte em palitos compridos.",
+              "Lave o pepino e corte também em palitos do mesmo tamanho.",
+              "Em uma tigela pequena, misture o iogurte natural com o alho picado, a hortelã e o sal.",
+              "Sirva os palitos de legumes acompanhados do molho de iogurte."
             ],
-            "id": "palitos-de-legumes-assados-na-airfryer-c-513da6"
+            "id": "palitos-de-pepino-e-cenoura-com-molho-de-dc80c3"
           },
           {
-            "nome": "Carne de Panela com Batata e Cenoura",
+            "nome": "Hambúrguer Caseiro com Brócolis na Airfryer",
             "curso": "principal",
-            "tempo": "45 min",
+            "tempo": "20 min",
             "url": "https://www.panelinha.com.br",
-            "porque": "Um clássico afetivo de conforto feito na pressão que gera ótimas sobras.",
+            "porque": "Combina carnes moídas saborosas com brócolis, ficando pronto super rápido na Airfryer.",
             "tags": [
               "carne_vermelha",
-              "forno",
+              "airfryer",
               "rapido"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "600g de acém em cubos",
-              "2 batatas médias descascadas em pedaços",
-              "2 cenouras em rodelas grossas",
-              "1 cebola picada",
-              "2 dentes de alho picados",
-              "1 pitada de cominho",
-              "2 xícaras de caldo de carne natural"
+              "300g de acém moído",
+              "200g de costela bovina moída",
+              "1 xícara de floretes de brócolis picados",
+              "Azeite, sal e pimenta-do-reino a gosto"
             ],
             "preparo": [
-              "Na panela de pressão com um fio de azeite, doure os cubos de acém.",
-              "Adicione a cebola e o alho, refogando até murchar.",
-              "Acrescente o cominho, o caldo de carne e acerte o sal.",
-              "Tampe a panela e deixe cozinhar por 25 minutos após pegar pressão.",
-              "Abra a panela, adicione as batatas e as cenouras, e cozinhe sem pressão por mais 15 minutos até os legumes amaciarem."
+              "Misture as carnes moídas com os floretes de brócolis bem picadinhos.",
+              "Tempere com sal e pimenta-do-reino, moldando dois hambúrgueres altos.",
+              "Pincele um pouco de azeite em ambos os lados dos hambúrgueres.",
+              "Coloque na Airfryer a 200°C por cerca de 12 a 15 minutos, virando na metade do tempo."
             ],
-            "id": "carne-de-panela-com-batata-e-cenoura-33b728"
+            "id": "hamb-rguer-caseiro-com-br-colis-na-airfr-9e9f07"
           },
           {
-            "nome": "Frango à Cacciatore",
+            "nome": "Picadinho de Carne com Legumes e Purê de Batata",
             "curso": "principal",
-            "tempo": "40 min",
+            "tempo": "35 min",
             "url": "https://www.panelinha.com.br",
-            "porque": "Ensopado rico em proteína que apura os sabores com molho de tomate rústico.",
+            "porque": "Comfort food brasileiro prático com cubos de carne e legumes no caldo.",
             "tags": [
-              "frango",
+              "carne_vermelha",
+              "rapido",
               "forno"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "4 pedaços de coxas e sobrecoxas de frango",
-              "1 lata de tomate pelado",
-              "1 cebola fatiada",
-              "1 pimentão em tiras",
-              "1/2 xícara de vinho tinto",
-              "Ervas frescas e azeite"
+              "500g de alcatra em cubos",
+              "2 batatas médias",
+              "1 cenoura em rodelas",
+              "1 cebola picada",
+              "2 dentes de alho picados",
+              "1 tomate picado"
             ],
             "preparo": [
-              "Tempere as coxas e sobrecoxas de frango com sal e pimenta.",
-              "Em uma panela grande, doure os pedaços de frango de ambos os lados com um fio de azeite.",
-              "Retire o frango e refogue a cebola e o pimentão na mesma panela.",
-              "Devolva o frango, regue com o vinho tinto e deixe evaporar por 2 minutos.",
-              "Adicione o tomate pelado picado e as ervas, tampe e cozinhe em fogo baixo por 30 minutos."
+              "Em uma panela com um fio de azeite, doure a cebola e o alho, depois adicione a carne em cubos.",
+              "Junte o tomate picado e refogue até soltar água.",
+              "Acrescente a cenoura, cubra com água e deixe cozinhar em fogo médio por 20 minutos.",
+              "À parte, cozinhe as batatas e faça um purê simples para acompanhar o picadinho pronto."
             ],
-            "id": "frango-cacciatore-5ded72"
+            "id": "picadinho-de-carne-com-legumes-e-pur-de--f23776"
           },
           {
-            "nome": "Mousse Rápido de Iogurte com Calda de Frutas Vermelhas",
+            "nome": "Frutas Grelhadas com Canela e Sorvete de Creme",
             "curso": "sobremesa",
-            "tempo": "15 min",
-            "url": "https://www.panelinha.com.br",
-            "porque": "Textura cremosa, equilibrada e muito fácil de montar em taças.",
+            "tempo": "10 min",
+            "url": "https://www.receitas.globo.com",
+            "porque": "Usa a frigideira para caramelizar frutas, unindo frescor e doçura na medida certa.",
             "tags": [
-              "vegetariano",
-              "rapido"
+              "rapido",
+              "vegetariano"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "1 copo de iogurte natural",
-              "3 colheres de sopa de leite condensado",
-              "1 envelope de gelatina incolor dissolvida conforme o fabricante",
-              "1/2 xícara de frutas vermelhas"
+              "2 bananas nanicas cortadas ao meio no sentido do comprimento",
+              "1 colher de chá de canela em pó",
+              "2 bolas de sorvete de creme",
+              "1 colher de chá de manteiga"
             ],
             "preparo": [
-              "No liquidificador, bata o iogurte natural com o leite condensado.",
-              "Adicione a gelatina incolor já dissolvida e bata rapidamente para incorporar.",
-              "Despeje a mistura em taças individuais e leve à geladeira por 2 horas para firmar.",
-              "Em uma panela pequena, aqueça as frutas vermelhas com algumas gotas de água até formar uma calda leve.",
-              "Cubra o mousse gelado com a calda de frutas vermelhas antes de servir."
+              "Aqueça uma frigideira antiaderente com a manteiga.",
+              "Coloque as fatias de banana com a parte cortada para baixo.",
+              "Deixe dourar por cerca de 3 minutos, vire e polvilhe a canela.",
+              "Sirve imediatamente ainda quentes acompanhadas de uma bola de sorvete de creme."
             ],
-            "id": "mousse-r-pido-de-iogurte-com-calda-de-fr-5724a5"
+            "id": "frutas-grelhadas-com-canela-e-sorvete-de-b38ebb"
           }
         ]
       },
@@ -366,39 +349,39 @@
         "dia": "Quarta",
         "pratos": [
           {
-            "nome": "Bruschettas de Tomate e Manjericão no Forno",
+            "nome": "Mix de Folhas Verdes com Tomate-Cereja e Limão Siciliano",
             "curso": "entrada",
-            "tempo": "15 min",
-            "url": "https://www.panelinha.com.br",
-            "porque": "Usa o forno rapidamente com ingredientes simples que valorizam o pão.",
+            "tempo": "5 min",
+            "url": "https://www.receitas.globo.com",
+            "porque": "Rápida e indispensável para garantir vegetais crus ricos em micronutrientes.",
             "tags": [
+              "salada",
               "vegetariano",
-              "forno",
-              "rapido"
+              "rapido",
+              "low_carb"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "4 fatias de pão italiano",
-              "2 tomates maduros picados emcubos pequenos",
-              "1 dente de alho cortado ao meio",
-              "Folhas de manjericão fresco",
-              "Azeite e sal a gosto"
+              "2 xícaras de mix de folhas verdes (alface e rúcula)",
+              "10 tomates-cereja cortados ao meio",
+              "Suco de 1/2 limão siciliano",
+              "2 colheres de sopa de azeite",
+              "Sal a gosto"
             ],
             "preparo": [
-              "Disponha as fatias de pão italiano em uma assadeira.",
-              "Leve ao forno preaquecido a 180°C por 5 minutos apenas para dourar levemente.",
-              "Esfregue o dente de alho cortado sobre a superfície de cada fatia de pão ainda quente.",
-              "Misture os tomates picados com azeite, sal e as folhas de manjericão rasgadas.",
-              "Distribua a mistura de tomates generosamente sobre as fatias de pão e sirva."
+              "Lave e seque bem as folhas verdes, rasgando-as se necessário.",
+              "Disponha em uma saladeira junto com os tomates-cereja.",
+              "Em um potinho, emulsione o azeite com o suco de limão siciliano e o sal.",
+              "Despeje o molho sobre a salada apenas na hora de servir."
             ],
-            "id": "bruschettas-de-tomate-e-manjeric-o-no-fo-8f1d22"
+            "id": "mix-de-folhas-verdes-com-tomate-cereja-e-4672c7"
           },
           {
-            "nome": "Rosbife de Lagarto na Airfryer",
+            "nome": "Almôndegas com Molho de Tomate Caseiro na Airfryer",
             "curso": "principal",
-            "tempo": "40 min",
+            "tempo": "30 min",
             "url": "https://www.panelinha.com.br",
-            "porque": "A Airfryer elimina sujeira e o lagarto rende demais para pratos quentes e frios.",
+            "porque": "Utiliza patinho moído assado na Airfryer sem fritura, rendendo sobras excelentes.",
             "tags": [
               "carne_vermelha",
               "airfryer",
@@ -406,75 +389,73 @@
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "1 peça pequena de lagarto bovino (cerca de 800g)",
-              "2 colheres de sopa de azeite",
-              "1 colher de sopa de páprica doce",
-              "2 dentes de alho amassados",
-              "Sal e pimenta-do-reino a gosto"
+              "500g de patinho moído",
+              "3 tomates maduros batidos",
+              "1 cebola pequena picada",
+              "2 dentes de alho picados",
+              "2 colheres de sopa de farinha de rosca",
+              "Sal e pimenta a gosto"
             ],
             "preparo": [
-              "Tempere a peça de lagarto com o sal, a pimenta-do-reino, o alho amassado e a páprica.",
-              "Pincele azeite por toda a carne para garantir uma crosta saborosa.",
-              "Coloque a peça na cesta da Airfryer pré-aquecida a 200°C por 25 a 30 minutos, virando na metade do tempo.",
-              "Verifique o ponto para que fique levemente rosado por dentro (ao ponto para mal passado).",
-              "Fatie bem fino para servir quente ou reserve para consumir frio."
+              "Tempere o patinho moído com metade da cebola, alho, sal e a farinha de rosca.",
+              "Molde pequenas almôndegas e coloque na cesta da Airfryer a 200°C por 12 minutos.",
+              "Em uma panela, refogue o restante da cebola e alho, adicione os tomates batidos e deixe apurar.",
+              "Incorpore as almôndegas prontas ao molho de tomate quente por 3 minutos antes de servir."
             ],
-            "id": "rosbife-de-lagarto-na-airfryer-571193"
+            "id": "alm-ndegas-com-molho-de-tomate-caseiro-n-1574b0"
           },
           {
-            "nome": "Picadinho Oriental com Abóbora e Brócolis",
+            "nome": "Carne Moída Acebolada com Legumes na Chapa e Arroz",
             "curso": "principal",
-            "tempo": "30 min",
+            "tempo": "25 min",
             "url": "https://www.panelinha.com.br",
-            "porque": "Combina carne vermelha em cubos com abóbora e brócolis rapidamente na panela.",
+            "porque": "Prato altamente proteico, rápido, acessível e campeão de sabor caseiro.",
             "tags": [
               "carne_vermelha",
               "rapido",
+              "grelhado"
+            ],
+            "rende_sobra": true,
+            "ingredientes": [
+              "500g de acém moído",
+              "2 cebolas grandes em rodelas",
+              "2 dentes de alho picados",
+              "1 colher de chá de pimenta síria",
+              "Azeite e sal a gosto"
+            ],
+            "preparo": [
+              "Em uma panela larga, aqueça um fio de azeite e refogue o alho e a carne moída.",
+              "Mexa bem até que a carne doure e perca o tom rosado.",
+              "Acrescente as rodelas de cebola por cima da carne e a pimenta síria, sem mexer muito.",
+              "Tampe a panela por 5 minutos para a cebola suar e caramelizar levemente, depois misture tudo."
+            ],
+            "id": "carne-mo-da-acebolada-com-legumes-na-cha-3cf37a"
+          },
+          {
+            "nome": "Creme de Abacate com Cacau e Pitada de Limão",
+            "curso": "sobremesa",
+            "tempo": "5 min",
+            "url": "https://www.tudogostoso.com.br",
+            "porque": "Sobremesa rápida de liquidificador, rica em gorduras boas e toque de chocolate.",
+            "tags": [
+              "rapido",
+              "vegetariano",
               "low_carb"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "500g de patinho em cubos",
-              "1 xícara de abóbora japonesa em cubos",
-              "1 xícara de floretes de brócolis",
-              "3 colheres de sopa de shoyu",
-              "1 colher de chá de gengibre ralado",
-              "1 cebola picada"
+              "1 abacate maduro pequeno",
+              "2 colheres de sopa de cacau em pó",
+              "2 colheres de sopa de açúcar mascavo ou adoçante",
+              "Gotas de suco de limão"
             ],
             "preparo": [
-              "Tempere os cubos de patinho com um pouco de shoyu e gengibre.",
-              "Em uma panela grande com um fio de azeite, doure a carne rapidamente.",
-              "Adicione a cebola e a abóbora japonesa em cubos, refogando por 3 minutos.",
-              "Acrescente meio copo de água, tampe e deixe cozinhar por 10 minutos até a abóbora amaciar.",
-              "Incorpore os floretes de brócolis, ajuste o shoyu restante e cozinhe por mais 5 minutos com a panela semi-tampada."
+              "Coloque a polpa do abacate no copo do liquidificador ou processador.",
+              "Adicione o cacau em pó, o açúcar mascavo e as gotas de limão.",
+              "Bata vigorosamente até obter um creme homogêneo, liso e brilhante.",
+              "Distribua em pequenas taças e leve à geladeira por 10 minutos antes de consumir."
             ],
-            "id": "picadinho-oriental-com-ab-bora-e-br-coli-07e8d3"
-          },
-          {
-            "nome": "Banana Caramelizada na Frigideira com Canela",
-            "curso": "sobremesa",
-            "tempo": "10 min",
-            "url": "https://www.panelinha.com.br",
-            "porque": "Pronta em poucos minutos, usa ingredientes básicos e traz um toque aconchegante.",
-            "tags": [
-              "vegetariano",
-              "rapido"
-            ],
-            "rende_sobra": false,
-            "ingredientes": [
-              "2 bananas nanicas firmes cortadas ao meio no sentido do comprimento",
-              "1 colher de sopa de açúcar mascavo",
-              "1 colher de chá de manteiga",
-              "Canela em pó a gosto"
-            ],
-            "preparo": [
-              "Aqueça uma frigideira antiaderente em fogo médio e derreta a manteiga.",
-              "Coloque as fatias de banana com a face cortada para baixo na frigideira.",
-              "Polvilhe o açúcar mascavo e a canela em pó diretamente sobre as bananas.",
-              "Deixe dourar por cerca de 3 minutos até caramelizar a base.",
-              "Vire com cuidado e doure o outro lado por mais 2 minutos antes de servir."
-            ],
-            "id": "banana-caramelizada-na-frigideira-com-ca-b57eb4"
+            "id": "creme-de-abacate-com-cacau-e-pitada-de-l-d4daab"
           }
         ]
       },
@@ -482,114 +463,110 @@
         "dia": "Quinta",
         "pratos": [
           {
-            "nome": "Sunomono de Pepino",
+            "nome": "Creme de Legumes Rápido de Abóbora",
             "curso": "entrada",
-            "tempo": "10 min",
+            "tempo": "20 min",
             "url": "https://www.panelinha.com.br",
-            "porque": "Entrada clássica agridoce super rápida de fazer e muito refrescante.",
+            "porque": "Entradinha quente, reconfortante e feita em panela única.",
             "tags": [
+              "sopa",
               "vegetariano",
-              "rapido",
-              "low_carb"
-            ],
-            "rende_sobra": false,
-            "ingredientes": [
-              "1 pepino japonês fatiado bem fino",
-              "3 colheres de sopa de vinagre de arroz",
-              "1 colher de sopa de açúcar",
-              "1 pitada de sal",
-              "Gergelim torrado a gosto"
-            ],
-            "preparo": [
-              "Fatie o pepino japonês bem fino (se possível usando um mandolin).",
-              "Coloque as fatias em uma tigela, polvilhe o sal e deixe descansar por 5 minutos.",
-              "Escorra a água que o pepino soltar para tirar o excesso de umidade.",
-              "Em uma tigelinha separada, misture o vinagre de arroz com o açúcar até dissolver.",
-              "Despeje o molho agridoce sobre o pepino e finalize salpicando o gergelim torrado."
-            ],
-            "id": "sunomono-de-pepino-91fe57"
-          },
-          {
-            "nome": "Bife à Parmegiana de Forno",
-            "curso": "principal",
-            "tempo": "35 min",
-            "url": "https://www.panelinha.com.br",
-            "porque": "Atende à preferência por carne vermelha sem usar fritura por imersão em óleo.",
-            "tags": [
-              "carne_vermelha",
-              "forno",
               "rapido"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "4 bifes de carne vermelha macia (alcatra ou patinho)",
-              "1 xícara de molho de tomate caseiro",
-              "1 xícara de queijo muçarela ralado",
-              "Orégano a gosto",
-              "Azeite, sal e pimenta"
+              "2 xícaras de abóbora japonesa em cubos",
+              "1 cebola pequena",
+              "1 dente de alho",
+              "2 xícaras de água ou caldo de legumes",
+              "Azeite e sal a gosto"
             ],
             "preparo": [
-              "Tempere os bifes com sal e pimenta-do-reino a gosto.",
-              "Grele rapidamente os bifes em uma frigideira quente com um fio de azeite por 1 minuto de cada lado.",
-              "Transfira os bifes grelhados para uma travessa refratária pequena.",
-              "Cubra cada bife com o molho de tomate e uma camada generosa de queijo muçarela.",
-              "Polvilhe orégano e leve ao forno preaquecido a 200°C por 10 minutos apenas para o queijo derreter e gratinar."
+              "Em uma panela com um fio de azeite, refogue a cebola e o alho picados.",
+              "Adicione os cubos de abóbora japonesa e refogue por 2 minutos.",
+              "Cubra com a água, tempere com sal e cozinhe por 15 minutos até a abóbora ficar bem macia.",
+              "Bata tudo no liquidificador ou com um mixer até obter um creme aveludado e sirva quente."
             ],
-            "id": "bife-parmegiana-de-forno-f909e9"
+            "id": "creme-de-legumes-r-pido-de-ab-bora-e5f861"
           },
           {
-            "nome": "Lombo Braseado com Maçã e Cebola",
+            "nome": "Arais na Airfryer (Pão Sírio recheado com Carne Moída)",
             "curso": "principal",
-            "tempo": "45 min",
+            "tempo": "20 min",
             "url": "https://www.panelinha.com.br",
-            "porque": "Opção suína magra feita de forma descomplicada com contraste agridoce.",
+            "porque": "Clássico adaptado para a Airfryer, muito rápido e usa carne moída temperada.",
             "tags": [
-              "porco",
-              "forno"
+              "carne_vermelha",
+              "airfryer",
+              "rapido"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "600g de lombo suíno em peça",
-              "2 maçãs cortadas em gomos",
-              "1 cebola grande em gomos",
-              "1 xícara de caldo de carne",
-              "2 colheres de sopa de azeite"
+              "400g de carne moída",
+              "2 pões sírios abertos ao meio",
+              "1 tomate picado em cubos pequenos",
+              "1 cebola picada",
+              "Hortelã picada e pimenta síria a gosto"
             ],
             "preparo": [
-              "Tempere o lombo suíno com sal, pimenta e um dente de alho amassado.",
-              "Em uma panela grande, adicione o azeite e doure a peça de lombo por todos os lados.",
-              "Acrescente os gomos de cebola e de maçã ao redor da carne.",
-              "Despeje o caldo de carne, tampe a panela e cozinhe em fogo médio por 30 minutos, virando na metade do tempo.",
-              "Fatie o lombo e sirva acompanhado das maçãs e cebolas macias do cozimento."
+              "Em uma tigela, misture a carne moída crua com o tomate, a cebola, a hortelã e a pimenta síria.",
+              "Abra os pães sírios e espalhe uma camada fina da carne crua por toda a parte interna.",
+              "Corte os pães recheados em triângulos (formato de pizza).",
+              "Pincele azeite levemente por cima e coloque na Airfryer a 190°C por 10 a 12 minutos até a carne assar e o pão ficar crocante."
             ],
-            "id": "lombo-braseado-com-ma-e-cebola-30756f"
+            "id": "arais-na-airfryer-p-o-s-rio-recheado-com-dd3d68"
           },
           {
-            "nome": "Salada de Frutas Frescas com Hortelã e Raspas de Limão",
-            "curso": "sobremesa",
-            "tempo": "15 min",
+            "nome": "Sobrecoxas Assadas Agridoce com Purê de Banana",
+            "curso": "principal",
+            "tempo": "40 min",
             "url": "https://www.panelinha.com.br",
-            "porque": "Leve, refrescante para o calor de dezembro e muito rápida de montar.",
+            "porque": "Frango prático com purê de banana-da-terra que traz carboidrato de qualidade.",
             "tags": [
-              "vegetariano",
+              "frango",
+              "forno",
               "rapido"
+            ],
+            "rende_sobra": true,
+            "ingredientes": [
+              "4 sobrecoxas de frango",
+              "2 colheres de sopa de mel",
+              "1 colher de sopa de molho de soja",
+              "2 bananas-da-terra maduras",
+              "Gengibre ralado a gosto"
+            ],
+            "preparo": [
+              "Tempere as sobrecoxas com o mel, o molho de soja e gengibre ralado.",
+              "Disponha em uma assadeira e leve ao forno a 200°C por cerca de 35 minutos até dourar.",
+              "Enquanto isso, cozinhe as bananas-da-terra em rodelas até ficarem macias.",
+              "Amasse as bananas cozidas formando um purê cremoso para acompanhar o frango."
+            ],
+            "id": "sobrecoxas-assadas-agridoce-com-pur-de-b-9223ff"
+          },
+          {
+            "nome": "Banana Caramelizada Express de Frigideira",
+            "curso": "sobremesa",
+            "tempo": "8 min",
+            "url": "https://www.tudogostoso.com.br",
+            "porque": "Fica pronta em minutos com ingredientes básicos para satisfazer a vontade de doce.",
+            "tags": [
+              "rapido",
+              "vegetariano"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "1 xícara de melão picado",
-              "1 xícara de uvas sem caroço cortadas ao meio",
-              "1 banana em rodelas",
-              "Folhas de hortelã a gosto",
-              "Suco de meio limão"
+              "2 bananas nanicas cortadas em rodelas",
+              "1 colher de sopa de açúcar",
+              "1 colher de chá de manteiga",
+              "2 colheres de sopa de água"
             ],
             "preparo": [
-              "Lave bem as frutas e higienize as folhas de hortelã.",
-              "Pique o melão e corte as uvas ao meio, juntando em uma tigela.",
-              "Adicione as rodelas de banana logo antes de servir para não escurecer.",
-              "Tempere com o suco de limão fresco.",
-              "Decore com as folhas de hortelã inteiras ou rasgadas."
+              "Aqueça uma frigideira e derreta a manteiga com o açúcar até formar uma calda leve.",
+              "Acrescente as rodelas de banana e deixe dourar por 2 minutos de cada lado.",
+              "Adicione a água com cuidado para soltar o caramelo da frigideira.",
+              "Deixe engrossar por 1 minuto e sirva morna."
             ],
-            "id": "salada-de-frutas-frescas-com-hortel-e-ra-6e892b"
+            "id": "banana-caramelizada-express-de-frigideir-07c23e"
           }
         ]
       },
@@ -597,113 +574,106 @@
         "dia": "Sexta",
         "pratos": [
           {
-            "nome": "Salada de Folhas com Tomate Cereja e Molho de Castanha",
+            "nome": "Bruschetta Simples de Tomate e Alho no Forno",
             "curso": "entrada",
             "tempo": "10 min",
-            "url": "https://www.panelinha.com.br",
-            "porque": "Leve, refrescante, com preparo em menos de 10 minutos.",
+            "url": "https://www.tudogostoso.com.br",
+            "porque": "Aproveita fatias de pão, vai ao forno rapidamente e abre o apetite com texturas crocantes.",
             "tags": [
-              "salada",
               "vegetariano",
+              "forno",
               "rapido"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "1 maço de alface americana higienizada",
-              "1 xícara de tomates-cereja",
-              "2 colheres de sopa de castanhas trituradas",
-              "Azeite, limão e sal a gosto"
+              "4 fatias de pão italiano ou francês",
+              "2 tomates maduros picados",
+              "1 dente de alho cortado ao meio",
+              "Azeite e orégano a gosto"
             ],
             "preparo": [
-              "Rasgue as folhas de alface americana e coloque em uma saladeira.",
-              "Adicione os tomates-cereja inteiros ou cortados ao meio.",
-              "Prepare um molho simples batendo azeite, limão e sal.",
-              "Regue a salada momentos antes de ir à mesa.",
-              "Finalize com as castanhas trituradas para dar textura."
+              "Disponha as fatias de pão em uma assadeira e leve ao forno por 3 minutos para tostar levemente.",
+              "Esfregue o dente de alho cortado sobre a superfície de cada fatia de pão ainda quente.",
+              "Cubra com os tomates picados, regue com azeite e polvilhe orégano e sal.",
+              "Volte ao forno por mais 3 minutos para aquecer o tomate e sirva imediatamente."
             ],
-            "id": "salada-de-folhas-com-tomate-cereja-e-mol-302c34"
+            "id": "bruschetta-simples-de-tomate-e-alho-no-f-054e11"
           },
           {
-            "nome": "Maminha na Pressão com Molho Encorpado",
+            "nome": "Galinhada a Jato em Panela Só",
             "curso": "principal",
-            "tempo": "45 min",
+            "tempo": "30 min",
             "url": "https://www.panelinha.com.br",
-            "porque": "Aproveita as sobras inteligentes ou garante fatias suculentas e práticas.",
+            "porque": "Prato único muito rápido com filé de frango e arroz, gerando zero louça na pia.",
             "tags": [
-              "carne_vermelha",
-              "forno",
+              "frango",
               "rapido"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "1 peça de maminha restante ou nova (~800g)",
-              "1 cebola em rodelas",
-              "1 xícara de molho de tomate",
-              "1/2 xícara de água",
-              "Sal e temperos a gosto"
+              "400g de filé de peito de frango em cubos",
+              "1 xícara de arroz",
+              "1/2 xícara de ervilha congelada",
+              "1 tomate picado",
+              "Cúrcuma e páprica a gosto"
             ],
             "preparo": [
-              "Tempere a maminha com sal e doure rapidamente na pressão com um fio de azeite.",
-              "Acrescente a cebola fatiada ao fundo da panela.",
-              "Despeje o molho de tomate misturado com a água.",
-              "Cozinhe na pressão por 30 minutos.",
-              "Fatie a carne e aproveite o molho espesso gerado no cozimento."
+              "Em uma panela com azeite, doure os cubos de frango temperados com cúrcuma e páprica.",
+              "Adicione o tomate picado e refogue até desmanchar levemente.",
+              "Junte o arroz cru, mexa bem e cubra com duas xícaras de água fervente.",
+              "Abaixe o fogo, tampe a panela e cozinhe por 15 minutos até o arroz secar, adicionando a ervilha nos minutos finais."
             ],
-            "id": "maminha-na-press-o-com-molho-encorpado-7fcde8"
+            "id": "galinhada-a-jato-em-panela-s-b9cecd"
           },
           {
-            "nome": "Frango Xadrez Prático",
+            "nome": "Fraldinha Assada na Airfryer (Reprise Prática)",
             "curso": "principal",
             "tempo": "25 min",
             "url": "https://www.panelinha.com.br",
-            "porque": "Jantar rápido de sexta-feira na frigideira com boa carga de proteína magra.",
+            "porque": "Garante carne vermelha macia e suculenta com o mínimo esforço para a sexta-feira.",
             "tags": [
-              "frango",
-              "rapido",
-              "grelhado"
-            ],
-            "rende_sobra": false,
-            "ingredientes": [
-              "400g de peito de frango em cubos",
-              "1 cebola pequena",
-              "1 pimentão amarelo",
-              "3 colheres de sopa de shoyu",
-              "Azeite e amendoim torrado"
-            ],
-            "preparo": [
-              "Corte o frango em cubos e tempere com um toque de shoyu.",
-              "Aqueça a frigideira com azeite e doure os cubos de frango.",
-              "Junte a cebola e o pimentão amarelo cortados em quadrados.",
-              "Refogue rapidamente até que os vegetais fiquem al dente.",
-              "Acrescente o restante do shoyu e finalize com o amendoim."
-            ],
-            "id": "frango-xadrez-pr-tico-58beed"
-          },
-          {
-            "nome": "Mousse Rápido de Iogurte com Calda de Frutas Vermelhas",
-            "curso": "sobremesa",
-            "tempo": "15 min",
-            "url": "https://www.panelinha.com.br",
-            "porque": "Doce cremoso e equilibrado para encerrar a semana com leveza.",
-            "tags": [
-              "vegetariano",
+              "carne_vermelha",
+              "airfryer",
               "rapido"
             ],
-            "rende_sobra": false,
+            "rende_sobra": true,
             "ingredientes": [
-              "1 copo de iogurte natural",
-              "3 colheres de sopa de leite condensado",
-              "Gelatina incolor dissolvida",
-              "Frutas vermelhas"
+              "800g de fraldinha",
+              "1 colher de sopa de azeite",
+              "Sal grosso e pimenta-do-reino a gosto"
             ],
             "preparo": [
-              "Bata o iogurte e o leite condensado no liquidificador.",
-              "Incorpore a gelatina incolor dissolvida e bata rapidamente.",
-              "Distribua em recipientes individuais e gele por 2 horas.",
-              "Aqueça levemente as frutas vermelhas para formar uma calda.",
-              "Cubra o mousse gelado e sirva."
+              "Pincele o azeite na peça de fraldinha e tempere com sal grosso e pimenta.",
+              "Preaqueça a Airfryer a 200°C por 5 minutos.",
+              "Coloque a carne na cesta e programe por 20 minutos.",
+              "Deixe descansar por 5 minutos antes de fatiar para servir."
             ],
-            "id": "mousse-r-pido-de-iogurte-com-calda-de-fr-5724a5"
+            "id": "fraldinha-assada-na-airfryer-reprise-pr--4c732f"
+          },
+          {
+            "nome": "Gelatina Incrementada com Frutas Frescas",
+            "curso": "sobremesa",
+            "tempo": "10 min",
+            "url": "https://www.tudogostoso.com.br",
+            "porque": "Extremamente leve, refrescante e fácil de preparar com antecedência na geladeira.",
+            "tags": [
+              "rapido",
+              "vegetariano"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "1 caixinha de gelatina sabor morango",
+              "250ml de água fervente",
+              "250ml de água gelada",
+              "1/2 xícara de morangos picados"
+            ],
+            "preparo": [
+              "Dissolva o pó da gelatina na água fervente, mexendo bem até dissolver por completo.",
+              "Adicione a água gelada e misture.",
+              "Distribua os pedaços de morango picados em taças individuais.",
+              "Despeje a mistura líquida da gelatina por cima e leve à geladeira por pelo menos 3 horas."
+            ],
+            "id": "gelatina-incrementada-com-frutas-frescas-3ea600"
           }
         ]
       },
@@ -711,65 +681,62 @@
         "dia": "Sábado",
         "pratos": [
           {
-            "nome": "Palitos de Legumes Assados na Airfryer com Molho de Iogurte",
+            "nome": "Salada de Tomate Rústica com Manjericão e Azeite",
             "curso": "entrada",
+            "tempo": "5 min",
+            "url": "https://www.panelinha.com.br",
+            "porque": "Leve, refrescante e muito rápida para abrir o apetite do fim de semana.",
+            "tags": [
+              "salada",
+              "vegetariano",
+              "rapido"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "3 tomates maduros",
+              "Folhas de manjericão fresco",
+              "Azeite de oliva e sal a gosto"
+            ],
+            "preparo": [
+              "Lave e corte os tomates em gomos médios.",
+              "Disponha em uma travessa rasa junto com as folhas de manjericão higienizadas.",
+              "Tempere com sal e regue com bastante azeite de oliva logo antes de servir."
+            ],
+            "id": "salada-de-tomate-r-stica-com-manjeric-o--76572f"
+          },
+          {
+            "nome": "Filé de Peixe Gergelim na Airfryer",
+            "curso": "principal",
+            "tempo": "20 min",
+            "url": "https://www.tudogostoso.com.br",
+            "porque": "O único prato de peixe da semana: sem cheiro de fritura e preparado de forma leve.",
+            "tags": [
+              "peixe",
+              "airfryer",
+              "rapido",
+              "low_carb"
+            ],
+            "rende_sobra": false,
+            "ingredientes": [
+              "2 filés de pescada ou tilápia",
+              "2 colheres de sopa de gergelim branco ou preto",
+              "Suco de 1/2 limão",
+              "Azeite e sal a gosto"
+            ],
+            "preparo": [
+              "Tempere os filés de peixe com o suco de limão e sal.",
+              "Pincele um fio de azeite em cada filé e pressione o gergelim de ambos os lados para fixar.",
+              "Coloque na cesta da Airfryer preaquecida a 190°C.",
+              "Asse por 12 a 15 minutos até que o peixe esteja cozido e o gergelim dourado."
+            ],
+            "id": "fil-de-peixe-gergelim-na-airfryer-5b3487"
+          },
+          {
+            "nome": "Hambúrguer Caseiro com Brócolis na Airfryer (Reprise)",
+            "curso": "principal",
             "tempo": "20 min",
             "url": "https://www.panelinha.com.br",
-            "porque": "Entrada crocante e saudável feita sem óleo na Airfryer.",
-            "tags": [
-              "vegetariano",
-              "airfryer",
-              "rapido"
-            ],
-            "rende_sobra": false,
-            "ingredientes": [
-              "1 cenoura e 1 abobrinha em palitos",
-              "1 colher de sopa de azeite",
-              "Sal e ervas secas",
-              "1/2 copo de iogurte natural"
-            ],
-            "preparo": [
-              "Corte os legumes em formato de palitos.",
-              "Tempere com azeite, sal e ervas secas.",
-              "Asse na Airfryer a 200°C por 12 minutos.",
-              "Prepare o molho misturando iogurte com sal e ervas.",
-              "Sirve quente com o molho ao lado."
-            ],
-            "id": "palitos-de-legumes-assados-na-airfryer-c-513da6"
-          },
-          {
-            "nome": "Carne de Panela com Batata e Cenoura",
-            "curso": "principal",
-            "tempo": "45 min",
-            "url": "https://www.panelinha.com.br",
-            "porque": "Prato reconfortante de fim de semana com excelente aproveitamento.",
-            "tags": [
-              "carne_vermelha",
-              "forno",
-              "rapido"
-            ],
-            "rende_sobra": true,
-            "ingredientes": [
-              "600g de acém em cubos",
-              "Batatas e cenouras picadas",
-              "Cebola e alho refogados",
-              "Caldo de carne natural"
-            ],
-            "preparo": [
-              "Doure a carne na pressão com um fio de azeite.",
-              "Adicione cebola, alho e o caldo de carne.",
-              "Cozinhe na pressão por 25 minutos.",
-              "Abra, acrescente batatas e cenouras e termine de cozinhar.",
-              "Sirve bem quente com o caldo engrossado."
-            ],
-            "id": "carne-de-panela-com-batata-e-cenoura-33b728"
-          },
-          {
-            "nome": "Rosbife de Lagarto na Airfryer",
-            "curso": "principal",
-            "tempo": "40 min",
-            "url": "https://www.panelinha.com.br",
-            "porque": "Prático, limpo e rende fatias suculentas para o almoço ou jantar.",
+            "porque": "Prático, suculento e excelente para aproveitar o sábado sem complicações na cozinha.",
             "tags": [
               "carne_vermelha",
               "airfryer",
@@ -777,43 +744,40 @@
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "Peça de lagarto de 800g",
-              "Azeite, páprica, sal e alho",
-              "Pimenta-do-reino"
+              "400g de acém moído",
+              "1 xícara de brócolis picado bem miúdo",
+              "Azeite, sal e pimenta-do-reino a gosto"
             ],
             "preparo": [
-              "Tempere o lagarto com sal, alho, páprica e pimenta.",
-              "Pincele azeite por toda a extensão da carne.",
-              "Coloque na Airfryer a 200°C por 25 minutos.",
-              "Deixe descansar alguns minutos antes de fatiar.",
-              "Sirve em fatias finas."
+              "Misture a carne moída com o brócolis picado, o sal e a pimenta-do-reino.",
+              "Modele dois hambúrgueres grossos e pincele azeite levemente.",
+              "Asse na Airfryer a 200°C por cerca de 12 minutos até o ponto desejado."
             ],
-            "id": "rosbife-de-lagarto-na-airfryer-571193"
+            "id": "hamb-rguer-caseiro-com-br-colis-na-airfr-2b7486"
           },
           {
-            "nome": "Banana Caramelizada na Frigideira com Canela",
+            "nome": "Abacaxi Assado com Mel e Hortelã na Airfryer",
             "curso": "sobremesa",
-            "tempo": "10 min",
+            "tempo": "12 min",
             "url": "https://www.panelinha.com.br",
-            "porque": "Sobremesa rápida de frigideira com toque aconchegante.",
+            "porque": "Sobremesa leve, aromática e muito fácil para fechar o jantar de sábado.",
             "tags": [
-              "vegetariano",
-              "rapido"
+              "airfryer",
+              "rapido",
+              "vegetariano"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "2 bananas nanicas",
-              "1 colher de chá de manteiga",
-              "Açúcar mascavo e canela"
+              "4 rodelas de abacaxi",
+              "2 colheres de sopa de mel",
+              "Folhas de hortelã picadas"
             ],
             "preparo": [
-              "Corte as bananas ao meio no sentido do comprimento.",
-              "Derreta a manteiga na frigideira em fogo médio.",
-              "Coloque as bananas, polvilhe açúcar mascavo e canela.",
-              "Doure de ambos os lados até caramelizar.",
-              "Sirve imediatamente."
+              "Pincele mel nas rodelas de abacaxi.",
+              "Leve à Airfryer a 180°C por 10 minutos.",
+              "Decore com folhas de hortelã fresca picada antes de servir."
             ],
-            "id": "banana-caramelizada-na-frigideira-com-ca-b57eb4"
+            "id": "abacaxi-assado-com-mel-e-hortel-na-airfr-255089"
           }
         ]
       },
@@ -821,169 +785,159 @@
         "dia": "Domingo",
         "pratos": [
           {
-            "nome": "Bruschettas de Tomate e Manjericão no Forno",
+            "nome": "Mix de Folhas Verdes com Tomate-Cereja e Limão Siciliano",
             "curso": "entrada",
-            "tempo": "15 min",
-            "url": "https://www.panelinha.com.br",
-            "porque": "Entrada clássica de forno para um jantar descontraído de domingo.",
+            "tempo": "5 min",
+            "url": "https://www.receitas.globo.com",
+            "porque": "Entrada clássica, fresca e rápida para o almoço ou jantar de domingo.",
             "tags": [
+              "salada",
               "vegetariano",
-              "forno",
-              "rapido"
+              "rapido",
+              "low_carb"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "Fatias de pão italiano",
-              "Tomates picados",
-              "Alho, manjericão e azeite"
+              "2 xícaras de folhas verdes",
+              "8 tomates-cereja",
+              "Azeite, limão siciliano e sal a gosto"
             ],
             "preparo": [
-              "Leve o pão ao forno por 5 minutos para tostar levemente.",
-              "Esfregue alho nas fatias quentes.",
-              "Misture tomates picados com azeite, sal e manjericão.",
-              "Cubra o pão com a mistura de tomates.",
-              "Sirve logo em seguida."
+              "Lave e seque as folhas verdes e os tomates-cereja.",
+              "Misture em uma travessa e tempere com azeite, suco de limão siciliano e sal na hora de servir."
             ],
-            "id": "bruschettas-de-tomate-e-manjeric-o-no-fo-8f1d22"
+            "id": "mix-de-folhas-verdes-com-tomate-cereja-e-4672c7"
           },
           {
-            "nome": "Bife à Parmegiana de Forno",
+            "nome": "Escondidinho de Mandioca com Carne Moída (Reprise)",
             "curso": "principal",
             "tempo": "35 min",
-            "url": "https://www.panelinha.com.br",
-            "porque": "Fechando o domingo com carne vermelha saborosa assada no forno sem fritura.",
+            "url": "https://www.tudogostoso.com.br",
+            "porque": "Prato reconfortante de domingo que une carne vermelha e mandioca cremosa.",
             "tags": [
               "carne_vermelha",
               "forno",
               "rapido"
             ],
-            "rende_sobra": false,
+            "rende_sobra": true,
             "ingredientes": [
-              "4 bifes de carne macia",
-              "Molho de tomate caseiro",
-              "Queijo muçarela ralado e orégano"
+              "500g de mandioca cozida",
+              "350g de carne moída refogada",
+              "1 colher de sopa de manteiga",
+              "1/2 xícara de leite",
+              "Queijo ralado para cobrir"
             ],
             "preparo": [
-              "Tempere os bifes e grelhe rapidamente na frigideira.",
-              "Transfira para uma travessa refratária.",
-              "Cubra com molho de tomate e queijo muçarela.",
-              "Polvilhe orégano por cima.",
-              "Leve ao forno a 200°C por 10 minutos para gratinar."
+              "Amasse a mandioca cozida com a manteiga e o leite para fazer o purê.",
+              "Monte em uma travessa alternando camadas de purê e carne moída refogada.",
+              "Cubra com queijo ralado e leve ao forno a 200°C por 15 minutos para gratinar."
             ],
-            "id": "bife-parmegiana-de-forno-f909e9"
+            "id": "escondidinho-de-mandioca-com-carne-mo-da-54afe4"
           },
           {
-            "nome": "Lombo Braseado com Maçã e Cebola",
+            "nome": "Picadinho de Carne com Legumes e Purê de Batata",
             "curso": "principal",
-            "tempo": "45 min",
+            "tempo": "35 min",
             "url": "https://www.panelinha.com.br",
-            "porque": "Opção suína elegante e agridoce para variar o cardápio dominical.",
+            "porque": "Encerra a semana com um clássico saboroso de carne bovina em cubos com legumes.",
             "tags": [
-              "porco",
-              "forno"
+              "carne_vermelha",
+              "rapido"
             ],
             "rende_sobra": true,
             "ingredientes": [
-              "Peça de lombo suíno",
-              "Maçãs e cebolas em gomos",
-              "Caldo de carne e azeite"
+              "500g de coxão mole em cubos",
+              "2 batatas",
+              "1 cenoura",
+              "Cebola, alho e tomate picados"
             ],
             "preparo": [
-              "Tempere o lombo e doure na panela com azeite.",
-              "Adicione gomos de maçã e cebola ao redor.",
-              "Despeje o caldo de carne e tampe.",
-              "Cozinhe em fogo médio por 30 minutos.",
-              "Fatie e sirva com os acompanhamentos."
+              "Refogue a cebola, o alho e a carne em cubos até dourar levemente.",
+              "Adicione o tomate, a cenoura e cubra com água, cozinhando por 20 minutos.",
+              "Sirva acompanhado de purê de batata fresco."
             ],
-            "id": "lombo-braseado-com-ma-e-cebola-30756f"
+            "id": "picadinho-de-carne-com-legumes-e-pur-de--f23776"
           },
           {
-            "nome": "Salada de Frutas Frescas com Hortelã e Raspas de Limão",
+            "nome": "Frutas Grelhadas com Canela e Sorvete de Creme",
             "curso": "sobremesa",
-            "tempo": "15 min",
-            "url": "https://www.panelinha.com.br",
-            "porque": "Leve e refrescante para encerrar a semana com notas cítricas.",
+            "tempo": "10 min",
+            "url": "https://www.receitas.globo.com",
+            "porque": "Sobremesa agridoce reconfortante para finalizar o domingo com chave de ouro.",
             "tags": [
-              "vegetariano",
-              "rapido"
+              "rapido",
+              "vegetariano"
             ],
             "rende_sobra": false,
             "ingredientes": [
-              "Frutas variadas picadas",
-              "Folhas de hortelã",
-              "Raspas e suco de limão"
+              "2 bananas nanicas",
+              "Canela em pó",
+              "2 bolas de sorvete de creme",
+              "1 colher de chá de manteiga"
             ],
             "preparo": [
-              "Pique as frutas da estação escolhidas.",
-              "Misture em uma tigela grande.",
-              "Tempere com suco e raspas de limão.",
-              "Incorpore folhas de hortelã rasgadas.",
-              "Sirve fresca."
+              "Doure as bananas cortadas ao meio na frigideira com manteiga.",
+              "Polvilhe canela em pó e sirva quente com uma bola de sorvete de creme."
             ],
-            "id": "salada-de-frutas-frescas-com-hortel-e-ra-6e892b"
+            "id": "frutas-grelhadas-com-canela-e-sorvete-de-b38ebb"
           }
         ]
       }
     ],
     "lista_compras": {
       "Proteínas": [
-        "1 kg de maminha",
-        "1,2 kg de acém em cubos",
-        "900g de filé de frango",
-        "1 kg de coxas e sobrecoxas de frango",
-        "1,6 kg de lagarto bovino",
-        "1,2 kg de lombo suíno em peça",
-        "800g de patinho em cubos",
-        "8 bifes de carne vermelha macia (alcatra ou patinho)"
+        "1,8 kg de Fraldinha",
+        "700g de Acém moído",
+        "200g de Costela bovina moída",
+        "500g de Patinho moído",
+        "500g de Coxão mole em cubos",
+        "400g de Filé de peito de frango",
+        "4 Sobrecoxas de frango",
+        "2 filés de pescada ou tilápia"
       ],
       "Legumes e verduras": [
-        "2 maços de mix de folhas verdes / alface americana",
-        "4 xícaras de tomates-cereja",
-        "3 pepinos japoneses",
-        "3 cenouras",
-        "2 abobrinhas italianas",
-        "3 cebolas grandes",
-        "2 pimentões vermelhos",
-        "2 pimentões verdes",
-        "1 pimentão amarelo",
-        "Cabeças de alho",
-        "Batatas médias (aprox. 1 kg)",
-        "1 abóbora japonesa",
-        "1 maço de floretes de brócolis",
-        "Tomates maduros"
+        "1 kg de Tomates maduros",
+        "2 xícaras de Tomates-cereja",
+        "3 Cebolas grandes",
+        "2 Cabeças de alho",
+        "1kg de Mandioca cozida",
+        "1 kg de Batatas",
+        "2 Cenouras",
+        "1 Pepino japonês",
+        "1 maço de Brócolis",
+        "1 Abóbora japonesa pequena",
+        "2 Bananas-da-terra",
+        "Pores de Mix de folhas verdes (alface e rúcula)",
+        "1 maço de Manjericão fresco e hortelã"
       ],
       "Hortifruti": [
-        "Castanhas variadas",
-        "Abacaxi",
-        "Manga",
-        "Morangos",
-        "Melão",
-        "Uvas sem caroço",
-        "Bananas nanicas (cacho)",
-        "Maçãs",
-        "Limões",
-        "Hortelã fresca e ervas finas"
+        "Bananas nanicas",
+        "1 Abacaxi",
+        "Morangos frescos",
+        "Limões e Limão siciliano"
       ],
       "Mercearia e despensa": [
         "Azeite de oliva",
-        "Vinagre de arroz",
-        "Molho shoyu",
-        "Molho inglês",
-        "Extrato de tomate e molho de tomate caseiro",
-        "Lata de tomate pelado",
-        "Vinagre",
-        "Açúcar mascavo",
-        "Amendoim torrado",
-        "Gergelim torrado",
-        "Iogurte natural",
-        "Leite condensado",
-        "Gelatina incolor",
-        "Frutas vermelhas congeladas ou frescas",
-        "Pão italiano",
+        "Manteiga",
+        "Sal grosso e sal fino",
+        "Pimenta-do-reino e pimenta síria",
+        "Cúrcuma e páprica",
+        "Canela em pó",
+        "Mel",
+        "Molho de soja",
+        "Farinha de rosca",
+        "Arroz",
+        "Ervilha congelada",
+        "Pães sírios",
+        "Pão francês ou italiano",
         "Queijo muçarela ralado",
-        "Páprica doce",
-        "Cominho, gergibre ralado e canela em pó",
-        "Vinho tinto seco (pequena quantidade para cozimento)"
+        "Iogurte natural desnatado",
+        "Leite",
+        "Gergelim",
+        "Cacau em pó",
+        "Açúcar mascavo",
+        "Gelatina sabor morango",
+        "Sorvete de creme"
       ]
     }
   }
