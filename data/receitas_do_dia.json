@@ -1,147 +1,121 @@
 {
-  "gerado_em": "21/12/2026",
+  "gerado_em": "22/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "21/12/2026",
-    "dia_semana": "segunda",
+    "data": "22/12/2026",
+    "dia_semana": "terça",
     "pratos": [
       {
-        "nome": "Fraldinha assada na Air Fryer",
-        "curso": "principal",
-        "tempo": "25 min",
-        "url": "https://panelinha.com.br/receita/fraldinha-assada-na-air-fryer",
-        "porque": "Atende perfeitamente à preferência do casal por carne vermelha com preparo rápido na Air Fryer e excelente sobra para o dia seguinte.",
-        "tags": [
-          "carne_vermelha",
-          "airfryer",
-          "rapido"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "1 peça de fraldinha (~800g)",
-          "1 colher (sopa) de sal grosso",
-          "1 colher (sopa) de azeite",
-          "Pimenta-do-reino moída na hora a gosto"
-        ],
-        "preparo": [
-          "Seque bem a peça de fraldinha com papel-toalha para garantir que o tempero grude.",
-          "Tempere a carne de todos os lados com o azeite, a pimenta-do-reino e o sal grosso.",
-          "Preaqueça a Air Fryer a 200 ºC por cerca de 5 minutos.",
-          "Coloque a fraldinha no cesto e programe para assar por 20 minutos para o ponto ideal.",
-          "Retire a carne, deixe descansar por 5 minutos antes de fatiar contra as fibras para servir."
-        ],
-        "id": "fraldinha-assada-na-air-fryer-962d41"
-      },
-      {
-        "nome": "Hambúrguer com brócolis na Air Fryer",
-        "curso": "principal",
-        "tempo": "20 min",
-        "url": "https://panelinha.com.br/receita/hamburguer-com-brocolis-na-air-fryer",
-        "porque": "Prático, sem fumaça na cozinha e une carne vermelha suculenta com brócolis equilibrado em minutos.",
-        "tags": [
-          "carne_vermelha",
-          "airfryer",
-          "rapido"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "360g de carne moída (acém ou fraldinha)",
-          "1 xícara de floretes de brócolis",
-          "1 colher (chá) de azeite",
-          "Sal e pimenta-do-reino a gosto"
-        ],
-        "preparo": [
-          "Modele a carne moída em discos altos e firmes, fazendo uma leve marca no centro de cada um.",
-          "Lave e seque bem os floretes de brócolis, envolvendo-os com o azeite, sal e pimenta.",
-          "Coloque os hambúrgueres e o brócolis no cesto da Air Fryer pré-aquecida a 200 ºC.",
-          "Programe por cerca de 10 a 12 minutos, abrindo na metade do tempo para virar o hambúrguer.",
-          "Retire quando a carne estiver dourada por fora e suculenta por dentro."
-        ],
-        "id": "hamb-rguer-com-br-colis-na-air-fryer-a1fca4"
-      },
-      {
-        "nome": "Frango Xadrez rápido",
-        "curso": "principal",
-        "tempo": "25 min",
-        "url": "https://panelinha.com.br/receita/frango-xadrez",
-        "porque": "Refogado ágil de frigideira que traz frango magro combinado com legumes frescos e excelente rendimento.",
-        "tags": [
-          "frango",
-          "rapido",
-          "equilibrado"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "400g de peito de frango em cubos",
-          "1 pimentão vermelho em cubos",
-          "1 cebola pequena picada",
-          "3 colheres (sopa) de molho shoyu",
-          "1 colher (sopa) de óleo"
-        ],
-        "preparo": [
-          "Tempere os cubos de frango com uma pitada de sal e pimenta-do-reino.",
-          "Aqueça uma frigideira grande ou wok com o óleo em fogo alto.",
-          "Refogue a cebola e o pimentão por 2 minutos até ficarem levemente macios.",
-          "Acrescente os cubos de frango e cozinhe por mais 5 minutos mexendo até dourarem.",
-          "Adicione o molho shoyu, misture bem para incorporar os sabores e sirva quente."
-        ],
-        "id": "frango-xadrez-r-pido-87ab6a"
-      },
-      {
-        "nome": "Mix de folhas verdes com tomate sweet grape e molho de iogurte",
+        "nome": "Bruschettas de tomate fresco e manjericão",
         "curso": "entrada",
-        "tempo": "10 min",
-        "url": "https://panelinha.com.br/receita/mix-de-folhas-verdes-com-tomate-sweet-grape-e-molho-de-iogurte",
-        "porque": "Entrada leve, refrescante e ultra-rápida de montar, ideal para abrir o apetite sem pesar.",
+        "tempo": "15 min",
+        "url": "https://receitas.globo.com/ana-maria-braga/",
+        "porque": "Entrada rápida e charmosa que vai ao forno sem fritura, abrindo o apetite do casal perfeitamente.",
         "tags": [
-          "salada",
-          "vegetariano",
-          "rapido"
+          "forno",
+          "rapido",
+          "vegetariano"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 xícaras de mix de folhas verdes higienizadas",
-          "1 xícara de tomates sweet grape cortados ao meio",
-          "2 colheres (sopa) de iogurte natural",
-          "1 colher (chá) de azeite",
-          "Suco de meio limão e sal a gosto"
+          "4 fatias de pão italiano",
+          "2 tomates maduros picados sem sementes",
+          "1 dente de alho cortado ao meio",
+          "Azeite de oliva a gosto",
+          "Folhas de manjericão fresco a gosto",
+          "Sal a gosto"
         ],
         "preparo": [
-          "Disponha o mix de folhas verdes e os tomates sweet grape em uma tigela de salada.",
-          "Em uma tigelinha auxiliar, misture o iogurte natural, o azeite, o suco de limão e o sal.",
-          "Bata levemente com um garfo até emulsionar o molho.",
-          "Despeje o molho sobre as folhas apenas na hora de servir para manter a crocância."
+          "Corte o pão italiano em fatias médias e leve ao forno preaquecido por cerca de 5 minutos para tostar levemente.",
+          "Friccione o dente de alho cortado sobre a superfície das fatias de pão ainda quentes.",
+          "Em uma tigela, misture os tomates picados com azeite, sal e as folhas de manjericão rasgadas.",
+          "Distribua a mistura de tomates sobre as fatias de pão tostadas e sirva em seguida."
         ],
-        "id": "mix-de-folhas-verdes-com-tomate-sweet-gr-780178"
+        "id": "bruschettas-de-tomate-fresco-e-manjeric--95a05c"
       },
       {
-        "nome": "Bolo de copinho de micro-ondas",
+        "nome": "Carne moída acebolada com pimenta síria",
+        "curso": "principal",
+        "tempo": "25 min",
+        "url": "https://panelinha.com.br",
+        "porque": "Prato clássico de carne vermelha muito rápido na frigideira, gerando ótima sobra para o almoço seguinte.",
+        "tags": [
+          "carne_vermelha",
+          "rapido",
+          "grelhado"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "400g de patinho moído",
+          "1 cebola grande em meias-luas",
+          "2 dentes de alho picados",
+          "1 colher de sopa de azeite",
+          "1 pitada generosa de pimenta síria",
+          "Sal a gosto"
+        ],
+        "preparo": [
+          "Aqueça o azeite em uma frigideira grande em fogo alto e refogue a cebola até murchar e dourar levemente.",
+          "Adicione o alho picado e mexa por 1 minuto até perfumar.",
+          "Acrescente a carne moída, temperando com sal e pimenta síria, soltando os torrões com uma colher.",
+          "Deixe cozinhar até que a carne esteja completamente cozida e levemente dourada, ajustando o sal se necessário antes de servir."
+        ],
+        "id": "carne-mo-da-acebolada-com-pimenta-s-ria-d54bc8"
+      },
+      {
+        "nome": "Carne de panela com batata e cenoura na pressão",
+        "curso": "principal",
+        "tempo": "40 min",
+        "url": "https://panelinha.com.br/home/cozinha-pratica",
+        "porque": "A carne vermelha preferida do casal em um preparo macio na pressão que rende uma marmita excelente.",
+        "tags": [
+          "carne_vermelha",
+          "forno",
+          "rapido"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "500g de acém em cubos",
+          "4 batatas-bolinha cortadas ao meio",
+          "2 cenouras em rodelas grossas",
+          "1 cebola picada",
+          "2 dentes de alho picados",
+          "2 colheres de sopa de extrato de tomate",
+          "1 folha de louro",
+          "1 colher de sopa de azeite",
+          "Sal e cominho a gosto"
+        ],
+        "preparo": [
+          "Aqueça o azeite na panela de pressão e doure os cubos de acém de todos os lados.",
+          "Adicione a cebola e o alho, refogando até murchar, e junte o extrato de tomate, o cominho e o louro.",
+          "Cubra com água quente, feche a panela e deixe cozinhar por 25 minutos após pegar pressão.",
+          "Espere a pressão sair, abra a panela, adicione as batatas e as cenouras, e deixe cozinhar sem pressão até os legumes ficarem macios."
+        ],
+        "id": "carne-de-panela-com-batata-e-cenoura-na--ca6ffd"
+      },
+      {
+        "nome": "Banana caramelizada na frigideira com canela e queijo branco",
         "curso": "sobremesa",
-        "tempo": "5 min",
-        "url": "https://panelinha.com.br/receita/bolo-de-caneca",
-        "porque": "Sobremesa expressa em porção exata para o casal, sem sobras na geladeira e feita em minutos.",
+        "tempo": "10 min",
+        "url": "https://www.tudogostoso.com.br",
+        "porque": "Sobremesa tipicamente brasileira de preparo rápido na frigideira, equilibrando o doce da fruta com queijo.",
         "tags": [
           "rapido",
-          "vegetariano",
-          "doce"
+          "vegetariano"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "4 colheres (sopa) de farinha de trigo",
-          "3 colheres (sopa) de açúcar",
-          "2 colheres (sopa) de cacau em pó",
-          "3 colheres (sopa) de leite",
-          "2 colheres (sopa) de óleo",
-          "1 colher (café) de fermento em pó"
+          "2 bananas nanicas maduras cortadas ao meio no sentido do comprimento",
+          "1 colher de chá de manteiga",
+          "Canela em pó a gosto",
+          "50g de queijo minas frescal em fatias finas"
         ],
         "preparo": [
-          "Em uma tigela pequena ou caneca própria para micro-ondas, coloque os ingredientes secos e misture bem.",
-          "Adicione o leite e o óleo, mexendo com um garfo até obter uma massa lisa e homogênea.",
-          "Incorpore o fermento delicadamente por último.",
-          "Leve ao micro-ondas em potência alta por cerca de 2 minutos a 2 minutos e meio.",
-          "Retire com cuidado e sirva morno."
+          "Aqueça a manteiga em uma frigideira antiaderente em fogo médio.",
+          "Coloque as fatias de banana e polvilhe a canela por cima.",
+          "Deixe dourar por cerca de 3 minutos de cada vez, até que fiquem macias e levemente caramelizadas.",
+          "Sirva as bananas quentes acompanhadas das fatias de queijo minas frescal."
         ],
-        "id": "bolo-de-copinho-de-micro-ondas-bb2649"
+        "id": "banana-caramelizada-na-frigideira-com-ca-9693e3"
       }
     ]
   },

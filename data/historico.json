@@ -1,26 +1,5 @@
 [
   {
-    "id": "ambrosia-de-leite-condensado-micro-ondas-80ee2a",
-    "titulo": "Ambrosia de Leite Condensado (micro-ondas)",
-    "tags": [
-      "sobremesa",
-      "rapido",
-      "doce"
-    ],
-    "data": "06/09/2026"
-  },
-  {
-    "id": "carne-de-panela-com-legumes-cenoura-e-ba-a765f9",
-    "titulo": "Carne de Panela com Legumes (cenoura e batata)",
-    "tags": [
-      "carne_vermelha",
-      "panela_de_pressao",
-      "equilibrio",
-      "rende_sobra"
-    ],
-    "data": "06/09/2026"
-  },
-  {
     "id": "pernil-assado-desfiado-com-pur-de-mandio-0b430c",
     "titulo": "Pernil Assado Desfiado com Purê de Mandioca",
     "tags": [
@@ -5051,5 +5030,24 @@
       "doce"
     ],
     "data": "21/12/2026"
+  },
+  {
+    "id": "bruschettas-de-tomate-fresco-e-manjeric--95a05c",
+    "titulo": "Bruschettas de tomate fresco e manjericão",
+    "tags": [
+      "forno",
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "22/12/2026"
+  },
+  {
+    "id": "banana-caramelizada-na-frigideira-com-ca-9693e3",
+    "titulo": "Banana caramelizada na frigideira com canela e queijo branco",
+    "tags": [
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "22/12/2026"
   }
 ]
