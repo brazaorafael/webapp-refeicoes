@@ -1,48 +1,5 @@
 [
   {
-    "id": "pernil-assado-desfiado-com-pur-de-mandio-0b430c",
-    "titulo": "Pernil Assado Desfiado com Purê de Mandioca",
-    "tags": [
-      "porco",
-      "forno",
-      "equilibrio",
-      "rende_sobra"
-    ],
-    "data": "06/09/2026"
-  },
-  {
-    "id": "dadinhos-de-tapioca-assados-com-geleia-d-51089c",
-    "titulo": "Dadinhos de Tapioca Assados com Geleia de Pimenta",
-    "tags": [
-      "vegetariano",
-      "forno",
-      "rapido"
-    ],
-    "data": "06/09/2026"
-  },
-  {
-    "id": "fil-mignon-su-no-grelhado-com-molho-agri-a66e82",
-    "titulo": "Filé Mignon Suíno Grelhado com Molho Agridoce e Arroz de Couve-Flor",
-    "tags": [
-      "porco",
-      "grelhado",
-      "low_carb",
-      "rapido"
-    ],
-    "data": "06/09/2026"
-  },
-  {
-    "id": "pa-oca-de-carne-seca-com-arroz-branco-e--32b5cc",
-    "titulo": "Paçoca de Carne Seca com Arroz Branco e Couve Refogada",
-    "tags": [
-      "carne_vermelha",
-      "refogado",
-      "rapido",
-      "equilibrio"
-    ],
-    "data": "06/09/2026"
-  },
-  {
     "id": "frango-milanesa-assado-na-airfryer-com-p-4e11d8",
     "titulo": "Frango à Milanesa Assado na Airfryer com Purê de Batata",
     "tags": [
@@ -5049,5 +5006,43 @@
       "vegetariano"
     ],
     "data": "22/12/2026"
+  },
+  {
+    "id": "carne-mo-da-com-pimenta-s-ria-e-cebolas--3ce5b0",
+    "titulo": "Carne moída com pimenta síria e cebolas em meias-luas",
+    "tags": [
+      "carne_vermelha",
+      "rapido"
+    ],
+    "data": "23/12/2026"
+  },
+  {
+    "id": "coxinha-da-asa-de-frango-crocante-com-fu-a9f57b",
+    "titulo": "Coxinha da asa de frango crocante com fubá na Airfryer",
+    "tags": [
+      "frango",
+      "airfryer",
+      "rapido"
+    ],
+    "data": "23/12/2026"
+  },
+  {
+    "id": "salada-de-folhas-verdes-com-cubos-de-que-a21d57",
+    "titulo": "Salada de folhas verdes com cubos de queijo branco e tomate-cereja",
+    "tags": [
+      "salada",
+      "vegetariano",
+      "rapido"
+    ],
+    "data": "23/12/2026"
+  },
+  {
+    "id": "doce-de-copinho-com-iogurte-frutas-verme-3004ad",
+    "titulo": "Doce de copinho com iogurte, frutas vermelhas e mel",
+    "tags": [
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "23/12/2026"
   }
 ]
