@@ -1,71 +1,70 @@
 {
-  "gerado_em": "23/12/2026",
+  "gerado_em": "24/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "23/12/2026",
-    "dia_semana": "quarta",
+    "data": "24/12/2026",
+    "dia_semana": "quinta",
     "pratos": [
       {
-        "nome": "Carne moída com pimenta síria e cebolas em meias-luas",
+        "nome": "Fraldinha assada na Air Fryer",
         "curso": "principal",
         "tempo": "25 min",
-        "url": "https://panelinha.com.br",
-        "porque": "Prato de carne vermelha magra extremamente saboroso e rápido, perfeito para render sobras para o dia seguinte.",
+        "url": "https://www.panelinha.com.br/receita/fraldinha-assada-air-fryer",
+        "porque": "Praticidade total com carne vermelha suculenta e zero sujeira na cozinha.",
         "tags": [
           "carne_vermelha",
+          "airfryer",
           "rapido"
         ],
         "rende_sobra": true,
         "ingredientes": [
-          "500g de patinho moído",
-          "2 cebolas grandes cortadas em meias-luas",
-          "1 colher de chá de pimenta síria",
-          "2 colheres de sopa de azeite",
-          "Sal e pimenta-do-reino a gosto"
+          "1 peça pequena de fraldinha (~600g)",
+          "1 colher de sopa de azeite",
+          "Sal grosso a gosto",
+          "Pimenta-do-reino moída na hora a gosto"
         ],
         "preparo": [
-          "Aqueça metade do azeite em uma frigideira grande em fogo médio.",
-          "Adicione a carne moída e refogue, mexendo para desfolhar, até dourar.",
-          "Retire a carne da frigideira e reserve em um prato.",
-          "Na mesma frigideira, adicione o restante do azeite e refogue as cebolas até dourarem bem.",
-          "Volte a carne para a frigideira, tempere com a pimenta síria, sal e pimenta, misture bem e sirva quente."
+          "Seque bem a peça de fraldinha com papel-toalha e tempere com o azeite e a pimenta-do-reino.",
+          "Espalhe uma camada fina de sal grosso por toda a superfície da carne.",
+          "Preaqueça a Air Fryer a 200 °C por 5 minutos.",
+          "Coloque a fraldinha na cesta e asse por cerca de 20 minutos, virando na metade do tempo para dourar por igual.",
+          "Retire da Air Fryer, deixe descansar por 5 minutos antes de fatiar para reter os sumos."
         ],
-        "id": "carne-mo-da-com-pimenta-s-ria-e-cebolas--3ce5b0"
+        "id": "fraldinha-assada-na-air-fryer-962d41"
       },
       {
-        "nome": "Coxinha da asa de frango crocante com fubá na Airfryer",
+        "nome": "Hambúrguer artesanal na Air Fryer",
         "curso": "principal",
-        "tempo": "30 min",
-        "url": "https://panelinha.com.br/home/cozinha-pratica",
-        "porque": "Garante uma proteína suculenta e com casquinha crocante sem usar óleo ou sujar o fogão.",
+        "tempo": "20 min",
+        "url": "https://www.panelinha.com.br/receita/hamburguer-artesanal-air-fryer",
+        "porque": "Combina carne vermelha saborosa com preparo rápido na Airfryer e excelente rendimento.",
         "tags": [
-          "frango",
+          "carne_vermelha",
           "airfryer",
           "rapido"
         ],
-        "rende_sobra": false,
+        "rende_sobra": true,
         "ingredientes": [
-          "8 coxinhas da asa de frango",
-          "2 colheres de sopa de fubá mimoso",
+          "400g de acém moído",
+          "200g de costela bovina moída",
           "1 colher de sopa de azeite",
-          "1 colher de chá de páprica doce",
-          "Sal a gosto"
+          "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Seque bem as coxinhas da asa com papel-toalha.",
-          "Em uma tigela, tempere o frango com o azeite, a páprica e o sal.",
-          "Polvilhe o fubá sobre asinhas, garantindo que fiquem bem cobertas por uma camada fina.",
-          "Disponha as coxinhas na cesta da Airfryer sem sobrepor muito.",
-          "Programe a 200°C por cerca de 25 minutos, virando na metade do tempo para dourar por igual."
+          "Misture as carnes moídas delicadamente em uma tigela, sem apertar muito para não compactar.",
+          "Divida a carne em porções iguais e modele os discos de hambúrguer com cerca de 2 dedos de altura.",
+          "Pincele azeite em ambos os lados dos discos e tempere com sal e pimenta-do-reino.",
+          "Coloque os hambúrgueres na cesta da Air Fryer preaquecida a 200 °C.",
+          "Programe por 10 a 12 minutos para o ponto ao ponto, virando na metade do tempo."
         ],
-        "id": "coxinha-da-asa-de-frango-crocante-com-fu-a9f57b"
+        "id": "hamb-rguer-artesanal-na-air-fryer-4b9695"
       },
       {
-        "nome": "Salada de folhas verdes com cubos de queijo branco e tomate-cereja",
+        "nome": "Salada rápida de grão-de-bico",
         "curso": "entrada",
         "tempo": "10 min",
-        "url": "https://www.tudogostoso.com.br",
-        "porque": "Entrada fresca, leve e rápida que traz excelente equilíbrio de micronutrientes para a refeição.",
+        "url": "https://www.panelinha.com.br/receita/salada-rapida-grao-de-bico",
+        "porque": "Entrada refrescante, rica em fibras e proteínas vegetais pronta em minutos sem fogão.",
         "tags": [
           "salada",
           "vegetariano",
@@ -73,46 +72,45 @@
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "2 xícaras de mix de folhas verdes higienizadas",
-          "1 xícara de tomates-cereja cortados ao metades",
-          "100g de queijo minas frescal cortado em cubos pequenos",
-          "2 colheres de sopa de azeite de oliva",
-          "Suco de meio limão e sal a gosto"
+          "1 lata de grão-de-bico em conserva",
+          "Suco de 1/2 limão",
+          "2 colheres de sopa de azeite",
+          "Folhas de manjericão fresco a gosto",
+          "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Lave bem e seque as folhas verdes, rasgando-as grosseiramente se necessário.",
-          "Em uma tigela ou travessa de servir, espalhe o mix de folhas como base.",
-          "Distribua os tomates-cereja cortados e os cubos de queijo branco por cima.",
-          "Em um potinho, emulsione o azeite de oliva com o suco de limão e o sal.",
-          "Regue a salada com o molho momentos antes de servir."
+          "Escorra o grão-de-bico em uma peneira e lave bem em água corrente.",
+          "Transfira os grãos para uma tigela funda.",
+          "Tempere com o azeite, o suco de limão, o sal e a pimenta-do-reino, misturando delicadamente.",
+          "Rasgue as folhas de manjericão grosseiramente com as mãos e adicione à salada.",
+          "Sirva em seguida ou deixe na geladeira por alguns minutos para apurar o sabor."
         ],
-        "id": "salada-de-folhas-verdes-com-cubos-de-que-a21d57"
+        "id": "salada-r-pida-de-gr-o-de-bico-dfce3e"
       },
       {
-        "nome": "Doce de copinho com iogurte, frutas vermelhas e mel",
+        "nome": "Brigadeiro de colher",
         "curso": "sobremesa",
-        "tempo": "10 min",
-        "url": "https://panelinha.com.br",
-        "porque": "Sobremesa individual descomplicada que equilibra o dulçor natural com a leveza do iogurte.",
+        "tempo": "15 min",
+        "url": "https://www.panelinha.com.br/receita/brigadeiro-de-colher",
+        "porque": "Clássico afetivo e muito rápido de preparar na panela para servir em duas cumbucas.",
         "tags": [
-          "rapido",
-          "vegetariano"
+          "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 pote (170g) de iogurte natural",
-          "1/2 xícara de frutas vermelhas (frescas ou descongeladas)",
-          "1 colher de sopa de mel",
-          "Folhas de hortelã para decorar (opcional)"
+          "1 lata de leite condensado",
+          "2 colheres de sopa de cacau em pó",
+          "1 colher de sopa de manteiga",
+          "Chocolate granulado ou raspas para decorar (opcional)"
         ],
         "preparo": [
-          "Separe dois copinhos ou taças individuais para a montagem.",
-          "Distribua metade do iogurte natural no fundo de cada copinho.",
-          "Acrescente uma camada com metade das frutas vermelhas em cada copo.",
-          "Cubra com o restante do iogurte e finalize com o restante das frutas por cima.",
-          "Regue com um fio de mel e decore com folhinhas de hortelã antes de servir."
+          "Em uma panela pequena, coloque o leite condensado, o cacau em pó e a manteiga.",
+          "Misture bem com uma espátula antes de levar ao fogo para dissolver todo o cacau.",
+          "Leve ao fogo médio e mexa sem parar, raspando o fundo e as laterais da panela.",
+          "Assim que começar a soltar do fundo da panela (ponto de colher cremosa), desligue o fogo.",
+          "Distribua em duas cumbucas individuais e sirva morno ou frio."
         ],
-        "id": "doce-de-copinho-com-iogurte-frutas-verme-3004ad"
+        "id": "brigadeiro-de-colher-2d6b98"
       }
     ]
   },

@@ -1,27 +1,5 @@
 [
   {
-    "id": "frango-milanesa-assado-na-airfryer-com-p-4e11d8",
-    "titulo": "Frango à Milanesa Assado na Airfryer com Purê de Batata",
-    "tags": [
-      "frango",
-      "airfryer",
-      "rapido",
-      "equilibrio"
-    ],
-    "data": "06/09/2026"
-  },
-  {
-    "id": "sopa-creme-de-ab-bora-com-gengibre-173e5e",
-    "titulo": "Sopa Creme de Abóbora com Gengibre",
-    "tags": [
-      "sopa",
-      "vegetariano",
-      "rapido",
-      "low_carb"
-    ],
-    "data": "06/09/2026"
-  },
-  {
     "id": "creme-de-abacate-com-lim-o-d9148e",
     "titulo": "Creme de Abacate com Limão",
     "tags": [
@@ -5044,5 +5022,23 @@
       "vegetariano"
     ],
     "data": "23/12/2026"
+  },
+  {
+    "id": "hamb-rguer-artesanal-na-air-fryer-4b9695",
+    "titulo": "Hambúrguer artesanal na Air Fryer",
+    "tags": [
+      "carne_vermelha",
+      "airfryer",
+      "rapido"
+    ],
+    "data": "24/12/2026"
+  },
+  {
+    "id": "brigadeiro-de-colher-2d6b98",
+    "titulo": "Brigadeiro de colher",
+    "tags": [
+      "rapido"
+    ],
+    "data": "24/12/2026"
   }
 ]
