@@ -1,49 +1,5 @@
 [
   {
-    "id": "creme-de-abacate-com-lim-o-d9148e",
-    "titulo": "Creme de Abacate com Limão",
-    "tags": [
-      "fruta",
-      "rapido",
-      "low_carb",
-      "sobremesa"
-    ],
-    "data": "06/09/2026"
-  },
-  {
-    "id": "picanha-na-airfryer-ou-grelhada-com-faro-135a5f",
-    "titulo": "Picanha na Airfryer ou Grelhada com Farofa de Ovos",
-    "tags": [
-      "carne_vermelha",
-      "airfryer",
-      "grelhado",
-      "rapido"
-    ],
-    "data": "06/09/2026"
-  },
-  {
-    "id": "risoto-de-cogumelos-vers-o-express-de7668",
-    "titulo": "Risoto de Cogumelos (versão express)",
-    "tags": [
-      "vegetariano",
-      "massa",
-      "rapido",
-      "equilibrio"
-    ],
-    "data": "06/09/2026"
-  },
-  {
-    "id": "carne-de-sol-na-chapa-com-bai-o-de-dois--fe6a03",
-    "titulo": "Carne de Sol na Chapa com Baião de Dois (simples)",
-    "tags": [
-      "carne_vermelha",
-      "refogado",
-      "rapido",
-      "regional"
-    ],
-    "data": "06/09/2026"
-  },
-  {
     "id": "carpaccio-de-abobrinha-com-lim-o-e-horte-c40ce2",
     "titulo": "Carpaccio de Abobrinha com Limão e Hortelã",
     "tags": [
@@ -5040,5 +4996,43 @@
       "rapido"
     ],
     "data": "24/12/2026"
+  },
+  {
+    "id": "brusquetas-de-tomate-e-manjeric-o-ao-for-63f400",
+    "titulo": "Brusquetas de tomate e manjericão ao forno",
+    "tags": [
+      "vegetariano",
+      "forno",
+      "rapido"
+    ],
+    "data": "25/12/2026"
+  },
+  {
+    "id": "maminha-na-press-o-com-legumes-e064e9",
+    "titulo": "Maminha na pressão com legumes",
+    "tags": [
+      "carne_vermelha",
+      "forno",
+      "rapido"
+    ],
+    "data": "25/12/2026"
+  },
+  {
+    "id": "carne-de-panela-com-batata-e-cenoura-b9ee19",
+    "titulo": "Carne de panela com batata e cenoura",
+    "tags": [
+      "carne_vermelha",
+      "rapido"
+    ],
+    "data": "25/12/2026"
+  },
+  {
+    "id": "tiramis-na-ta-a-f52366",
+    "titulo": "Tiramisù na taça",
+    "tags": [
+      "rapido",
+      "vegetariano"
+    ],
+    "data": "25/12/2026"
   }
 ]

@@ -1,116 +1,119 @@
 {
-  "gerado_em": "24/12/2026",
+  "gerado_em": "25/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "24/12/2026",
-    "dia_semana": "quinta",
+    "data": "25/12/2026",
+    "dia_semana": "sexta",
     "pratos": [
       {
-        "nome": "Fraldinha assada na Air Fryer",
-        "curso": "principal",
-        "tempo": "25 min",
-        "url": "https://www.panelinha.com.br/receita/fraldinha-assada-air-fryer",
-        "porque": "Praticidade total com carne vermelha suculenta e zero sujeira na cozinha.",
-        "tags": [
-          "carne_vermelha",
-          "airfryer",
-          "rapido"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "1 peça pequena de fraldinha (~600g)",
-          "1 colher de sopa de azeite",
-          "Sal grosso a gosto",
-          "Pimenta-do-reino moída na hora a gosto"
-        ],
-        "preparo": [
-          "Seque bem a peça de fraldinha com papel-toalha e tempere com o azeite e a pimenta-do-reino.",
-          "Espalhe uma camada fina de sal grosso por toda a superfície da carne.",
-          "Preaqueça a Air Fryer a 200 °C por 5 minutos.",
-          "Coloque a fraldinha na cesta e asse por cerca de 20 minutos, virando na metade do tempo para dourar por igual.",
-          "Retire da Air Fryer, deixe descansar por 5 minutos antes de fatiar para reter os sumos."
-        ],
-        "id": "fraldinha-assada-na-air-fryer-962d41"
-      },
-      {
-        "nome": "Hambúrguer artesanal na Air Fryer",
-        "curso": "principal",
-        "tempo": "20 min",
-        "url": "https://www.panelinha.com.br/receita/hamburguer-artesanal-air-fryer",
-        "porque": "Combina carne vermelha saborosa com preparo rápido na Airfryer e excelente rendimento.",
-        "tags": [
-          "carne_vermelha",
-          "airfryer",
-          "rapido"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "400g de acém moído",
-          "200g de costela bovina moída",
-          "1 colher de sopa de azeite",
-          "Sal e pimenta-do-reino a gosto"
-        ],
-        "preparo": [
-          "Misture as carnes moídas delicadamente em uma tigela, sem apertar muito para não compactar.",
-          "Divida a carne em porções iguais e modele os discos de hambúrguer com cerca de 2 dedos de altura.",
-          "Pincele azeite em ambos os lados dos discos e tempere com sal e pimenta-do-reino.",
-          "Coloque os hambúrgueres na cesta da Air Fryer preaquecida a 200 °C.",
-          "Programe por 10 a 12 minutos para o ponto ao ponto, virando na metade do tempo."
-        ],
-        "id": "hamb-rguer-artesanal-na-air-fryer-4b9695"
-      },
-      {
-        "nome": "Salada rápida de grão-de-bico",
+        "nome": "Brusquetas de tomate e manjericão ao forno",
         "curso": "entrada",
-        "tempo": "10 min",
-        "url": "https://www.panelinha.com.br/receita/salada-rapida-grao-de-bico",
-        "porque": "Entrada refrescante, rica em fibras e proteínas vegetais pronta em minutos sem fogão.",
+        "tempo": "15 min",
+        "url": "https://receitas.globo.com/ana-maria-braga/",
+        "porque": "Entrada leve, rápida e sem fritura, utilizando ingredientes simples de supermercado.",
         "tags": [
-          "salada",
           "vegetariano",
+          "forno",
           "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 lata de grão-de-bico em conserva",
-          "Suco de 1/2 limão",
-          "2 colheres de sopa de azeite",
-          "Folhas de manjericão fresco a gosto",
-          "Sal e pimenta-do-reino a gosto"
+          "4 fatias de pão italiano ou francês",
+          "2 tomates maduros picados em cubos",
+          "1 dente de alho cortado ao meio",
+          "3 colheres de sopa de azeite de oliva",
+          "Folhas de manjericão fresco e sal a gosto"
         ],
         "preparo": [
-          "Escorra o grão-de-bico em uma peneira e lave bem em água corrente.",
-          "Transfira os grãos para uma tigela funda.",
-          "Tempere com o azeite, o suco de limão, o sal e a pimenta-do-reino, misturando delicadamente.",
-          "Rasgue as folhas de manjericão grosseiramente com as mãos e adicione à salada.",
-          "Sirva em seguida ou deixe na geladeira por alguns minutos para apurar o sabor."
+          "Preaqueça o forno a 200°C.",
+          "Disseque as fatias de pão em uma assadeira e leve ao forno por cerca de 5 minutos até dourarem levemente.",
+          "Friccione o dente de alho cortado sobre a superfície das fatias de pão ainda quentes.",
+          "Em uma tigela, misture os tomates picados com o azeite, o sal e as folhas de manjericão rasgadas.",
+          "Distribua a mistura de tomate sobre as fatias de pão e sirva imediatamente."
         ],
-        "id": "salada-r-pida-de-gr-o-de-bico-dfce3e"
+        "id": "brusquetas-de-tomate-e-manjeric-o-ao-for-63f400"
       },
       {
-        "nome": "Brigadeiro de colher",
-        "curso": "sobremesa",
-        "tempo": "15 min",
-        "url": "https://www.panelinha.com.br/receita/brigadeiro-de-colher",
-        "porque": "Clássico afetivo e muito rápido de preparar na panela para servir em duas cumbucas.",
+        "nome": "Maminha na pressão com legumes",
+        "curso": "principal",
+        "tempo": "40 min",
+        "url": "https://panelinha.com.br",
+        "porque": "Prato principal de carne vermelha suculenta, prático na pressão e com excelente rendimento para sobras.",
         "tags": [
+          "carne_vermelha",
+          "forno",
           "rapido"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "1 peça de maminha de aproximadamente 1 kg",
+          "1 pimentão vermelho em tiras",
+          "2 cebolas cortadas em rodelas",
+          "3 dentes de alho picados",
+          "2 xícaras de água e sal a gosto"
+        ],
+        "preparo": [
+          "Tempere a maminha com sal e alho picado a gosto.",
+          "Em uma panela de pressão, doure a carne de todos os lados com um fio de azeite.",
+          "Adicione as cebolas, o pimentão vermelho e a água na panela.",
+          "Tampe a panela e cozinhe por 30 minutos após pegar pressão.",
+          "Espere a pressão sair,fatie a maminha e sirva com os legumes do cozimento."
+        ],
+        "id": "maminha-na-press-o-com-legumes-e064e9"
+      },
+      {
+        "nome": "Carne de panela com batata e cenoura",
+        "curso": "principal",
+        "tempo": "45 min",
+        "url": "https://panelinha.com.br",
+        "porque": "Um clássico reconfortante de carne vermelha com carboidrato e legumes, perfeito para garantir marmita.",
+        "tags": [
+          "carne_vermelha",
+          "rapido"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "800g de acém em cubos grandes",
+          "2 batatas médias descascadas e cortadas em metades",
+          "2 cenouras em rodelas grossas",
+          "1 cebola picada e 2 dentes de alho",
+          "2 xícaras de caldo de carne ou água"
+        ],
+        "preparo": [
+          "Doure a cebola, o alho e os cubos de acém em uma panela de pressão com um fio de azeite.",
+          "Acrescente o caldo de carne, ajuste o sal e feche a panela.",
+          "Cozinhe por 25 minutos após iniciar a pressão e retire do fogo.",
+          "Abra a panela, adicione as batatas e as cenouras, e cozinhe sem pressão por mais 15 minutos até os legumes ficarem macios.",
+          "Sirva quente com o caldo encorpado."
+        ],
+        "id": "carne-de-panela-com-batata-e-cenoura-b9ee19"
+      },
+      {
+        "nome": "Tiramisù na taça",
+        "curso": "sobremesa",
+        "tempo": "20 min",
+        "url": "https://www.tudogostoso.com.br",
+        "porque": "Sobremesa sofisticada e rápida de montar em porções individuais, sem uso de forno ou fogão.",
+        "tags": [
+          "rapido",
+          "vegetariano"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 lata de leite condensado",
-          "2 colheres de sopa de cacau em pó",
-          "1 colher de sopa de manteiga",
-          "Chocolate granulado ou raspas para decorar (opcional)"
+          "1 pacote de biscoito champanhe",
+          "1 xícara de café forte sem açúcar",
+          "200g de cream cheese ou mascarpone",
+          "3 colheres de sopa de açúcar",
+          "Cacau em pó para polvilhar"
         ],
         "preparo": [
-          "Em uma panela pequena, coloque o leite condensado, o cacau em pó e a manteiga.",
-          "Misture bem com uma espátula antes de levar ao fogo para dissolver todo o cacau.",
-          "Leve ao fogo médio e mexa sem parar, raspando o fundo e as laterais da panela.",
-          "Assim que começar a soltar do fundo da panela (ponto de colher cremosa), desligue o fogo.",
-          "Distribua em duas cumbucas individuais e sirva morno ou frio."
+          "Prepare o café forte e deixe esfriar levemente em um prato fundo.",
+          "Em uma tigela, bata o cream cheese com o açúcar até obter um creme homogêneo e liso.",
+          "Quebre os biscoitos champanhe ao meio, passe rapidamente pelo café e monte uma camada no fundo das taças.",
+          "Cubra com uma camada do creme de queijo e repita as camadas até preencher as taças.",
+          "Polvilhe o cacau em pó por cima e leve à geladeira por 10 minutos antes de servir."
         ],
-        "id": "brigadeiro-de-colher-2d6b98"
+        "id": "tiramis-na-ta-a-f52366"
       }
     ]
   },
