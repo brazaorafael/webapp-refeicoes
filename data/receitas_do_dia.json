@@ -1,119 +1,125 @@
 {
-  "gerado_em": "25/12/2026",
+  "gerado_em": "26/12/2026",
   "diario": {
     "tipo": "diario",
-    "data": "25/12/2026",
-    "dia_semana": "sexta",
+    "data": "26/12/2026",
+    "dia_semana": "sábado",
     "pratos": [
       {
-        "nome": "Brusquetas de tomate e manjericão ao forno",
-        "curso": "entrada",
-        "tempo": "15 min",
-        "url": "https://receitas.globo.com/ana-maria-braga/",
-        "porque": "Entrada leve, rápida e sem fritura, utilizando ingredientes simples de supermercado.",
-        "tags": [
-          "vegetariano",
-          "forno",
-          "rapido"
-        ],
-        "rende_sobra": false,
-        "ingredientes": [
-          "4 fatias de pão italiano ou francês",
-          "2 tomates maduros picados em cubos",
-          "1 dente de alho cortado ao meio",
-          "3 colheres de sopa de azeite de oliva",
-          "Folhas de manjericão fresco e sal a gosto"
-        ],
-        "preparo": [
-          "Preaqueça o forno a 200°C.",
-          "Disseque as fatias de pão em uma assadeira e leve ao forno por cerca de 5 minutos até dourarem levemente.",
-          "Friccione o dente de alho cortado sobre a superfície das fatias de pão ainda quentes.",
-          "Em uma tigela, misture os tomates picados com o azeite, o sal e as folhas de manjericão rasgadas.",
-          "Distribua a mistura de tomate sobre as fatias de pão e sirva imediatamente."
-        ],
-        "id": "brusquetas-de-tomate-e-manjeric-o-ao-for-63f400"
-      },
-      {
-        "nome": "Maminha na pressão com legumes",
+        "nome": "Picadinho de carne com legumes de panela",
         "curso": "principal",
         "tempo": "40 min",
-        "url": "https://panelinha.com.br",
-        "porque": "Prato principal de carne vermelha suculenta, prático na pressão e com excelente rendimento para sobras.",
+        "url": "https://receitas.globo.com/anamariabraga/picadinho-de-carne",
+        "porque": "Prato reconfortante de carne vermelha em cubos, rico em proteínas e nutrientes.",
         "tags": [
           "carne_vermelha",
-          "forno",
-          "rapido"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "1 peça de maminha de aproximadamente 1 kg",
-          "1 pimentão vermelho em tiras",
-          "2 cebolas cortadas em rodelas",
-          "3 dentes de alho picados",
-          "2 xícaras de água e sal a gosto"
-        ],
-        "preparo": [
-          "Tempere a maminha com sal e alho picado a gosto.",
-          "Em uma panela de pressão, doure a carne de todos os lados com um fio de azeite.",
-          "Adicione as cebolas, o pimentão vermelho e a água na panela.",
-          "Tampe a panela e cozinhe por 30 minutos após pegar pressão.",
-          "Espere a pressão sair,fatie a maminha e sirva com os legumes do cozimento."
-        ],
-        "id": "maminha-na-press-o-com-legumes-e064e9"
-      },
-      {
-        "nome": "Carne de panela com batata e cenoura",
-        "curso": "principal",
-        "tempo": "45 min",
-        "url": "https://panelinha.com.br",
-        "porque": "Um clássico reconfortante de carne vermelha com carboidrato e legumes, perfeito para garantir marmita.",
-        "tags": [
-          "carne_vermelha",
-          "rapido"
-        ],
-        "rende_sobra": true,
-        "ingredientes": [
-          "800g de acém em cubos grandes",
-          "2 batatas médias descascadas e cortadas em metades",
-          "2 cenouras em rodelas grossas",
-          "1 cebola picada e 2 dentes de alho",
-          "2 xícaras de caldo de carne ou água"
-        ],
-        "preparo": [
-          "Doure a cebola, o alho e os cubos de acém em uma panela de pressão com um fio de azeite.",
-          "Acrescente o caldo de carne, ajuste o sal e feche a panela.",
-          "Cozinhe por 25 minutos após iniciar a pressão e retire do fogo.",
-          "Abra a panela, adicione as batatas e as cenouras, e cozinhe sem pressão por mais 15 minutos até os legumes ficarem macios.",
-          "Sirva quente com o caldo encorpado."
-        ],
-        "id": "carne-de-panela-com-batata-e-cenoura-b9ee19"
-      },
-      {
-        "nome": "Tiramisù na taça",
-        "curso": "sobremesa",
-        "tempo": "20 min",
-        "url": "https://www.tudogostoso.com.br",
-        "porque": "Sobremesa sofisticada e rápida de montar em porções individuais, sem uso de forno ou fogão.",
-        "tags": [
           "rapido",
-          "vegetariano"
+          "equilibrado"
+        ],
+        "rende_sobra": true,
+        "ingredientes": [
+          "500g de alcatra ou coxão mole em cubos",
+          "1 cebola picada",
+          "2 tomates picados",
+          "1 cenoura em rodelas",
+          "2 batatas médias em cubos",
+          "2 dentes de alho picados",
+          "2 xícaras de caldo de carne caseiro",
+          "Azeite, sal e pimenta-do-reino a gosto"
+        ],
+        "preparo": [
+          "Em uma panela com um fio de azeite, doure a carne em fogo alto para selar os cubos.",
+          "Adicione a cebola e o alho, refogando até murcharem e dourarem levemente.",
+          "Acrescente os tomates picados, a cenoura e as batatas, misturando bem.",
+          "Despeje o caldo de carne, tampe a panela e deixe cozinhar em fogo médio por cerca de 25 minutos até os legumes ficarem macios.",
+          "Ajuste o sal e a pimenta-do-reino, finalize com cheiro-verde e sirva quente."
+        ],
+        "id": "picadinho-de-carne-com-legumes-de-panela-bfd26a"
+      },
+      {
+        "nome": "Tiras de carne grelhadas com mix de legumes na Airfryer",
+        "curso": "principal",
+        "tempo": "25 min",
+        "url": "https://www.tudogostoso.com.br/receita/tiras-de-carne-grelhadas",
+        "porque": "Rápido, focado em carne vermelha e com preparo prático na Airfryer sem sujeira.",
+        "tags": [
+          "carne_vermelha",
+          "airfryer",
+          "rapido"
         ],
         "rende_sobra": false,
         "ingredientes": [
-          "1 pacote de biscoito champanhe",
-          "1 xícara de café forte sem açúcar",
-          "200g de cream cheese ou mascarpone",
-          "3 colheres de sopa de açúcar",
-          "Cacau em pó para polvilhar"
+          "400g de contrafilé ou alcatra em tiras",
+          "1 abobrinha pequena em rodelas",
+          "1 cenoura em palitos finos",
+          "1 xícara de florets de brócolis",
+          "1 colher de sopa de azeite",
+          "1 colher de chá de páprica doce",
+          "Sal e pimenta-do-reino a gosto"
         ],
         "preparo": [
-          "Prepare o café forte e deixe esfriar levemente em um prato fundo.",
-          "Em uma tigela, bata o cream cheese com o açúcar até obter um creme homogêneo e liso.",
-          "Quebre os biscoitos champanhe ao meio, passe rapidamente pelo café e monte uma camada no fundo das taças.",
-          "Cubra com uma camada do creme de queijo e repita as camadas até preencher as taças.",
-          "Polvilhe o cacau em pó por cima e leve à geladeira por 10 minutos antes de servir."
+          "Tempere as tiras de carne com sal, pimenta-do-reino e a páprica doce.",
+          "Em uma tigela, misture os legumes (abobrinha, cenoura e brócolis) com o azeite e uma pitada de sal.",
+          "Coloque os legumes na cesta da Airfryer e programe a 200°C por 10 minutos, sacudindo na metade do tempo.",
+          "Em uma frigideira bem quente com um fio de azeite, sele as tiras de carne rapidamente por 4 a 5 minutos até dourarem.",
+          "Sirvias tiras de carne imediatamente acompanhadas do mix de legumes crocantes."
         ],
-        "id": "tiramis-na-ta-a-f52366"
+        "id": "tiras-de-carne-grelhadas-com-mix-de-legu-192e4b"
+      },
+      {
+        "nome": "Salada de folhas verdes com cubos de queijo minas e castanhas",
+        "curso": "entrada",
+        "tempo": "10 min",
+        "url": "https://www.panelinha.com.br/receita/salada-de-folhas-verdes",
+        "porque": "Entrada fresca, leve e crocante que adiciona fibras e proteína na medida certa.",
+        "tags": [
+          "salada",
+          "vegetariano",
+          "rapido"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "3 xícaras de mix de folhas verdes higienizadas (alface e rúcula)",
+          "100g de queijo minas fresco cortado em cubos pequenos",
+          "1/4 de xícara de castanha-de-caju picada",
+          "2 colheres de sopa de azeite de oliva",
+          "1 colher de sopa de suco de limão",
+          "Sal a gosto"
+        ],
+        "preparo": [
+          "Disponha o mix de folhas verdes bem secas em uma travessa ou saladeira.",
+          "Distribua os cubos de queijo minas fresco uniformemente sobre as folhas.",
+          "Espalhe as castanhas-de-caju picadas por cima para garantir crocância.",
+          "Em uma tigelinha, emulsione o azeite de oliva com o suco de limão e uma pitada de sal.",
+          "Regue a salada com o molho momentos antes de servir à mesa."
+        ],
+        "id": "salada-de-folhas-verdes-com-cubos-de-que-48248c"
+      },
+      {
+        "nome": "Abacaxi assado com canela na Airfryer",
+        "curso": "sobremesa",
+        "tempo": "15 min",
+        "url": "https://www.tudogostoso.com.br/receita/abacaxi-assado-com-canela",
+        "porque": "Sobremesa leve, aromática e sem adição de açúcar refinado, pronta em poucos minutos.",
+        "tags": [
+          "vegetariano",
+          "airfryer",
+          "rapido"
+        ],
+        "rende_sobra": false,
+        "ingredientes": [
+          "4 rodelas médias de abacaxi fresco",
+          "1 colher de chá de canela em pó",
+          "1 fio de mel (opcional)"
+        ],
+        "preparo": [
+          "Descasque o abacaxi e corte-o em rodelas, retirando o miolo central mais duro se preferir.",
+          "Polvilhe a canela em pó uniformemente de ambos os lados de cada rodela de abacaxi.",
+          "Disponha as rodelas na cesta da Airfryer sem sobrepor.",
+          "Programe a 180°C por 10 a 12 minutos, até que fiquem macias e levemente douradas.",
+          "Retire, regue com um fio leve de mel se desejar e sirva morna."
+        ],
+        "id": "abacaxi-assado-com-canela-na-airfryer-16bac2"
       }
     ]
   },

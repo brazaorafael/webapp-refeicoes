@@ -1,48 +1,5 @@
 [
   {
-    "id": "carpaccio-de-abobrinha-com-lim-o-e-horte-c40ce2",
-    "titulo": "Carpaccio de Abobrinha com Limão e Hortelã",
-    "tags": [
-      "vegetariano",
-      "rapido",
-      "low_carb",
-      "salada"
-    ],
-    "data": "06/09/2026"
-  },
-  {
-    "id": "bolo-de-fub-cremoso-forno-86737e",
-    "titulo": "Bolo de Fubá Cremoso (forno)",
-    "tags": [
-      "doce",
-      "forno",
-      "sobremesa"
-    ],
-    "data": "06/09/2026"
-  },
-  {
-    "id": "salm-o-assado-com-aspargos-e-batatas-bol-468d26",
-    "titulo": "Salmão Assado com Aspargos e Batatas Bolinha",
-    "tags": [
-      "peixe",
-      "forno",
-      "rapido",
-      "equilibrio"
-    ],
-    "data": "06/09/2026"
-  },
-  {
-    "id": "hamb-rguer-caseiro-de-carne-bovina-no-fo-0c2a9b",
-    "titulo": "Hambúrguer Caseiro de Carne Bovina (no forno ou grelha)",
-    "tags": [
-      "carne_vermelha",
-      "forno",
-      "grelhado",
-      "rapido"
-    ],
-    "data": "06/09/2026"
-  },
-  {
     "id": "costelinha-de-porco-assada-com-barbecue--afdb5b",
     "titulo": "Costelinha de Porco Assada com Barbecue Caseiro",
     "tags": [
@@ -5034,5 +4991,45 @@
       "vegetariano"
     ],
     "data": "25/12/2026"
+  },
+  {
+    "id": "picadinho-de-carne-com-legumes-de-panela-bfd26a",
+    "titulo": "Picadinho de carne com legumes de panela",
+    "tags": [
+      "carne_vermelha",
+      "rapido",
+      "equilibrado"
+    ],
+    "data": "26/12/2026"
+  },
+  {
+    "id": "tiras-de-carne-grelhadas-com-mix-de-legu-192e4b",
+    "titulo": "Tiras de carne grelhadas com mix de legumes na Airfryer",
+    "tags": [
+      "carne_vermelha",
+      "airfryer",
+      "rapido"
+    ],
+    "data": "26/12/2026"
+  },
+  {
+    "id": "salada-de-folhas-verdes-com-cubos-de-que-48248c",
+    "titulo": "Salada de folhas verdes com cubos de queijo minas e castanhas",
+    "tags": [
+      "salada",
+      "vegetariano",
+      "rapido"
+    ],
+    "data": "26/12/2026"
+  },
+  {
+    "id": "abacaxi-assado-com-canela-na-airfryer-16bac2",
+    "titulo": "Abacaxi assado com canela na Airfryer",
+    "tags": [
+      "vegetariano",
+      "airfryer",
+      "rapido"
+    ],
+    "data": "26/12/2026"
   }
 ]
